@@ -1,0 +1,21 @@
+---
+// Gabarit des pages du guide (fichiers .mdx de src/pages) : titre, accroche, puis le texte.
+import BaseLayout from './BaseLayout.astro';
+import Container from '../components/Container.astro';
+
+interface Props {
+  frontmatter: { title: string; lead: string; description?: string };
+}
+
+const { title, lead, description } = Astro.props.frontmatter;
+---
+
+<BaseLayout title={title} description={description ?? lead}>
+  <Container class="py-12 sm:py-16">
+    <h1 class="text-3xl font-semibold tracking-tight sm:text-4xl">{title}</h1>
+    <p class="text-muted mt-4 max-w-2xl text-lg">{lead}</p>
+    <article class="prose prose-neutral prose-headings:tracking-tight prose-h2:mt-12 prose-table:text-sm mt-10 max-w-none">
+      <slot />
+    </article>
+  </Container>
+</BaseLayout>

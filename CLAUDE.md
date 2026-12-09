@@ -1,0 +1,30 @@
+# Forever — guide du prêtre Humain sur WoW Forever
+
+Site statique (Astro 7 + Tailwind CSS 4 + MDX), en français, même stack que le portfolio (`CraskyFr/portfolio`). Destiné à Vercel.
+Contenu repris du guide Claude Docs « Guide Prêtre WoW Forever : du niveau 1 au heal 60 » (https://claude.ai/artifact/SnkVHyfobUadK6nbr7ofp4) le 09/12/2026 ; **le site fait foi depuis** (modifier les pages, plus le document).
+
+## Commandes
+
+```bash
+npm run dev      # serveur de dev
+npm run build    # build statique dans dist/
+npm run check    # vérification TypeScript / Astro
+npm run format   # Prettier (100 caractères, quotes simples) ; format:check pour la CI
+```
+
+Sur aubrais, pas de Node installé : `docker run --rm -u 1000:1000 -v "$PWD":/app -w /app node:22-alpine npm run build`.
+
+Dépôt https://github.com/CraskyFr/forever, projet Vercel `forever` (équipe Salamander, production = `main`). Push depuis aubrais : jeton GitHub limité à ce dépôt (Contents, Pull requests, Workflows) dans `~/.config/forever/github-token` (600, ne jamais l'afficher), lu par le `credential.helper` du dépôt ; pas de `gh` : PR par l'API (`curl` avec ce jeton).
+
+## Structure
+
+- `src/pages/*.mdx` : une page du guide par fichier (accueil, leveling, compétences, soins, stuff, métiers), gabarit `src/layouts/GuideLayout.astro` (frontmatter `title`, `lead`)
+- `src/data/site.ts` : nom, description, date de mise à jour (`asOf`), menu
+- `src/styles/global.css` : palette (accent or), thème clair/sombre, styles du texte
+
+## Conventions
+
+- Tout le texte en français ; noms de sorts, talents et objets en anglais (comme le client et les addons).
+- En MDX, pas de `<` ni d'accolades dans le texte (interprétés comme du code).
+- Infos Forever incertaines : le dire dans la page (« à confirmer en jeu »), jamais de chiffre inventé ; mettre `asOf` à jour à chaque révision du contenu.
+- Git : comme le portfolio, branche de feature, fusion dans `main` par PR une fois la CI verte. Paul apparaît seul sur GitHub : son identité Git, aucune ligne `Co-Authored-By` ni mention de Claude dans les commits et les PR.

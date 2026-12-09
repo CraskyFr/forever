@@ -1,0 +1,11 @@
+---
+import Container from './Container.astro';
+import { site } from '../data/site';
+---
+
+<footer class="border-border text-muted border-t py-8 text-sm">
+  <Container class="flex flex-col justify-between gap-2 sm:flex-row">
+    <p>Guide à jour au {site.asOf} · WoW Forever bouge encore avec les hotfixes</p>
+    <p>Guide de fan, sans lien avec Blizzard</p>
+  </Container>
+</footer>

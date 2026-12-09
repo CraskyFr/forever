@@ -1,0 +1,154 @@
+@import 'tailwindcss';
+@import '@fontsource-variable/geist';
+@import '@fontsource-variable/geist-mono';
+@plugin '@tailwindcss/typography';
+
+/* Le mode sombre suit la classe .dark posée sur <html> (voir ThemeScript). */
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* Palette : neutres chauds + un seul accent or (la Lumière du prêtre). */
+:root {
+  --bg: oklch(0.985 0.002 75);
+  --surface: oklch(1 0 0);
+  --fg: oklch(0.21 0.006 60);
+  --muted: oklch(0.47 0.008 60);
+  --border: oklch(0.91 0.004 75);
+  --accent: oklch(0.52 0.11 75);
+  --accent-soft: oklch(0.95 0.04 85);
+  /* Courbe unique des animations : départ vif, arrivée très douce. */
+  --ease-smooth: cubic-bezier(0.16, 1, 0.3, 1);
+  /* Bandes latérales autour de la « feuille » de contenu (écran large). */
+  --band: oklch(0.955 0.004 75);
+  /* Ombre teintée dans la famille des neutres chauds (jamais du noir pur). */
+  --shadow-tint: oklch(0.21 0.006 60 / 0.07);
+  color-scheme: light;
+}
+
+.dark {
+  --bg: oklch(0.17 0.004 60);
+  --surface: oklch(0.21 0.005 60);
+  --fg: oklch(0.95 0.003 75);
+  --muted: oklch(0.7 0.008 70);
+  --border: oklch(0.3 0.006 60);
+  --accent: oklch(0.8 0.12 82);
+  --accent-soft: oklch(0.3 0.05 80);
+  --band: oklch(0.135 0.004 60);
+  --shadow-tint: oklch(0.08 0.004 60 / 0.5);
+  color-scheme: dark;
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-fg: var(--fg);
+  --color-muted: var(--muted);
+  --color-border: var(--border);
+  --color-accent: var(--accent);
+  --color-accent-soft: var(--accent-soft);
+
+  /* Transitions Tailwind (survols) sur la même courbe. */
+  --default-transition-timing-function: cubic-bezier(0.16, 1, 0.3, 1);
+
+  --font-sans: 'Geist Variable', ui-sans-serif, system-ui, sans-serif;
+  --font-mono: 'Geist Mono Variable', ui-monospace, 'Cascadia Code', monospace;
+}
+
+@layer base {
+  html {
+    @apply bg-bg text-fg font-sans antialiased;
+    scroll-behavior: smooth;
+    scroll-padding-top: 5rem;
+    /* Gouttière toujours réservée : bloquer le défilement (carte ouverte) ne décale rien. */
+    scrollbar-gutter: stable;
+  }
+
+  /* Pas de mot isolé en fin de titre ni de paragraphe. */
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+
+  p,
+  li,
+  dd {
+    text-wrap: pretty;
+  }
+
+  ::selection {
+    @apply bg-accent text-bg;
+  }
+
+  :focus-visible {
+    @apply outline-accent rounded-sm outline-2 outline-offset-2;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+}
+
+/* Changement de thème : le nouveau thème s'étend en cercle depuis le bouton (voir ThemeToggle). */
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation: none;
+  mix-blend-mode: normal;
+}
+
+/* Texte du guide aux couleurs du site.
+   Hors @layer pour primer sur les variables du plugin typography. */
+.prose {
+  --tw-prose-body: var(--fg);
+  --tw-prose-headings: var(--fg);
+  --tw-prose-bold: var(--fg);
+  --tw-prose-links: var(--accent);
+  --tw-prose-bullets: var(--accent);
+  --tw-prose-counters: var(--muted);
+  --tw-prose-hr: var(--border);
+  --tw-prose-quotes: var(--fg);
+  --tw-prose-quote-borders: var(--accent);
+  --tw-prose-code: var(--fg);
+  --tw-prose-th-borders: var(--border);
+  --tw-prose-td-borders: var(--border);
+}
+
+/* Tableaux larges : ils défilent dans leur cadre sur téléphone au lieu d'élargir la page
+   (sur grand écran, ils restent des tableaux pleine largeur). */
+@media (width < 40rem) {
+  .prose table {
+    display: block;
+    overflow-x: auto;
+  }
+}
+
+/* Les encadrés sont des avertissements, pas des citations : ni guillemets ni italique. */
+.prose blockquote {
+  font-style: normal;
+}
+
+.prose blockquote p::before,
+.prose blockquote p::after {
+  content: none;
+}
+
+/* Effet feuille (écran large) : le contenu repose sur une colonne au fond normal, bordée
+   d'un filet, et les bandes latérales prennent une teinte voisine. */
+@media screen and (width >= 64rem) {
+  html {
+    background-color: var(--band);
+  }
+
+  body::before {
+    content: '';
+    position: fixed;
+    inset-block: 0;
+    left: 50%;
+    z-index: -1;
+    width: 54rem;
+    translate: -50% 0;
+    background-color: var(--bg);
+    border-inline: 1px solid var(--border);
+  }
+}
