@@ -14,6 +14,6 @@ export const nav = [
   { href: '/competences/', label: 'Compétences' },
   { href: '/soins/', label: 'Soins' },
   { href: '/stuff/', label: 'Stuff' },
-  { href: '/metiers/', label: 'Métiers' },
+  { href: '/metiers/', label: 'Métiers et or' },
   { href: '/en-jeu/', label: 'En jeu' },
 ];
