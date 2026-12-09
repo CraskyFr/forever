@@ -1,6 +1,7 @@
 ---
-// « Où j'en suis » : le joueur saisit son niveau ; on montre le talent à prendre, les donjons à sa
-// portée et la checklist de son palier (cases cochées gardées dans ce navigateur).
+// « Où j'en suis » : le joueur saisit son niveau, ses métiers et son or ; on montre ses métiers et
+// son budget, le talent à prendre, les donjons à sa portée et la checklist de son palier (tout est
+// gardé dans ce navigateur).
 // Tout est rendu au build ; le script ne fait qu'afficher les blocs dont [data-min, data-max]
 // contient le niveau.
 import { leveling, locate } from '../data/talents';
@@ -26,7 +27,50 @@ const talents = leveling.map((s) => {
       value="10"
       class="border-border bg-bg w-20 rounded-md border px-2 py-1 text-lg font-semibold"
     />
+    <label class="text-sm">
+      Couture
+      <input
+        data-perso="couture"
+        type="number"
+        min="0"
+        max="300"
+        value="0"
+        class="border-border bg-bg ml-1 w-16 rounded-md border px-2 py-1"
+      />
+    </label>
+    <label class="text-sm">
+      Enchantement
+      <input
+        data-perso="enchantement"
+        type="number"
+        min="0"
+        max="300"
+        value="0"
+        class="border-border bg-bg ml-1 w-16 rounded-md border px-2 py-1"
+      />
+    </label>
+    <label class="text-sm">
+      Or (po)
+      <input
+        data-perso="or"
+        type="number"
+        min="0"
+        value="0"
+        class="border-border bg-bg ml-1 w-20 rounded-md border px-2 py-1"
+      />
+    </label>
     <span class="text-muted text-sm">Mémorisé dans ce navigateur.</span>
+  </div>
+
+  <div class="mt-5 grid gap-6 md:grid-cols-2">
+    <div>
+      <h2 class="text-muted mb-2 text-sm font-semibold tracking-wide uppercase">Métiers</h2>
+      <ul data-sortie="metiers" class="space-y-1 text-sm"></ul>
+    </div>
+    <div>
+      <h2 class="text-muted mb-2 text-sm font-semibold tracking-wide uppercase">Or</h2>
+      <ul data-sortie="or" class="space-y-1 text-sm"></ul>
+    </div>
   </div>
 
   <div class="mt-5 grid gap-6 md:grid-cols-3">
@@ -56,7 +100,7 @@ const talents = leveling.map((s) => {
       <h2 class="text-muted mb-2 text-sm font-semibold tracking-wide uppercase">
         Donjons à ta portée
       </h2>
-      <ul class="space-y-1">
+      <ul class="space-y-1" data-donjons>
         {donjons.map((d) => (
           <li data-min={d.min} data-max={d.max} hidden>
             {d.nom}{' '}
@@ -93,6 +137,8 @@ const talents = leveling.map((s) => {
 </section>
 
 <script>
+  import { budget, competenceVisee, metier, recetteCouture } from '../lib/perso';
+
   const root = document.querySelector('[data-progression]')!;
   const input = root.querySelector<HTMLInputElement>('#niveau')!;
   const lire = (cle: string) => {
@@ -113,14 +159,73 @@ const talents = leveling.map((s) => {
     root.querySelectorAll<HTMLElement>('[data-min]').forEach((el) => {
       el.hidden = niveau < Number(el.dataset.min) || niveau > Number(el.dataset.max);
     });
-    const liste = root.querySelector('ul')!;
+    const liste = root.querySelector('[data-donjons]')!;
     root.querySelector<HTMLElement>('[data-empty]')!.hidden =
       !!liste.querySelector('li:not([hidden])');
     ecrire('forever:niveau', String(niveau));
+    afficherPerso(niveau);
+  };
+
+  // « Ton perso » : métiers et or, à partir des champs ci-dessus.
+  const champs = [...root.querySelectorAll<HTMLInputElement>('[data-perso]')];
+  const valeur = (nom: string) =>
+    Math.max(0, Number(champs.find((c) => c.dataset.perso === nom)!.value) || 0);
+  const remplir = (cle: string, lignes: string[]) => {
+    const ul = root.querySelector(`[data-sortie="${cle}"]`)!;
+    ul.replaceChildren(
+      ...lignes.map((texte) => {
+        const li = document.createElement('li');
+        li.textContent = texte;
+        return li;
+      }),
+    );
+  };
+  const ligneMetier = (nom: string, competence: number, niveau: number) => {
+    const m = metier(competence);
+    if (!m.appris) return [`${nom} : pas encore appris, à prendre chez le formateur à Hurlevent.`];
+    const lignes = [`${nom} : ${competence}, palier ${m.palier} (jusqu'à ${m.plafond}).`];
+    if (m.suivant)
+      lignes.push(
+        m.suivant.possible
+          ? `→ Apprends ${m.suivant.nom} maintenant chez le formateur.`
+          : `→ ${m.suivant.nom} s'apprend dès ${m.suivant.des} de compétence.`,
+      );
+    const visee = competenceVisee(niveau);
+    if (competence < visee)
+      lignes.push(`→ Vise ${visee} à ton niveau (${visee - competence} de retard).`);
+    return lignes;
+  };
+  const afficherPerso = (niveau: number) => {
+    const couture = valeur('couture');
+    const recette = couture > 0 ? recetteCouture(couture) : null;
+    remplir('metiers', [
+      ...ligneMetier('Couture', couture, niveau),
+      ...(recette ? [`→ Prochaine recette de la route : ${recette}.`] : []),
+      ...ligneMetier('Enchantement', valeur('enchantement'), niveau),
+    ]);
+    const b = budget(niveau, valeur('or'));
+    remplir('or', [
+      `Prochaine dépense : ${b.quoi}, ${b.montant} po.`,
+      b.manque > 0
+        ? `Il te manque ${b.manque} po` +
+          (b.niveauxRestants > 0 ? `, en ${b.niveauxRestants} niveaux.` : '.')
+        : 'Tu as déjà de quoi payer.',
+      "L'entraînement des sorts coûte en plus environ 206 po sur 1-60.",
+      ...(niveau >= 48 ? ["Les quêtes de niveau 48 et plus donnent de l'or."] : []),
+    ]);
+    ecrire(
+      'forever:perso',
+      JSON.stringify(Object.fromEntries(champs.map((c) => [c.dataset.perso, c.value]))),
+    );
   };
 
   input.value = lire('forever:niveau') ?? input.value;
   input.addEventListener('input', afficher);
+  try {
+    const perso = JSON.parse(lire('forever:perso') ?? '{}');
+    champs.forEach((c) => (c.value = perso[c.dataset.perso!] ?? c.value));
+  } catch {}
+  champs.forEach((c) => c.addEventListener('input', afficher));
 
   // Cases cochées : un ensemble d'identifiants « palier:index ».
   let faites = new Set<string>();
