@@ -133,6 +133,16 @@
   content: none;
 }
 
+/* Commandes (`/rxp`) : fond discret au lieu des guillemets inversés du plugin. */
+.prose code::before,
+.prose code::after {
+  content: none;
+}
+
+.prose code {
+  @apply bg-accent-soft rounded px-1 py-0.5 font-medium;
+}
+
 /* Effet feuille (écran large) : le contenu repose sur une colonne au fond normal, bordée
    d'un filet, et les bandes latérales prennent une teinte voisine. */
 @media screen and (width >= 64rem) {
