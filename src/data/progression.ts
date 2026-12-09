@@ -103,7 +103,7 @@ export const paliers: Palier[] = [
     taches: [
       'Apprentice Riding (100 po)',
       'Double spé (50 po)',
-      "Spé 2 Sacré jusqu'à Prayer of Mending",
+      "Spé 2 Discipline jusqu'à Power Infusion",
     ],
   },
   {
@@ -111,7 +111,7 @@ export const paliers: Palier[] = [
     titre: '40-50',
     min: 40,
     max: 49,
-    taches: ['Quêtes en Ombre, donjons en Sacré', 'Uldaman : White Obsidian Wand'],
+    taches: ['Quêtes en Ombre, donjons en Discipline', 'Uldaman : White Obsidian Wand'],
   },
   {
     id: '50-60',
@@ -131,6 +131,7 @@ export const paliers: Palier[] = [
     max: 60,
     taches: [
       'Journeyman Riding (1 000 po)',
+      'Spé 2 en Sacré pour les raids (page Compétences)',
       'Enchantements : arme +55 soins, main gauche Sagesse',
       'Pré-raid : Stratholme, Scholomance, Hache-Tripes, Pic Rochenoire',
     ],
