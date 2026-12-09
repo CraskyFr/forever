@@ -1,0 +1,139 @@
+---
+// « Où j'en suis » : le joueur saisit son niveau ; on montre le talent à prendre, les donjons à sa
+// portée et la checklist de son palier (cases cochées gardées dans ce navigateur).
+// Tout est rendu au build ; le script ne fait qu'afficher les blocs dont [data-min, data-max]
+// contient le niveau.
+import { leveling, locate } from '../data/talents';
+import { donjons, paliers } from '../data/progression';
+
+const talents = leveling.map((s) => {
+  const [min, max = min] = s.levels.split('-').map(Number);
+  return { ...s, min, max, icon: locate(s.talent).talent.icon };
+});
+---
+
+<section class="not-prose border-border bg-surface rounded-xl border p-5" data-progression>
+  <div class="flex flex-wrap items-center gap-3">
+    <label for="niveau" class="text-lg font-semibold">
+      Où j'en suis : niveau
+    </label>
+    <input
+      id="niveau"
+      type="number"
+      min="1"
+      max="60"
+      value="10"
+      class="border-border bg-bg w-20 rounded-md border px-2 py-1 text-lg font-semibold"
+    />
+    <span class="text-muted text-sm">Mémorisé dans ce navigateur.</span>
+  </div>
+
+  <div class="mt-5 grid gap-6 md:grid-cols-3">
+    <div>
+      <h2 class="text-muted mb-2 text-sm font-semibold tracking-wide uppercase">Talent</h2>
+      {talents.map((t) => (
+        <p data-min={t.min} data-max={t.max} class="flex items-center gap-2" hidden>
+          <img src={`/icons/${t.icon}.jpg`} alt="" width="32" height="32" class="size-8 rounded" />
+          <span>
+            <strong>{t.talent}</strong> ({t.points} pt{t.points > 1 ? 's' : ''}, niveaux {t.levels})
+          </span>
+        </p>
+      ))}
+      <p data-min="1" data-max="9" hidden>
+        Pas encore de talent : le premier arrive au niveau 10.
+      </p>
+      <p data-min="41" data-max="60" hidden>
+        Double spé : voir la page{' '}
+        <a href="/competences/" class="text-accent underline">
+          Compétences
+        </a>
+        .
+      </p>
+    </div>
+
+    <div>
+      <h2 class="text-muted mb-2 text-sm font-semibold tracking-wide uppercase">
+        Donjons à ta portée
+      </h2>
+      <ul class="space-y-1">
+        {donjons.map((d) => (
+          <li data-min={d.min} data-max={d.max} hidden>
+            {d.nom}{' '}
+            <span class="text-muted text-sm">
+              {d.min}-{d.max}
+              {!d.obligatoire && ' · optionnel'}
+            </span>
+          </li>
+        ))}
+      </ul>
+      <p data-empty class="text-muted" hidden>
+        Aucun à ton niveau.
+      </p>
+      <a href="/donjons/" class="text-accent mt-2 inline-block text-sm underline">
+        Quêtes et loot
+      </a>
+    </div>
+
+    <div>
+      <h2 class="text-muted mb-2 text-sm font-semibold tracking-wide uppercase">À faire</h2>
+      {paliers.map((p) => (
+        <fieldset data-min={p.min} data-max={p.max} class="mb-3" hidden>
+          <legend class="text-sm font-semibold">Palier {p.titre}</legend>
+          {p.taches.map((tache, i) => (
+            <label class="flex items-start gap-2 py-0.5 text-sm">
+              <input type="checkbox" data-tache={`${p.id}:${i}`} class="accent-accent mt-1" />
+              <span>{tache}</span>
+            </label>
+          ))}
+        </fieldset>
+      ))}
+    </div>
+  </div>
+</section>
+
+<script>
+  const root = document.querySelector('[data-progression]')!;
+  const input = root.querySelector<HTMLInputElement>('#niveau')!;
+  const lire = (cle: string) => {
+    try {
+      return localStorage.getItem(cle);
+    } catch {
+      return null;
+    }
+  };
+  const ecrire = (cle: string, valeur: string) => {
+    try {
+      localStorage.setItem(cle, valeur);
+    } catch {}
+  };
+
+  const afficher = () => {
+    const niveau = Math.min(60, Math.max(1, Number(input.value) || 1));
+    root.querySelectorAll<HTMLElement>('[data-min]').forEach((el) => {
+      el.hidden = niveau < Number(el.dataset.min) || niveau > Number(el.dataset.max);
+    });
+    const liste = root.querySelector('ul')!;
+    root.querySelector<HTMLElement>('[data-empty]')!.hidden =
+      !!liste.querySelector('li:not([hidden])');
+    ecrire('forever:niveau', String(niveau));
+  };
+
+  input.value = lire('forever:niveau') ?? input.value;
+  input.addEventListener('input', afficher);
+
+  // Cases cochées : un ensemble d'identifiants « palier:index ».
+  let faites = new Set<string>();
+  try {
+    faites = new Set<string>(JSON.parse(lire('forever:faites') ?? '[]'));
+  } catch {}
+  root.querySelectorAll<HTMLInputElement>('[data-tache]').forEach((caseACocher) => {
+    caseACocher.checked = faites.has(caseACocher.dataset.tache!);
+    caseACocher.addEventListener('change', () => {
+      if (caseACocher.checked) faites.add(caseACocher.dataset.tache!);
+      else faites.delete(caseACocher.dataset.tache!);
+      ecrire('forever:faites', JSON.stringify([...faites]));
+    });
+  });
+
+  afficher();
+</script>
