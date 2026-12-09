@@ -1,22 +1,38 @@
 ---
-// Build de leveling dessiné sur les arbres de talents : une étape par palier de niveaux, avec les
-// trois arbres (talent de l'étape en surbrillance, talents déjà pris allumés avec leur rang).
-import { leveling, locate, trees, type TreeId } from '../data/talents';
+// Build dessiné sur les arbres de talents : une étape par palier de niveaux, avec les trois arbres
+// (talents de l'étape en surbrillance, talents déjà pris allumés avec leur rang).
+import { locate, trees, type Step, type TreeId } from '../data/talents';
+
+interface Props {
+  steps: Step[];
+}
 
 // Rangs pris après chaque étape, et contrôle du build au moment du build du site :
 // palier accessible (5 points par rangée dans l'arbre) et rang maximum respecté.
 const taken = new Map<string, number>();
 const spent: Record<TreeId, number> = { discipline: 0, sacre: 0, ombre: 0 };
-const steps = leveling.map((step) => {
-  const { tree, tier, talent } = locate(step.talent);
-  const needed = 5 * (tier - 1);
-  if (spent[tree.id] < needed)
-    throw new Error(`${step.talent} (palier ${tier}) demande ${needed} points en ${tree.name}`);
-  const rank = (taken.get(talent.name) ?? 0) + step.points;
-  if (rank > talent.max) throw new Error(`${step.talent} : ${rank}/${talent.max}`);
-  taken.set(talent.name, rank);
-  spent[tree.id] += step.points;
-  return { ...step, tree, tier, talent, rank, ranks: new Map(taken), spent: { ...spent } };
+const steps = Astro.props.steps.map((step) => {
+  const picks = step.picks.map((pick) => {
+    const { tree, tier, talent } = locate(pick.talent);
+    const needed = 5 * (tier - 1);
+    if (spent[tree.id] < needed)
+      throw new Error(`${pick.talent} (palier ${tier}) demande ${needed} points en ${tree.name}`);
+    const rank = (taken.get(talent.name) ?? 0) + pick.points;
+    if (rank > talent.max) throw new Error(`${pick.talent} : ${rank}/${talent.max}`);
+    taken.set(talent.name, rank);
+    spent[tree.id] += pick.points;
+    return { tree, tier, talent, rank };
+  });
+  const first = picks[0];
+  return {
+    ...step,
+    first,
+    picks,
+    newNames: new Set(picks.map((p) => p.talent.name)),
+    treeIds: new Set(picks.map((p) => p.tree.id)),
+    ranks: new Map(taken),
+    spent: { ...spent },
+  };
 });
 ---
 
@@ -24,7 +40,7 @@ const steps = leveling.map((step) => {
   {steps.map((s) => (
     <li class="relative">
       <img
-        src={`/icons/${s.talent.icon}.jpg`}
+        src={`/icons/${s.first.talent.icon}.jpg`}
         alt=""
         width="44"
         height="44"
@@ -32,16 +48,30 @@ const steps = leveling.map((step) => {
         class="ring-accent absolute top-0 -left-[2.45rem] size-9 rounded-md ring-2 sm:-left-[3.15rem] sm:size-11"
       />
       <p class="text-muted font-mono text-sm">Niveau {s.levels}</p>
-      <p class="text-lg font-semibold">
-        {s.talent.name}{' '}
-        <span class="text-accent">
-          {s.rank}/{s.talent.max}
-        </span>
-      </p>
-      <p class="text-muted text-sm">
-        {s.tree.name} · palier {s.tier}
-        {s.note && <> · {s.note}</>}
-      </p>
+      {s.picks.length === 1 ? (
+        <>
+          <p class="text-lg font-semibold">
+            {s.first.talent.name}{' '}
+            <span class="text-accent">
+              {s.first.rank}/{s.first.talent.max}
+            </span>
+          </p>
+          <p class="text-muted text-sm">
+            {s.first.tree.name} · palier {s.first.tier}
+            {s.note && <> · {s.note}</>}
+          </p>
+        </>
+      ) : (
+        <>
+          <p class="text-lg font-semibold">
+            {s.picks.reduce((n, p) => n + p.rank, 0)} points d'un coup
+          </p>
+          <p class="text-muted text-sm">
+            {s.note && <>{s.note} : </>}
+            {s.picks.map((p) => `${p.talent.name} ${p.rank}/${p.talent.max}`).join(', ')}
+          </p>
+        </>
+      )}
       {/* Les trois arbres côte à côte ; sur téléphone, ils défilent dans leur cadre. */}
       <div class="mt-3 overflow-x-auto pb-1">
         <div class="flex w-max gap-1 sm:gap-3">
@@ -49,7 +79,7 @@ const steps = leveling.map((step) => {
             <div
               class:list={[
                 'bg-surface rounded-lg border p-1.5 sm:p-3',
-                tree.id === s.tree.id ? 'border-accent' : 'border-border',
+                s.treeIds.has(tree.id) ? 'border-accent' : 'border-border',
               ]}
             >
               <p class="mb-1.5 text-xs font-semibold sm:text-sm">
@@ -59,7 +89,7 @@ const steps = leveling.map((step) => {
                 <div class="flex gap-0.5 py-0.5 sm:gap-1.5">
                   {tier.map((talent) => {
                     const rank = s.ranks.get(talent.name) ?? 0;
-                    const isNew = talent.name === s.talent.name;
+                    const isNew = s.newNames.has(talent.name);
                     return (
                       <span class="relative" title={`${talent.name} ${rank}/${talent.max}`}>
                         <img
