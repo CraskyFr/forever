@@ -26,7 +26,7 @@ etat() {
   curl -s "${H[@]}" "$API/commits/$1/check-runs" | python3 -c '
 import sys, json
 runs = json.load(sys.stdin).get("check_runs", [])
-print(" ".join(f"{c[\"name\"]}={c[\"status\"]}/{c[\"conclusion\"]}" for c in runs) or "aucun",
+print(" ".join(c["name"] + "=" + c["status"] + "/" + str(c["conclusion"]) for c in runs) or "aucun",
       "FIN" if runs and all(c["status"] == "completed" for c in runs) else "")' 2>/dev/null || true
 }
 SHA=$(git rev-parse HEAD); r=""
