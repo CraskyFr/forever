@@ -1,11 +1,11 @@
 ---
 layout: ../layouts/GuideLayout.astro
 title: Compétences
-lead: Hybride 21 Discipline / 3 Sacré / 7 Ombre pour quêter jusqu'à 40, puis double spé Ombre et Sacré, et un build 34 Sacré / 17 Discipline à 60.
+lead: Hybride 21 Discipline / 3 Sacré / 7 Ombre pour quêter jusqu'à 40, puis double spé Ombre (quêtes) et Discipline (donjons), et Sacré à 60 pour les raids.
 ---
 
 import TalentTree from '../components/TalentTree.astro';
-import { leveling, ombre } from '../data/talents';
+import { discipline, leveling, ombre, sacre60 } from '../data/talents';
 
 ## Niveaux 10-40 : hybride solo (21 Discipline / 3 Sacré / 7 Ombre)
 
@@ -28,16 +28,19 @@ Au niveau 40, tes 31 points de la spé 1 vont tous en Ombre jusqu'à **Shadowfor
 
 <TalentTree steps={ombre} />
 
-## Spé 2 : soins (donjons)
+## Spé 2 : Discipline (donjons 40-60, 36 Discipline / 15 Sacré)
 
-**Spé 2 : Sacré (donjons).** Va tout droit jusqu'à **Prayer of Mending** (dernier talent Sacré, 31 points) : tu l'as pile au niveau 40. Ensuite, de 41 à 60 :
+Pour tes donjons de leveling, la Discipline est la plus solide pour garder le tank en vie : boucliers, Penance, Divine Aegis. Au niveau 40, tes 31 points de la spé 2 vont en Discipline jusqu'à **Power Infusion** ; de 41 à 60, ils vont en Sacré (Holy Specialization, Divine Fury, Twilight Focus), puis Power in Light et Improved Renew. Build de [Timesaver.gg](https://timesaver.gg/guides/wow-forever/priest/leveling) (« Discipline healer 40-60 », patch 1.60.1).
 
-- encore 3 points en Sacré (pour finir à 34) ;
-- 17 points en Discipline pour **Meditation**, Inner Focus et les talents de mana.
+<TalentTree steps={discipline} />
 
-Talents Sacré clés du build 60 (34 Sacré / 17 Discipline) : Prayer of Mending, Spiritual Guidance 5/5, Spiritual Healing 3/3, Litany of Light 2/2, Spirit of Redemption, Holy Nova, Searing Light 2/2, Holy Binding (dès 15 points Sacré).
+## À 60 : Sacré pour les raids
 
-> Pourquoi Sacré plutôt que Discipline à 60 ? Les classements actuels mettent Sacré en tier S pour les donjons 60 et les raids, un cran au-dessus de Discipline. Discipline reste jouable si tu préfères les boucliers.
+À 60, repasse ta spé 2 en **Sacré** pour le pré-raid et les raids : c'est la spé de soins la mieux classée pour les raids, avec **Prayer of Mending**, **Holy Binding** et Spiritual Guidance. Build raid de [Timesaver.gg](https://timesaver.gg/guides/wow-forever/priest/holy) (mis à jour le 5 décembre) ; la même source propose une variante donjons 21/30 (Penance et Improved Power Word: Shield à la place de Prayer of Mending et Twilight Focus).
+
+<TalentTree steps={sacre60} />
+
+En Sacré : Renew sur le tank, **Prayer of Mending** dès qu'elle est prête (recharge 10 s, rebondit jusqu'à 5 fois), Greater Heal en soin principal, Flash Heal seulement en urgence. **Litany of Light** rend de la mana quand tu alternes deux soins différents.
 
 ## Sorts indispensables
 

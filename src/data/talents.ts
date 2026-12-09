@@ -186,6 +186,64 @@ export const ombre: Step[] = [
   pas('60', 'Shadow Focus', 1),
 ];
 
+// Spé 2 Discipline, soins en donjon 40-60 (36 Discipline / 15 Sacré), d'après timesaver.gg
+// (« Discipline healer 40-60 », patch 1.60.1). Au niveau 40, 31 points en Discipline jusqu'à
+// Power Infusion, dans l'ordre 10-40 de la source ; ensuite l'ordre 41-60 de la source.
+export const discipline: Step[] = [
+  {
+    levels: '40',
+    note: "double spé : 31 points en Discipline jusqu'à Power Infusion",
+    picks: [
+      { talent: 'Wand Specialization', points: 2 },
+      { talent: 'Twin Disciplines', points: 5 },
+      { talent: 'Holy Precision', points: 1 },
+      { talent: 'Mental Strength', points: 2 },
+      { talent: 'Inner Focus', points: 1 },
+      { talent: 'Meditation', points: 3 },
+      { talent: 'Improved Power Word: Shield', points: 3 },
+      { talent: 'Mental Agility', points: 3 },
+      { talent: 'Soul Warding', points: 1 },
+      { talent: 'Penance', points: 1 },
+      { talent: 'Renewed Hope', points: 5 },
+      { talent: 'Divine Aegis', points: 3 },
+      { talent: 'Power Infusion', points: 1 },
+    ],
+  },
+  pas('41-45', 'Holy Specialization', 5),
+  pas('46-50', 'Divine Fury', 5),
+  pas('51-53', 'Twilight Focus', 3),
+  pas('54-58', 'Power in Light', 5),
+  pas('59-60', 'Improved Renew', 2),
+];
+
+// Spé Sacré à 60 pour les raids (17 Discipline / 34 Sacré), d'après timesaver.gg
+// (« Holy level 60 raid », mis à jour le 5 décembre 2026) : respec complet, rangée par rangée.
+export const sacre60: Step[] = [
+  {
+    levels: '60',
+    note: "respec de la spé 2 : 17 Discipline et 34 Sacré jusqu'à Prayer of Mending",
+    picks: [
+      { talent: 'Twin Disciplines', points: 5 },
+      { talent: 'Mental Strength', points: 5 },
+      { talent: 'Mental Agility', points: 3 },
+      { talent: 'Inner Focus', points: 1 },
+      { talent: 'Meditation', points: 3 },
+      { talent: 'Twilight Focus', points: 2 },
+      { talent: 'Improved Renew', points: 3 },
+      { talent: 'Holy Specialization', points: 5 },
+      { talent: 'Divine Fury', points: 5 },
+      { talent: 'Inspiration', points: 3 },
+      { talent: 'Improved Healing', points: 3 },
+      { talent: 'Holy Binding', points: 1 },
+      { talent: 'Litany of Light', points: 2 },
+      { talent: 'Spirit of Redemption', points: 1 },
+      { talent: 'Spiritual Guidance', points: 5 },
+      { talent: 'Spiritual Healing', points: 3 },
+      { talent: 'Prayer of Mending', points: 1 },
+    ],
+  },
+];
+
 // Où se trouve un talent : arbre, palier (1 en haut) et fiche.
 export function locate(name: string) {
   for (const tree of trees)
