@@ -1,0 +1,118 @@
+---
+// Build de leveling dessiné sur les arbres de talents : une étape par palier de niveaux, avec
+// l'arbre concerné (talent de l'étape entouré, talents déjà pris allumés), puis les trois arbres à 40.
+import { leveling, locate, trees, type TreeId } from '../data/talents';
+
+// Rangs pris après chaque étape, et contrôle du build au moment du build du site :
+// palier accessible (5 points par rangée dans l'arbre) et rang maximum respecté.
+const taken = new Map<string, number>();
+const spent: Record<TreeId, number> = { discipline: 0, sacre: 0, ombre: 0 };
+const steps = leveling.map((step) => {
+  const { tree, tier, talent } = locate(step.talent);
+  const needed = 5 * (tier - 1);
+  if (spent[tree.id] < needed)
+    throw new Error(`${step.talent} (palier ${tier}) demande ${needed} points en ${tree.name}`);
+  const rank = (taken.get(talent.name) ?? 0) + step.points;
+  if (rank > talent.max) throw new Error(`${step.talent} : ${rank}/${talent.max}`);
+  taken.set(talent.name, rank);
+  spent[tree.id] += step.points;
+  return { ...step, tree, tier, talent, rank, before: new Map(taken), spentInTree: spent[tree.id] };
+});
+const final = taken;
+---
+
+<ol class="not-prose border-border relative ml-5 space-y-8 border-l-2 pl-8">
+  {steps.map((s) => (
+    <li class="relative">
+      <img
+        src={`/icons/${s.talent.icon}.jpg`}
+        alt=""
+        width="44"
+        height="44"
+        loading="lazy"
+        class="ring-accent absolute top-0 -left-[3.15rem] size-11 rounded-md ring-2"
+      />
+      <p class="text-muted font-mono text-sm">Niveau {s.levels}</p>
+      <p class="text-lg font-semibold">
+        {s.talent.name}{' '}
+        <span class="text-accent">
+          {s.rank}/{s.talent.max}
+        </span>
+      </p>
+      <p class="text-muted text-sm">
+        {s.tree.name} · palier {s.tier} · {s.spentInTree} pts dans l'arbre
+        {s.note && <> · {s.note}</>}
+      </p>
+      <div class="border-border bg-surface mt-3 inline-block rounded-lg border p-3">
+        {s.tree.tiers.map((tier, i) => (
+          <div class="flex items-center gap-1.5 py-0.5">
+            <span class="text-muted w-5 font-mono text-[10px]">{i + 1}</span>
+            {tier.map((talent) => {
+              const rank = s.before.get(talent.name) ?? 0;
+              const isNew = talent.name === s.talent.name;
+              return (
+                <span class="relative" title={`${talent.name} ${rank}/${talent.max}`}>
+                  <img
+                    src={`/icons/${talent.icon}.jpg`}
+                    alt={`${talent.name} ${rank}/${talent.max}`}
+                    width="32"
+                    height="32"
+                    loading="lazy"
+                    class:list={[
+                      'size-8 rounded',
+                      isNew && 'ring-accent ring-2',
+                      rank === 0 && 'opacity-30 grayscale',
+                    ]}
+                  />
+                  {rank > 0 && (
+                    <span class="bg-bg text-fg absolute -right-1 -bottom-1 rounded px-0.5 font-mono text-[9px] leading-tight">
+                      {rank}
+                    </span>
+                  )}
+                </span>
+              );
+            })}
+          </div>
+        ))}
+      </div>
+    </li>
+  ))}
+</ol>
+
+<h2>Les trois arbres au niveau 40</h2>
+<div class="not-prose grid gap-4 sm:grid-cols-3">
+  {trees.map((tree) => (
+    <div class="border-border bg-surface rounded-lg border p-3">
+      <p class="mb-2 font-semibold">
+        {tree.name}{' '}
+        <span class="text-accent font-mono text-sm">
+          {tree.tiers.flat().reduce((n, x) => n + (final.get(x.name) ?? 0), 0)} pts
+        </span>
+      </p>
+      {tree.tiers.map((tier) => (
+        <div class="flex gap-1.5 py-0.5">
+          {tier.map((talent) => {
+            const rank = final.get(talent.name) ?? 0;
+            return (
+              <span class="relative" title={`${talent.name} ${rank}/${talent.max}`}>
+                <img
+                  src={`/icons/${talent.icon}.jpg`}
+                  alt={`${talent.name} ${rank}/${talent.max}`}
+                  width="32"
+                  height="32"
+                  loading="lazy"
+                  class:list={['size-8 rounded', rank === 0 && 'opacity-30 grayscale']}
+                />
+                {rank > 0 && (
+                  <span class="bg-bg text-fg absolute -right-1 -bottom-1 rounded px-0.5 font-mono text-[9px] leading-tight">
+                    {rank}
+                  </span>
+                )}
+              </span>
+            );
+          })}
+        </div>
+      ))}
+    </div>
+  ))}
+</div>

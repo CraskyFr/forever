@@ -1,0 +1,154 @@
+// Arbres de talents du prêtre sur WoW Forever (build 1.60.1, novembre 2026), d'après
+// wowclassicforever.info/talent/priest/ et classicwowforever.com/talents/priest/.
+// Les paliers (rangées) sont sûrs ; l'ordre dans une rangée est celui des calculateurs, pas
+// forcément la colonne du jeu (aucune source ne la donne).
+
+export type TreeId = 'discipline' | 'sacre' | 'ombre';
+
+export interface Talent {
+  name: string;
+  icon: string; // fichier de public/icons, sans .jpg
+  max: number;
+}
+
+export interface Tree {
+  id: TreeId;
+  name: string;
+  tiers: Talent[][]; // palier 1 en premier ; le palier N demande 5 × (N − 1) points dans l'arbre
+}
+
+const t = (name: string, max: number, icon: string): Talent => ({ name, max, icon });
+
+export const trees: Tree[] = [
+  {
+    id: 'discipline',
+    name: 'Discipline',
+    tiers: [
+      [
+        t('Power in Light', 5, 'spell_holy_searinglight'),
+        t('Wand Specialization', 2, 'inv_wand_01'),
+        t('Twin Disciplines', 5, 'spell_holy_sealofvengeance'),
+      ],
+      [
+        t('Silent Resolve', 3, 'spell_nature_manaregentotem'),
+        t('Holy Precision', 3, 'spell_holy_divineillumination'),
+        t('Mental Strength', 5, 'spell_nature_enchantarmor'),
+        t('Martyrdom', 2, 'spell_nature_tranquility'),
+      ],
+      [
+        t('Mental Agility', 3, 'ability_hibernation'),
+        t('Inner Focus', 1, 'spell_frost_windwalkon'),
+        t('Improved Power Word: Shield', 3, 'spell_holy_powerwordshield'),
+        t('Meditation', 3, 'spell_nature_sleep'),
+      ],
+      [
+        t('Improved Inner Fire', 3, 'spell_holy_innerfire'),
+        t('Improved Mana Burn', 2, 'spell_shadow_manaburn'),
+        t('Soul Warding', 1, 'spell_holy_pureofheart'),
+      ],
+      [t('Penance', 1, 'spell_holy_penance'), t('Renewed Hope', 5, 'spell_holy_holyprotection')],
+      [t('Divine Aegis', 3, 'spell_holy_devineaegis')],
+      [t('Power Infusion', 1, 'spell_holy_powerinfusion')],
+    ],
+  },
+  {
+    id: 'sacre',
+    name: 'Sacré',
+    tiers: [
+      [
+        t('Twilight Focus', 3, 'spell_holy_healingfocus'),
+        t('Improved Renew', 3, 'spell_holy_renew'),
+        t('Holy Specialization', 5, 'spell_holy_sealofsalvation'),
+      ],
+      [
+        t('Spell Warding', 5, 'spell_holy_spellwarding'),
+        t('Divine Fury', 5, 'spell_holy_sealofwrath'),
+      ],
+      [
+        t('Holy Nova', 1, 'spell_holy_holynova'),
+        t('Blessed Recovery', 3, 'spell_holy_blessedrecovery'),
+        t('Inspiration', 3, 'spell_holy_layonhands'),
+      ],
+      [
+        t('Holy Reach', 2, 'spell_holy_purify'),
+        t('Improved Healing', 3, 'spell_holy_heal02'),
+        t('Searing Light', 2, 'spell_holy_searinglightpriest'),
+        t('Holy Binding', 1, 'spell_holy_blindingheal'),
+      ],
+      [
+        t('Litany of Light', 2, 'inv_scroll_07'),
+        t('Spirit of Redemption', 1, 'inv_enchant_essenceeternallarge'),
+        t('Spiritual Guidance', 5, 'spell_holy_spiritualguidence'),
+      ],
+      [t('Spiritual Healing', 3, 'spell_nature_moonglow')],
+      [t('Prayer of Mending', 1, 'spell_holy_prayerofmendingtga')],
+    ],
+  },
+  {
+    id: 'ombre',
+    name: 'Ombre',
+    tiers: [
+      [
+        t('Shadow Focus', 5, 'spell_shadow_burningspirit'),
+        t('Blackout', 5, 'spell_shadow_gathershadows'),
+        t('Spirit Tap', 5, 'spell_shadow_requiem'),
+      ],
+      [
+        t('Improved Mind Blast', 5, 'spell_shadow_unholyfrenzy'),
+        t('Improved Shadow Word: Pain', 2, 'spell_shadow_shadowwordpain'),
+        t('Shadow Reach', 2, 'spell_shadow_chilltouch'),
+      ],
+      [
+        t('Improved Psychic Scream', 2, 'spell_shadow_psychicscream'),
+        t('Mind Flay', 1, 'spell_shadow_siphonmana'),
+        t('Improved Mind Flay', 2, 'spell_shadow_soulleech_2'),
+      ],
+      [
+        t('Dark Inspiration', 5, 'spell_warlock_demonsoul'),
+        t('Vampiric Embrace', 1, 'spell_shadow_unsummonbuilding'),
+        t('Shadow Weaving', 3, 'spell_shadow_blackplague'),
+      ],
+      [
+        t('Silence', 1, 'spell_shadow_impphaseshift'),
+        t('Devouring Contagion', 2, 'spell_shadow_devouringplague'),
+      ],
+      [
+        t('Early Demise', 2, 'spell_shadow_demonicfortitude'),
+        t('Darkness', 5, 'spell_shadow_twilight'),
+      ],
+      [t('Shadowform', 1, 'spell_shadow_shadowform')],
+    ],
+  },
+];
+
+export interface Step {
+  levels: string;
+  talent: string;
+  points: number; // rangs pris à cette étape
+  note?: string;
+}
+
+// Build hybride 21 Discipline / 3 Sacré / 7 Ombre, niveaux 10 à 40 (un point par niveau).
+export const leveling: Step[] = [
+  { levels: '10-11', talent: 'Wand Specialization', points: 2 },
+  { levels: '12-16', talent: 'Spirit Tap', points: 5 },
+  { levels: '17-18', talent: 'Improved Shadow Word: Pain', points: 2 },
+  { levels: '19-23', talent: 'Twin Disciplines', points: 5 },
+  { levels: '24-26', talent: 'Mental Strength', points: 3, note: '+Intelligence' },
+  { levels: '27-29', talent: 'Meditation', points: 3 },
+  { levels: '30-32', talent: 'Mental Agility', points: 3, note: 'sorts instantanés moins chers' },
+  { levels: '33', talent: 'Inner Focus', points: 1 },
+  { levels: '34-36', talent: 'Improved Power Word: Shield', points: 3 },
+  { levels: '37-39', talent: 'Twilight Focus', points: 3 },
+  { levels: '40', talent: 'Penance', points: 1 },
+];
+
+// Où se trouve un talent : arbre, palier (1 en haut) et fiche.
+export function locate(name: string) {
+  for (const tree of trees)
+    for (const [i, tier] of tree.tiers.entries()) {
+      const talent = tier.find((x) => x.name === name);
+      if (talent) return { tree, tier: i + 1, talent };
+    }
+  throw new Error(`Talent inconnu : ${name}`);
+}
