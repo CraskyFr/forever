@@ -14,6 +14,8 @@ npm run format   # Prettier (100 caractères, quotes simples) ; format:check pou
 
 Sur aubrais, pas de Node installé : `docker run --rm -u 1000:1000 -v "$PWD":/app -w /app node:22-alpine npm run build`.
 
+Dépôt https://github.com/CraskyFr/forever, projet Vercel `forever` (équipe Salamander, production = `main`). Push depuis aubrais : jeton GitHub limité à ce dépôt (Contents, Pull requests, Workflows) dans `~/.config/forever/github-token` (600, ne jamais l'afficher), lu par le `credential.helper` du dépôt ; pas de `gh` : PR par l'API (`curl` avec ce jeton).
+
 ## Structure
 
 - `src/pages/*.mdx` : une page du guide par fichier (accueil, leveling, compétences, soins, stuff, métiers), gabarit `src/layouts/GuideLayout.astro` (frontmatter `title`, `lead`)
