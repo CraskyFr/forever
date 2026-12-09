@@ -1,0 +1,74 @@
+---
+layout: ../layouts/GuideLayout.astro
+title: En jeu
+lead: "L'essentiel à garder ouvert dans un onglet pendant que tu joues : quoi lancer, ce qu'il faut surveiller, et trois macros."
+---
+
+## Solo
+
+**10-40 (hybride, baguette)**
+
+1. Power Word: Shield
+2. Mind Blast
+3. Shadow Word: Pain
+4. Baguette jusqu'au bout (reste **immobile 0,5 s** avant qu'elle tire)
+
+Plusieurs mobs : SW:P sur chacun, tue-en un vite pour Spirit Tap, finis à la baguette.
+
+**40-60 (Ombre)** : Shield → Mind Blast → SW:P → SW:Death et Mind Blast dès qu'ils reviennent → Mind Flay entre les deux.
+
+**Ça tourne mal** : Psychic Scream (dans un endroit dégagé), Fade, puis Shield et Heal sur toi.
+
+## En groupe (heal)
+
+| Situation                  | Sort                                                     |
+| -------------------------- | -------------------------------------------------------- |
+| Tout le temps sur le tank  | Renew ; Prayer of Mending dès que tu l'as                |
+| Soin normal                | **Heal** (le plus rentable en mana)                      |
+| Quelqu'un va mourir        | Flash Heal, ou **Divine Grace** s'il est sous 50 %       |
+| Tank et toi blessés        | Flash Heal sur le tank (Holy Binding te soigne aussi)    |
+| Presque tout le groupe bas | Prayer of Healing                                        |
+| Tu prends l'aggro          | Fade (10 s : le tank doit reprendre le mob avant la fin) |
+| Boss qui fear              | Fear Ward sur le tank avant le pull                      |
+| Poison, maladie, magie     | Abolish/Cure Disease, Dispel Magic                       |
+
+Bois entre chaque pull.
+
+## À surveiller
+
+| Quoi                   | Recharge ou durée                                                   |
+| ---------------------- | ------------------------------------------------------------------- |
+| Weakened Soul (Shield) | 15 s avant de re-bouclier la même cible (Divine Grace l'efface)     |
+| Mind Blast             | 8 s                                                                 |
+| Psychic Scream, Fade   | 30 s                                                                |
+| Fear Ward              | dure 3 min, recharge 3 min                                          |
+| Inner Focus            | 3 min : le prochain sort est gratuit, garde-le pour un Greater Heal |
+| Will to Survive        | 3 min : retire un étourdissement                                    |
+| Divine Grace           | 5 ou 10 min selon les sources                                       |
+
+Valeurs de Classic pour Weakened Soul, Mind Blast, Psychic Scream, Fade et Inner Focus : vérifie l'infobulle en jeu, Forever a pu les changer.
+
+## Trois macros
+
+Crée-les avec `/macro`. Si ton jeu est en français, remplace les noms anglais par ceux de ton grimoire (le plus simple : ouvre le grimoire et fais Maj+clic sur le sort pendant que tu écris la macro).
+
+**Baguette sans couper** : relancer la touche ne l'arrête pas.
+
+```
+#showtooltip
+/cast !Shoot
+```
+
+**Bouclier au survol** : sur la barre de vie (ou le personnage) que tu survoles, sinon sur ta cible.
+
+```
+#showtooltip Power Word: Shield
+/cast [@mouseover,help,nodead][help] Power Word: Shield
+```
+
+**Renew au survol** : même principe, pour garder le tank sous Renew sans le cibler.
+
+```
+#showtooltip Renew
+/cast [@mouseover,help,nodead][help] Renew
+```

@@ -139,7 +139,8 @@
   content: none;
 }
 
-.prose code {
+/* Seulement en ligne : les blocs de macros gardent leur fond sombre. */
+.prose :not(pre) > code {
   @apply bg-accent-soft rounded px-1 py-0.5 font-medium;
 }
 
