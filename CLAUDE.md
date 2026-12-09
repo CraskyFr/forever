@@ -33,3 +33,7 @@ En ligne sur https://forever.paulbodin.fr (CNAME `forever` chez OVH vers Vercel 
 
 Chaque mercredi, `/usr/local/bin/forever-veille.sh` (crontab paul sur aubrais) lance Claude Code sans interaction avec `scripts/veille-hotfix.md` : lecture des hotfixes du prêtre depuis la dernière veille, correction du site sur une branche `veille/AAAA-MM-JJ`, puis `scripts/livrer.sh` pousse, ouvre la PR, attend la CI et fusionne si elle est verte ; Paul est prévenu par ntfy (rien les semaines sans changement). `-n` = simulation. Log `~/logs/forever-veille.log`, date de la dernière veille dans `~/.local/state/aubrais/forever-veille`.
 
+## Version de RXPGuides
+
+Paul utilise la version **payante** de RXPGuides, téléchargée depuis son compte RestedXP (la version gratuite de GitHub/CurseForge n'a pas les routes 20-60, ne pas la recommander). Les chapitres du site viennent de son archive 4.11.36 ; on n'en publie que la structure (noms, niveaux, donjons), jamais le contenu des étapes. Pour mettre à jour, Paul envoie la nouvelle archive.
+
