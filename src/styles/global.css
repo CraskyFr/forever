@@ -114,10 +114,23 @@
   --tw-prose-td-borders: var(--border);
 }
 
-/* Tableaux larges : ils défilent dans leur cadre sur téléphone au lieu d'élargir la page. */
-.prose table {
-  display: block;
-  overflow-x: auto;
+/* Tableaux larges : ils défilent dans leur cadre sur téléphone au lieu d'élargir la page
+   (sur grand écran, ils restent des tableaux pleine largeur). */
+@media (width < 40rem) {
+  .prose table {
+    display: block;
+    overflow-x: auto;
+  }
+}
+
+/* Les encadrés sont des avertissements, pas des citations : ni guillemets ni italique. */
+.prose blockquote {
+  font-style: normal;
+}
+
+.prose blockquote p::before,
+.prose blockquote p::after {
+  content: none;
 }
 
 /* Effet feuille (écran large) : le contenu repose sur une colonne au fond normal, bordée
