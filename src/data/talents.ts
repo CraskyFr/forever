@@ -121,26 +121,69 @@ export const trees: Tree[] = [
   },
 ];
 
-export interface Step {
-  levels: string;
+export interface Pick {
   talent: string;
   points: number; // rangs pris à cette étape
+}
+
+export interface Step {
+  levels: string;
+  picks: Pick[]; // un talent par niveau en général ; plusieurs au moment d'une (double) spé
   note?: string;
 }
 
+const pas = (levels: string, talent: string, points: number, note?: string): Step => ({
+  levels,
+  picks: [{ talent, points }],
+  note,
+});
+
 // Build hybride 21 Discipline / 3 Sacré / 7 Ombre, niveaux 10 à 40 (un point par niveau).
 export const leveling: Step[] = [
-  { levels: '10-11', talent: 'Wand Specialization', points: 2 },
-  { levels: '12-16', talent: 'Spirit Tap', points: 5 },
-  { levels: '17-18', talent: 'Improved Shadow Word: Pain', points: 2 },
-  { levels: '19-23', talent: 'Twin Disciplines', points: 5 },
-  { levels: '24-26', talent: 'Mental Strength', points: 3, note: '+Intelligence' },
-  { levels: '27-29', talent: 'Meditation', points: 3 },
-  { levels: '30-32', talent: 'Mental Agility', points: 3, note: 'sorts instantanés moins chers' },
-  { levels: '33', talent: 'Inner Focus', points: 1 },
-  { levels: '34-36', talent: 'Improved Power Word: Shield', points: 3 },
-  { levels: '37-39', talent: 'Twilight Focus', points: 3 },
-  { levels: '40', talent: 'Penance', points: 1 },
+  pas('10-11', 'Wand Specialization', 2),
+  pas('12-16', 'Spirit Tap', 5),
+  pas('17-18', 'Improved Shadow Word: Pain', 2),
+  pas('19-23', 'Twin Disciplines', 5),
+  pas('24-26', 'Mental Strength', 3, '+Intelligence'),
+  pas('27-29', 'Meditation', 3),
+  pas('30-32', 'Mental Agility', 3, 'sorts instantanés moins chers'),
+  pas('33', 'Inner Focus', 1),
+  pas('34-36', 'Improved Power Word: Shield', 3),
+  pas('37-39', 'Twilight Focus', 3),
+  pas('40', 'Penance', 1),
+];
+
+// Spé Ombre 40-60 (17 Discipline / 34 Ombre), d'après timesaver.gg (patch 1.60.1, 8 décembre 2026).
+// Au niveau 40, les 31 points vont d'un coup en Ombre jusqu'à Shadowform (rangée par rangée) ;
+// ensuite l'ordre 41-60 de la source.
+export const ombre: Step[] = [
+  {
+    levels: '40',
+    note: 'double spé : 31 points en Ombre, rangée par rangée',
+    picks: [
+      { talent: 'Shadow Focus', points: 3 },
+      { talent: 'Spirit Tap', points: 5 },
+      { talent: 'Improved Shadow Word: Pain', points: 2 },
+      { talent: 'Shadow Reach', points: 2 },
+      { talent: 'Mind Flay', points: 1 },
+      { talent: 'Improved Mind Flay', points: 2 },
+      { talent: 'Dark Inspiration', points: 3 },
+      { talent: 'Vampiric Embrace', points: 1 },
+      { talent: 'Shadow Weaving', points: 3 },
+      { talent: 'Silence', points: 1 },
+      { talent: 'Devouring Contagion', points: 2 },
+      { talent: 'Darkness', points: 5 },
+      { talent: 'Shadowform', points: 1 },
+    ],
+  },
+  pas('41-42', 'Wand Specialization', 2),
+  pas('43-47', 'Twin Disciplines', 5),
+  pas('48-50', 'Mental Strength', 3),
+  pas('51', 'Inner Focus', 1),
+  pas('52-54', 'Meditation', 3),
+  pas('55-57', 'Mental Agility', 3),
+  pas('58-59', 'Dark Inspiration', 2),
+  pas('60', 'Shadow Focus', 1),
 ];
 
 // Où se trouve un talent : arbre, palier (1 en haut) et fiche.

@@ -5,6 +5,7 @@ lead: Hybride 21 Discipline / 3 Sacré / 7 Ombre pour quêter jusqu'à 40, puis 
 ---
 
 import TalentTree from '../components/TalentTree.astro';
+import { leveling, ombre } from '../data/talents';
 
 ## Niveaux 10-40 : hybride solo (21 Discipline / 3 Sacré / 7 Ombre)
 
@@ -12,7 +13,7 @@ C'est le build le plus recommandé pour quêter : la baguette fait l'essentiel d
 
 Chaque étape montre les trois arbres : le talent du palier de niveaux est en surbrillance dorée (son arbre aussi), ceux déjà pris sont allumés avec leur rang, les autres sont grisés ; le chiffre à côté du nom de l'arbre est le total de points dedans. La dernière étape montre donc le build complet du niveau 40. Les rangées sont celles du jeu ; dans une rangée, l'ordre des icônes est celui des calculateurs Forever, pas forcément la colonne exacte.
 
-<TalentTree />
+<TalentTree steps={leveling} />
 
 - Ordre indicatif : les sources s'accordent sur le contenu (21/3/7), pas sur l'ordre exact. Si un palier bloque un talent, prends le suivant.
 - **Variante si tu soignes beaucoup de donjons avant 40** : mets les points Discipline d'abord pour avoir **Penance** (palier 5 : 20 points en Discipline) vers 30, au prix de Spirit Tap. Penance soigne ou fait des dégâts, mais elle a été nerfée.
@@ -21,7 +22,13 @@ Chaque étape montre les trois arbres : le talent du palier de niveaux est en su
 
 Au niveau 40, achète la **Double spécialisation** (50 po chez le maître de classe, en ville). Les resets de talents classiques coûtent 1 po au début puis de plus en plus cher (jusqu'à 50 po) : la double spé t'évite de payer à chaque fois.
 
-**Spé 1 : Ombre (quêtes 40-60).** 31 points pour Shadowform : Spirit Tap, Improved Shadow Word: Pain, Improved Mind Blast, Mind Flay, Vampiric Embrace, Shadow Weaving, Darkness, Shadowform. Les points restants en Discipline (Wand Specialization, Meditation).
+## Spé 1 : Ombre (quêtes 40-60, 17 Discipline / 34 Ombre)
+
+Au niveau 40, tes 31 points de la spé 1 vont tous en Ombre jusqu'à **Shadowform** ; de 41 à 60, les points vont en Discipline (baguette, mana), puis compléter Dark Inspiration et Shadow Focus. Build de [Timesaver.gg](https://timesaver.gg/guides/wow-forever/priest/leveling) (patch 1.60.1, mis à jour le 8 décembre) ; au niveau 40, l'ordre dans la spé est rangée par rangée.
+
+<TalentTree steps={ombre} />
+
+## Spé 2 : soins (donjons)
 
 **Spé 2 : Sacré (donjons).** Va tout droit jusqu'à **Prayer of Mending** (dernier talent Sacré, 31 points) : tu l'as pile au niveau 40. Ensuite, de 41 à 60 :
 

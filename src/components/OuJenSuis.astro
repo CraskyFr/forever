@@ -8,7 +8,8 @@ import { donjons, paliers } from '../data/progression';
 
 const talents = leveling.map((s) => {
   const [min, max = min] = s.levels.split('-').map(Number);
-  return { ...s, min, max, icon: locate(s.talent).talent.icon };
+  const { talent, points } = s.picks[0]; // une seule pioche par étape en 10-40
+  return { levels: s.levels, talent, points, min, max, icon: locate(talent).talent.icon };
 });
 ---
 
