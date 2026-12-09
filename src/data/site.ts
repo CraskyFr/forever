@@ -10,6 +10,7 @@ export const site = {
 export const nav = [
   { href: '/', label: 'Accueil' },
   { href: '/leveling/', label: 'Leveling' },
+  { href: '/donjons/', label: 'Donjons' },
   { href: '/competences/', label: 'Compétences' },
   { href: '/soins/', label: 'Soins' },
   { href: '/stuff/', label: 'Stuff' },
