@@ -28,3 +28,8 @@ En ligne sur https://forever.paulbodin.fr (CNAME `forever` chez OVH vers Vercel 
 - En MDX, pas de `<` ni d'accolades dans le texte (interprétés comme du code).
 - Infos Forever incertaines : le dire dans la page (« à confirmer en jeu »), jamais de chiffre inventé ; mettre `asOf` à jour à chaque révision du contenu.
 - Git : comme le portfolio, branche de feature, fusion dans `main` par PR une fois la CI verte. Paul apparaît seul sur GitHub : son identité Git, aucune ligne `Co-Authored-By` ni mention de Claude dans les commits et les PR.
+
+## Veille des hotfixes (automatique)
+
+Chaque mercredi, `/usr/local/bin/forever-veille.sh` (crontab paul sur aubrais) lance Claude Code sans interaction avec `scripts/veille-hotfix.md` : lecture des hotfixes du prêtre depuis la dernière veille, correction du site sur une branche `veille/AAAA-MM-JJ`, puis `scripts/livrer.sh` pousse, ouvre la PR, attend la CI et fusionne si elle est verte ; Paul est prévenu par ntfy (rien les semaines sans changement). `-n` = simulation. Log `~/logs/forever-veille.log`, date de la dernière veille dans `~/.local/state/aubrais/forever-veille`.
+
