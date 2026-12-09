@@ -20,6 +20,7 @@ export const donjons: Donjon[] = [
   { nom: 'City of Dalaran', min: 28, max: 33, obligatoire: true },
   { nom: 'Gnomeregan', min: 29, max: 38, obligatoire: true },
   { nom: 'Razorfen Downs', min: 40, max: 50, obligatoire: true },
+  { nom: "Krol'dok Stronghold", min: 42, max: 46, obligatoire: true },
   { nom: 'Uldaman', min: 42, max: 52, obligatoire: true },
   { nom: "Zul'Farrak", min: 44, max: 54, obligatoire: true },
   { nom: 'Maraudon', min: 45, max: 57, obligatoire: true },
