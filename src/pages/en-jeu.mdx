@@ -1,7 +1,7 @@
 ---
 layout: ../layouts/GuideLayout.astro
 title: En jeu
-lead: "L'essentiel à garder ouvert dans un onglet pendant que tu joues : quoi lancer, ce qu'il faut surveiller, et trois macros."
+lead: "L'essentiel à garder ouvert dans un onglet pendant que tu joues : quoi lancer, ce qu'il faut surveiller, et les macros utiles."
 ---
 
 ## Solo
@@ -48,9 +48,11 @@ Bois entre chaque pull.
 
 Valeurs de Classic pour Weakened Soul, Mind Blast, Psychic Scream, Fade et Inner Focus : vérifie l'infobulle en jeu, Forever a pu les changer.
 
-## Trois macros
+## Macros
 
-Crée-les avec `/macro`. Si ton jeu est en français, remplace les noms anglais par ceux de ton grimoire (le plus simple : ouvre le grimoire et fais Maj+clic sur le sort pendant que tu écris la macro).
+Crée-les avec `/macro`. Si ton jeu est en français, remplace les noms anglais par ceux de ton grimoire : le plus simple est d'ouvrir le grimoire et de faire Maj+clic sur le sort pendant que tu écris la macro. Avec VuhDo (page [Addons](/addons/)), les soins au clic remplacent la plupart de ces macros ; elles restent utiles sur ta barre d'action.
+
+### Solo
 
 **Baguette sans couper** : relancer la touche ne l'arrête pas.
 
@@ -59,16 +61,46 @@ Crée-les avec `/macro`. Si ton jeu est en français, remplace les noms anglais 
 /cast !Shoot
 ```
 
-**Bouclier au survol** : sur la barre de vie (ou le personnage) que tu survoles, sinon sur ta cible.
+### Soins au survol
+
+Chaque macro soigne la barre de vie (ou le personnage) que tu survoles, sinon ta cible si c'est un allié, sinon toi. Change seulement le nom du sort pour en faire une par soin.
+
+```
+#showtooltip Heal
+/cast [@mouseover,help,nodead][help,nodead][@player] Heal
+```
+
+À dupliquer pour **Flash Heal**, **Renew**, **Power Word: Shield**, **Dispel Magic**, **Abolish Disease** et **Divine Grace** (Divine Grace ne se lance pas sur toi : enlève `[@player]`).
+
+### Rang inférieur pour économiser la mana
+
+Sur un tank qui perd peu de vie, un rang plus faible de Heal soigne assez pour bien moins de mana :
+
+```
+#showtooltip Heal
+/cast [@mouseover,help,nodead][help,nodead][@player] Heal(Rank 2)
+```
+
+Dans un jeu en français, le rang s'écrit `(Rang 2)`.
+
+### Sur le tank (cible de focalisation)
+
+Tape `/focus` en ciblant le tank en début de donjon ; ces macros visent alors le tank sans le cibler :
+
+```
+#showtooltip Fear Ward
+/cast [@focus,help,nodead][help] Fear Ward
+```
 
 ```
 #showtooltip Power Word: Shield
-/cast [@mouseover,help,nodead][help] Power Word: Shield
+/cast [@focus,help,nodead][help] Power Word: Shield
 ```
 
-**Renew au survol** : même principe, pour garder le tank sous Renew sans le cibler.
+### Prévenir le groupe quand ta mana est basse
 
 ```
-#showtooltip Renew
-/cast [@mouseover,help,nodead][help] Renew
+/run local m=UnitPower("player",0)/UnitPowerMax("player",0) if m<0.3 then SendChatMessage("Mana basse ("..floor(m*100).." %), on attend que je boive","PARTY") end
 ```
+
+Elle n'écrit rien si ta mana dépasse 30 %.
