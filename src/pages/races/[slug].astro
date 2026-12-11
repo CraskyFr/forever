@@ -1,0 +1,55 @@
+---
+import FicheLayout from '../../layouts/FicheLayout.astro';
+import { races, type Race } from '../../data/races';
+import { classes } from '../../data/classes';
+
+export function getStaticPaths() {
+  return races.map((r) => ({ params: { slug: r.slug }, props: { r } }));
+}
+
+const { r } = Astro.props as { r: Race };
+// Le prêtre a son guide complet (le reste du site) ; les autres classes, une fiche courte.
+const lien = (slug: string) => (slug === 'pretre' ? '/' : `/classes/${slug}/`);
+const nom = (slug: string) => {
+  if (slug === 'pretre') return 'Prêtre';
+  const c = classes.find((x) => x.slug === slug);
+  if (!c) throw new Error(`Race ${r.slug} : classe inconnue « ${slug} » (src/data/classes.ts)`);
+  return c.nom;
+};
+---
+
+<FicheLayout title={r.nom} lead={r.conseil}>
+  <p>
+    <strong>Classes jouables</strong> :{' '}
+    {r.classes.map((slug, i) => (
+      <>
+        {i > 0 && ', '}
+        <a href={lien(slug)}>{nom(slug)}</a>
+      </>
+    ))}
+    .
+  </p>
+  <p>
+    <strong>Départ</strong> : {r.depart}. Premier chapitre RestedXP : <strong>{r.rxp}</strong>.
+  </p>
+
+  <h2>Raciaux</h2>
+  <ul>
+    {r.raciaux.map((x) => (
+      <li>
+        <strong>{x.nom}</strong> : {x.effet}
+      </li>
+    ))}
+  </ul>
+
+  <p>
+    Sources :{' '}
+    {r.sources.map((s, i) => (
+      <>
+        {i > 0 && ', '}
+        <a href={s.url}>{s.nom}</a>
+      </>
+    ))}
+    .
+  </p>
+</FicheLayout>

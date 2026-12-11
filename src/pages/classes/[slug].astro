@@ -1,0 +1,86 @@
+---
+import FicheLayout from '../../layouts/FicheLayout.astro';
+import { classes, type Classe } from '../../data/classes';
+import { races } from '../../data/races';
+
+export function getStaticPaths() {
+  return classes.map((c) => ({ params: { slug: c.slug }, props: { c } }));
+}
+
+const { c } = Astro.props as { c: Classe };
+const jouablePar = races.filter((r) => r.classes.includes(c.slug));
+---
+
+<FicheLayout title={c.nom} lead={c.resume}>
+  <p>
+    <strong>Rôles</strong> : {c.roles}. <strong>Races Alliance</strong> :{' '}
+    {jouablePar.map((r, i) => (
+      <>
+        {i > 0 && ', '}
+        <a href={`/races/${r.slug}/`}>{r.nom}</a>
+      </>
+    ))}
+    .
+  </p>
+
+  <h2>Pour monter</h2>
+  <p>
+    <strong>{c.leveling.spe}</strong> : {c.leveling.talents}
+  </p>
+  <p>
+    <strong>Statistiques</strong> : {c.stats.leveling}
+  </p>
+  <p>
+    <strong>Équipement</strong> : {c.equipement}
+  </p>
+  <ul>
+    {c.conseils.map((x) => (
+      <li>{x}</li>
+    ))}
+  </ul>
+
+  <h2>Au niveau 60</h2>
+  <table>
+    <thead>
+      <tr>
+        <th>Rôle</th>
+        <th>Spé</th>
+        <th>À retenir</th>
+      </tr>
+    </thead>
+    <tbody>
+      {c.a60.map((s) => (
+        <tr>
+          <td>{s.role}</td>
+          <td>{s.spe}</td>
+          <td>{s.detail}</td>
+        </tr>
+      ))}
+    </tbody>
+  </table>
+  <p>
+    <strong>Statistiques</strong> : {c.stats.a60}
+  </p>
+
+  {c.forever.length > 0 && (
+    <>
+      <h2>Ce qui change dans Forever</h2>
+      <ul>
+        {c.forever.map((x) => (
+          <li>{x}</li>
+        ))}
+      </ul>
+    </>
+  )}
+
+  <p>
+    Sources :{' '}
+    {c.sources.map((s, i) => (
+      <>
+        {i > 0 && ', '}
+        <a href={s.url}>{s.nom}</a>
+      </>
+    ))}
+    .
+  </p>
+</FicheLayout>

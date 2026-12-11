@@ -1,0 +1,28 @@
+---
+// Gabarit des fiches générées (classes, races) : même présentation que les pages du guide.
+import BaseLayout from './BaseLayout.astro';
+import Container from '../components/Container.astro';
+
+interface Props {
+  title: string;
+  lead: string;
+  fil?: boolean; // lien de retour vers l'index (pas sur l'index lui-même)
+}
+
+const { title, lead, fil = true } = Astro.props;
+---
+
+<BaseLayout title={title} description={lead}>
+  <Container class="py-12 sm:py-16">
+    <p class="text-muted text-sm">
+      <a href="/classes/" class="text-accent underline">
+        Classes et races
+      </a>
+    </p>
+    <h1 class="mt-2 text-3xl font-semibold tracking-tight sm:text-4xl">{title}</h1>
+    <p class="text-muted mt-4 max-w-2xl text-lg">{lead}</p>
+    <article class="prose prose-neutral prose-headings:tracking-tight prose-h2:mt-12 prose-table:text-sm mt-10 max-w-none">
+      <slot />
+    </article>
+  </Container>
+</BaseLayout>
