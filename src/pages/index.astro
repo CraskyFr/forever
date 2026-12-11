@@ -1,0 +1,93 @@
+---
+// Accueil : choix de la classe. Le prêtre a son guide complet ; les autres classes, leur fiche courte
+// en attendant leur guide. Le dernier choix est retenu dans le navigateur (« Reprendre »).
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Container from '../components/Container.astro';
+import { classes } from '../data/classes';
+import { guides } from '../data/site';
+
+const choix = [
+  { slug: 'pretre', nom: 'Prêtre', icone: 'spell_holy_penance', roles: 'Soin, DPS à distance' },
+  ...classes.map(({ slug, nom, icone, roles }) => ({ slug, nom, icone, roles })),
+].map((c) => ({
+  ...c,
+  href: guides[c.slug] ? `/${c.slug}/` : `/classes/${c.slug}/`,
+  complet: !!guides[c.slug],
+}));
+---
+
+<BaseLayout>
+  <Container class="py-12 sm:py-16">
+    <h1 class="text-3xl font-semibold tracking-tight sm:text-4xl">Quelle classe joues-tu ?</h1>
+    <p class="text-muted mt-4 max-w-2xl text-lg">
+      Guides pour WoW Forever côté Alliance : leveling avec RestedXP, donjons, talents, stuff et
+      raids, du niveau 1 au 60.
+    </p>
+    <p data-reprendre hidden class="mt-6">
+      <a class="bg-accent text-bg inline-block rounded-md px-4 py-2 font-semibold" href="/">
+        Reprendre
+      </a>
+    </p>
+    <div class="mt-8 grid gap-3 sm:grid-cols-3">
+      {choix.map((c) => (
+        <a
+          href={c.href}
+          data-classe={c.slug}
+          data-nom={c.nom}
+          class="border-border bg-surface hover:border-accent flex items-center gap-3 rounded-lg border p-4 transition-colors"
+        >
+          <img
+            src={`/icons/${c.icone}.jpg`}
+            alt=""
+            width="40"
+            height="40"
+            class="size-10 rounded"
+          />
+          <span>
+            <strong>{c.nom}</strong>
+            <br />
+            <span class="text-muted text-sm">
+              {c.complet ? 'Guide complet' : 'Fiche courte, guide à venir'}
+            </span>
+          </span>
+        </a>
+      ))}
+    </div>
+    <p class="text-muted mt-8 text-sm">
+      Races de l'Alliance, raciaux et zones de départ :{' '}
+      <a href="/classes/" class="text-accent underline">
+        Classes et races
+      </a>
+      .
+    </p>
+  </Container>
+</BaseLayout>
+
+<script>
+  // Retient la classe choisie et propose de la reprendre à la visite suivante.
+  const lire = (cle: string) => {
+    try {
+      return localStorage.getItem(cle);
+    } catch {
+      return null;
+    }
+  };
+  const ecrire = (cle: string, v: string) => {
+    try {
+      localStorage.setItem(cle, v);
+    } catch {}
+  };
+  document
+    .querySelectorAll<HTMLAnchorElement>('[data-classe]')
+    .forEach((a) => a.addEventListener('click', () => ecrire('forever:classe', a.dataset.classe!)));
+  const precedente = document.querySelector<HTMLAnchorElement>(
+    `[data-classe="${lire('forever:classe')}"]`,
+  );
+  if (precedente) {
+    const p = document.querySelector<HTMLElement>('[data-reprendre]')!;
+    const lien = p.querySelector('a')!;
+    lien.href = precedente.href;
+    lien.textContent = `Reprendre : ${precedente.dataset.nom}`;
+    p.hidden = false;
+  }
+</script>
