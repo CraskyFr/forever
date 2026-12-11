@@ -1,0 +1,59 @@
+---
+import GuideLayout from '../../layouts/GuideLayout.astro';
+import { cheminsGuides } from '../../data/guides';
+import type { GuideClasse } from '../../data/guides/types';
+
+export const getStaticPaths = cheminsGuides;
+const { g } = Astro.props as { g: GuideClasse };
+---
+
+<GuideLayout
+  frontmatter={{
+    title: 'Stuff',
+    lead: "L'équipement à viser pendant le leveling (Alliance), puis le pré-raid au niveau 60.",
+  }}
+>
+  <p>
+    Active les poids <strong>Item Upgrades</strong> de RestedXP (page{' '}
+    <a href={`/${g.slug}/leveling/`}>Leveling</a>) : ils comparent chaque récompense à ce que tu
+    portes.
+  </p>
+  {g.stuff.map((t) => (
+    <>
+      <h2>{t.tranche}</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Emplacement</th>
+            <th>Objet (où le trouver)</th>
+          </tr>
+        </thead>
+        <tbody>
+          {t.pieces.map((p) => (
+            <tr>
+              <td>{p.emplacement}</td>
+              <td>{p.objet}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </>
+  ))}
+  <h2>Pré-raid au niveau 60</h2>
+  <table>
+    <thead>
+      <tr>
+        <th>Emplacement</th>
+        <th>Objet (où le trouver)</th>
+      </tr>
+    </thead>
+    <tbody>
+      {g.bis60.map((p) => (
+        <tr>
+          <td>{p.emplacement}</td>
+          <td>{p.objet}</td>
+        </tr>
+      ))}
+    </tbody>
+  </table>
+</GuideLayout>

@@ -1,9 +1,9 @@
-Tu fais la veille hebdomadaire des hotfixes de WoW Forever pour le site de ce dépôt (guide du prêtre Humain Alliance, voir CLAUDE.md). Tu tournes sans personne pour répondre : ne pose aucune question, n'attends aucune confirmation.
+Tu fais la veille hebdomadaire des hotfixes de WoW Forever pour le site de ce dépôt (guides des 9 classes de l'Alliance, voir CLAUDE.md). Tu tournes sans personne pour répondre : ne pose aucune question, n'attends aucune confirmation.
 
 Dernière veille : {{DEPUIS}}. Aujourd'hui : {{AUJOURDHUI}}.
 
-1. Cherche les notes de patch et hotfixes de WoW Forever publiés depuis la dernière veille (Blizzard en priorité : forums et news officiels ; sinon classicwowforever.com/class-changes/priest/, wofwforever.com, timesaver.gg, wowforeverguides.com). Ouvre les pages, ne te fie pas aux extraits de recherche.
-2. Garde seulement ce qui change une information écrite sur le site : sorts du prêtre (niveau, effet, recharge), talents du prêtre (palier, rangs, ajout, retrait), builds (src/data/talents.ts), donjons (niveaux, statut dans RestedXP, quêtes, loot prêtre), routes RestedXP, coûts (monture, double spé), règles d'XP. Ignore le reste (autres classes, PvP, bugs sans effet sur le guide).
+1. Cherche les notes de patch et hotfixes de WoW Forever publiés depuis la dernière veille (Blizzard en priorité : forums et news officiels ; sinon classicwowforever.com/class-changes/<classe>/, wofwforever.com, timesaver.gg, wowforeverguides.com). Ouvre les pages, ne te fie pas aux extraits de recherche.
+2. Garde seulement ce qui change une information écrite sur le site : sorts et talents des classes jouables à l'Alliance (niveau, effet, recharge, palier, rangs, ajout, retrait), builds (prêtre : src/data/talents.ts ; autres classes : src/data/guides/<classe>.ts, vérifiables avec `node --experimental-strip-types scripts/verifier-guide.ts <classe>`), donjons et raids (niveaux, statut dans RestedXP, quêtes, loot ; communs : src/components/ReglesDonjons.mdx, RaidCommun.mdx), routes RestedXP (src/components/RxpCommun.astro), coûts (monture, double spé), règles d'XP. Ignore le reste (Horde, PvP, bugs sans effet sur le guide).
 3. Si rien ne touche le site : ne modifie aucun fichier, et termine ta réponse par exactement deux lignes :
    STATUT: RIEN
    RESUME: <une phrase : ce que tu as lu et pourquoi rien ne change>

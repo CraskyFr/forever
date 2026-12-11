@@ -1,19 +1,21 @@
 ---
 // Build dessiné sur les arbres de talents : une étape par palier de niveaux, avec les trois arbres
 // (talents de l'étape en surbrillance, talents déjà pris allumés avec leur rang).
-import { locate, trees, type Step, type TreeId } from '../data/talents';
+import { locate, trees as arbresPretre, type Step, type Tree } from '../data/talents';
 
 interface Props {
   steps: Step[];
+  arbres?: Tree[]; // arbres de la classe ; par défaut ceux du prêtre
 }
+const trees = Astro.props.arbres ?? arbresPretre;
 
 // Rangs pris après chaque étape, et contrôle du build au moment du build du site :
 // palier accessible (5 points par rangée dans l'arbre) et rang maximum respecté.
 const taken = new Map<string, number>();
-const spent: Record<TreeId, number> = { discipline: 0, sacre: 0, ombre: 0 };
+const spent: Record<string, number> = Object.fromEntries(trees.map((t) => [t.id, 0]));
 const steps = Astro.props.steps.map((step) => {
   const picks = step.picks.map((pick) => {
-    const { tree, tier, talent } = locate(pick.talent);
+    const { tree, tier, talent } = locate(pick.talent, trees);
     const needed = 5 * (tier - 1);
     if (spent[tree.id] < needed)
       throw new Error(`${pick.talent} (palier ${tier}) demande ${needed} points en ${tree.name}`);

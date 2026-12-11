@@ -1,3 +1,5 @@
+import { guidesClasses, pagesGuide } from './guides';
+
 export const site = {
   name: 'Forever',
   title: 'Guides de classe pour WoW Forever (Alliance)',
@@ -9,7 +11,7 @@ export const site = {
 export type Lien = { href: string; label: string };
 
 // Classes qui ont un guide complet sous /<slug>/ : nom et pages du menu (chemins relatifs à /<slug>/).
-// Les autres classes gardent leur fiche courte sous /classes/<slug>/ en attendant.
+// Le prêtre est écrit à la main (src/pages/pretre/) ; les autres viennent de src/data/guides/.
 export const guides: Record<string, { nom: string; pages: Lien[] }> = {
   pretre: {
     nom: 'Prêtre',
@@ -26,6 +28,7 @@ export const guides: Record<string, { nom: string; pages: Lien[] }> = {
       { href: 'addons/', label: 'Addons' },
     ],
   },
+  ...Object.fromEntries(guidesClasses.map((g) => [g.slug, { nom: g.nom, pages: pagesGuide }])),
 };
 
 // Menu hors d'un guide de classe (accueil, fiches courtes).

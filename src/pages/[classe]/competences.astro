@@ -1,0 +1,32 @@
+---
+import GuideLayout from '../../layouts/GuideLayout.astro';
+import { cheminsGuides } from '../../data/guides';
+import type { GuideClasse } from '../../data/guides/types';
+import TalentTree from '../../components/TalentTree.astro';
+
+export const getStaticPaths = cheminsGuides;
+const { g } = Astro.props as { g: GuideClasse };
+---
+
+<GuideLayout
+  frontmatter={{
+    title: 'Compétences',
+    lead: 'Les trois arbres de talents de Forever et les builds conseillés, point par point.',
+  }}
+>
+  <p>
+    Chaque étape montre les trois arbres : le talent de l'étape est en surbrillance dorée, ceux déjà
+    pris sont allumés avec leur rang, les autres sont grisés ; le chiffre à côté du nom de l'arbre
+    est le total de points dedans. Les rangées sont celles du jeu ; dans une rangée, l'ordre des
+    icônes est celui des calculateurs Forever, pas forcément la colonne exacte.
+  </p>
+  {g.builds.map((b) => (
+    <>
+      <h2>{b.titre}</h2>
+      <p>
+        {b.intro} Source : <a href={b.source.url}>{b.source.nom}</a>.
+      </p>
+      <TalentTree steps={b.etapes} arbres={g.arbres} />
+    </>
+  ))}
+</GuideLayout>

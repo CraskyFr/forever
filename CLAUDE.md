@@ -18,7 +18,7 @@ En ligne sur https://forever.paulbodin.fr (CNAME `forever` chez OVH vers Vercel 
 
 ## Structure
 
-- `src/pages/index.astro` : accueil, choix de la classe (retenu dans le navigateur). `src/pages/<classe>/*.mdx` : guide complet d'une classe (prêtre : `src/pages/pretre/`), gabarit `src/layouts/GuideLayout.astro` (frontmatter `title`, `lead`). Anciennes adresses du prêtre (`/stuff/`…) redirigées dans `astro.config.mjs`
+- `src/pages/index.astro` : accueil, choix de la classe (retenu dans le navigateur). Guide complet du prêtre écrit à la main dans `src/pages/pretre/*.mdx` ; les 8 autres classes sont des données `src/data/guides/<classe>.ts` (format `types.ts`, contrôle `node --experimental-strip-types scripts/verifier-guide.ts <classe>`) rendues par `src/pages/[classe]/*.astro`. Parties communes : `src/components/RxpCommun.astro` (RestedXP), `ReglesDonjons.mdx`, `RaidCommun.mdx`. Gabarit `src/layouts/GuideLayout.astro` (frontmatter `title`, `lead`). Anciennes adresses du prêtre (`/stuff/`…) redirigées dans `astro.config.mjs`
 - `src/data/site.ts` : nom, description, date de mise à jour (`asOf`), `guides` (classes qui ont un guide complet et pages de leur menu), menu général ; l'en-tête choisit le menu selon le premier segment de l'adresse
 - `src/data/classes.ts` et `src/data/races.ts` : fiches courtes des autres classes et des races de l'Alliance (Alliance seulement), pages `/classes/<slug>/` et `/races/<slug>/` générées ; en attendant le guide complet de la classe (ajouter alors la classe à `guides` et créer `src/pages/<slug>/`). Statistiques des autres classes = repères Classic marqués « à confirmer » tant qu'aucune source Forever ne les publie
 - `src/styles/global.css` : palette (accent or), thème clair/sombre, styles du texte
@@ -32,7 +32,7 @@ En ligne sur https://forever.paulbodin.fr (CNAME `forever` chez OVH vers Vercel 
 
 ## Veille des hotfixes (automatique)
 
-Chaque mercredi, `/usr/local/bin/forever-veille.sh` (crontab paul sur aubrais) lance Claude Code sans interaction avec `scripts/veille-hotfix.md` : lecture des hotfixes du prêtre depuis la dernière veille, correction du site sur une branche `veille/AAAA-MM-JJ`, puis `scripts/livrer.sh` pousse, ouvre la PR, attend la CI et fusionne si elle est verte ; Paul est prévenu par ntfy (rien les semaines sans changement). `-n` = simulation. Log `~/logs/forever-veille.log`, date de la dernière veille dans `~/.local/state/aubrais/forever-veille`.
+Chaque mercredi, `/usr/local/bin/forever-veille.sh` (crontab paul sur aubrais) lance Claude Code sans interaction avec `scripts/veille-hotfix.md` : lecture des hotfixes des classes Alliance depuis la dernière veille, correction du site sur une branche `veille/AAAA-MM-JJ`, puis `scripts/livrer.sh` pousse, ouvre la PR, attend la CI et fusionne si elle est verte ; Paul est prévenu par ntfy (rien les semaines sans changement). `-n` = simulation. Log `~/logs/forever-veille.log`, date de la dernière veille dans `~/.local/state/aubrais/forever-veille`.
 
 ## Version de RXPGuides
 
