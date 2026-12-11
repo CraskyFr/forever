@@ -3,7 +3,8 @@
 // Les paliers (rangées) sont sûrs ; l'ordre dans une rangée est celui des calculateurs, pas
 // forcément la colonne du jeu (aucune source ne la donne).
 
-export type TreeId = 'discipline' | 'sacre' | 'ombre';
+// Identifiant d'arbre : 'discipline', 'sacre', 'ombre' pour le prêtre ; libre pour les autres classes.
+export type TreeId = string;
 
 export interface Talent {
   name: string;
@@ -244,9 +245,9 @@ export const sacre60: Step[] = [
   },
 ];
 
-// Où se trouve un talent : arbre, palier (1 en haut) et fiche.
-export function locate(name: string) {
-  for (const tree of trees)
+// Où se trouve un talent : arbre, palier (1 en haut) et fiche. Par défaut, les arbres du prêtre.
+export function locate(name: string, arbres: Tree[] = trees) {
+  for (const tree of arbres)
     for (const [i, tier] of tree.tiers.entries()) {
       const talent = tier.find((x) => x.name === name);
       if (talent) return { tree, tier: i + 1, talent };

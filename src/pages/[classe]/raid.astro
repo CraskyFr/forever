@@ -1,0 +1,31 @@
+---
+import GuideLayout from '../../layouts/GuideLayout.astro';
+import { cheminsGuides } from '../../data/guides';
+import type { GuideClasse } from '../../data/guides/types';
+import RaidCommun from '../../components/RaidCommun.mdx';
+
+export const getStaticPaths = cheminsGuides;
+const { g } = Astro.props as { g: GuideClasse };
+---
+
+<GuideLayout
+  frontmatter={{
+    title: 'Raid',
+    lead: 'Trois raids ouverts le 9 décembre : Barrow Deeps à 10, Hyjal Summit à 20 et Onyxia à 40.',
+  }}
+>
+  <p>
+    Les techniques et le loot vont se préciser dans les semaines qui viennent ; la veille du
+    mercredi met la page à jour.
+  </p>
+  <RaidCommun />
+  <h2>Ton rôle de {g.nom.toLowerCase()}</h2>
+  <ul>
+    {g.raid.map((x) => (
+      <li>{x}</li>
+    ))}
+  </ul>
+  <p>
+    Ton pré-raid est sur la page <a href={`/${g.slug}/stuff/`}>Stuff</a>.
+  </p>
+</GuideLayout>

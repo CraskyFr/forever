@@ -1,0 +1,43 @@
+---
+import GuideLayout from '../../layouts/GuideLayout.astro';
+import { cheminsGuides } from '../../data/guides';
+import type { GuideClasse } from '../../data/guides/types';
+
+export const getStaticPaths = cheminsGuides;
+const { g } = Astro.props as { g: GuideClasse };
+---
+
+<GuideLayout
+  frontmatter={{ title: 'En jeu', lead: 'Macros à copier, addons utiles et métiers conseillés.' }}
+>
+  <h2>Macros</h2>
+  <p>Échap → Macros → Nouveau, colle le texte, puis glisse l'icône dans ta barre.</p>
+  {g.macros.map((m) => (
+    <>
+      <h3>{m.titre}</h3>
+      <pre><code>{m.code}</code></pre>
+      {m.note && <p>{m.note}</p>}
+    </>
+  ))}
+  <h2>Addons</h2>
+  <table>
+    <thead>
+      <tr>
+        <th>Addon</th>
+        <th>Pourquoi</th>
+      </tr>
+    </thead>
+    <tbody>
+      {g.addons.map((a) => (
+        <tr>
+          <td>
+            <strong>{a.addon}</strong>
+          </td>
+          <td>{a.pourquoi}</td>
+        </tr>
+      ))}
+    </tbody>
+  </table>
+  <h2>Métiers</h2>
+  <p>{g.metiers}</p>
+</GuideLayout>

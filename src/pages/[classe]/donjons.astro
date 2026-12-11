@@ -1,0 +1,53 @@
+---
+import GuideLayout from '../../layouts/GuideLayout.astro';
+import { cheminsGuides } from '../../data/guides';
+import type { GuideClasse } from '../../data/guides/types';
+import ReglesDonjons from '../../components/ReglesDonjons.mdx';
+import { donjons } from '../../data/progression';
+
+export const getStaticPaths = cheminsGuides;
+const { g } = Astro.props as { g: GuideClasse };
+---
+
+<GuideLayout
+  frontmatter={{
+    title: 'Donjons',
+    lead: "Le Dungeon Guide de RestedXP te fait faire ses donjons de 13 à 60 : prends leurs quêtes avant d'entrer, ce sont souvent tes meilleures récompenses.",
+  }}
+>
+  <p>
+    Niveaux et statut tels que RestedXP les donne pour l'Alliance (à 2-3 niveaux près selon les
+    sites). Pour les quêtes, ouvre <strong>RXP Forever Dungeon Quests (A)</strong> dans l'addon ; le
+    loot à viser pour ta classe est sur la page <a href={`/${g.slug}/stuff/`}>Stuff</a>.
+  </p>
+  <table>
+    <thead>
+      <tr>
+        <th>Niveaux</th>
+        <th>Donjon</th>
+        <th>Dans le guide</th>
+      </tr>
+    </thead>
+    <tbody>
+      {donjons.map((d) => (
+        <tr>
+          <td>{d.min === d.max ? d.min : `${d.min}-${d.max}`}</td>
+          <td>
+            <strong>{d.nom}</strong>
+          </td>
+          <td>{d.obligatoire ? 'obligatoire' : 'optionnel'}</td>
+        </tr>
+      ))}
+    </tbody>
+  </table>
+  <p>
+    Optionnels aussi : Scarlet Monastery (28-45, le meilleur stuff vers 40), Razorfen Kraul, The
+    Drowned City (35-40), Sunken Temple (50-60), Wailing Caverns et Shadowfang Keep.
+  </p>
+  <h2>À 60</h2>
+  <p>
+    Lower et Upper Blackrock Spire, Scholomance, Stratholme et Dire Maul ne sont plus dans le guide
+    de leveling : ce sont les donjons du pré-raid, voir <a href={`/${g.slug}/stuff/`}>Stuff</a>.
+  </p>
+  <ReglesDonjons />
+</GuideLayout>

@@ -1,0 +1,84 @@
+---
+import GuideLayout from '../../layouts/GuideLayout.astro';
+import { cheminsGuides } from '../../data/guides';
+import type { GuideClasse } from '../../data/guides/types';
+import { races } from '../../data/races';
+
+export const getStaticPaths = cheminsGuides;
+const { g } = Astro.props as { g: GuideClasse };
+const jouablePar = races.filter((r) => r.classes.includes(g.slug));
+const liens = [
+  ['leveling/', 'Leveling', 'RestedXP, sorts et achats par palier, quêtes de classe'],
+  ['donjons/', 'Donjons', 'les donjons du Dungeon Guide et les règles Forever'],
+  ['competences/', 'Compétences', 'les trois arbres et les builds point par point'],
+  ['jouer/', 'Jouer', 'rotations solo et en groupe, statistiques'],
+  ['stuff/', 'Stuff', 'équipement de leveling par tranche et pré-raid au 60'],
+  ['raid/', 'Raid', 'ton rôle dans Barrow Deeps, Hyjal et Onyxia'],
+  ['en-jeu/', 'En jeu', 'macros, addons et métiers'],
+];
+---
+
+<GuideLayout frontmatter={{ title: `Guide ${g.nom.toLowerCase()}`, lead: g.resume }}>
+  <p>
+    <img
+      src={`/icons/${g.icone}.jpg`}
+      alt=""
+      width="40"
+      height="40"
+      class="not-prose float-left mr-3 rounded"
+    />
+    <strong>Rôles</strong> : {g.roles}. <strong>Races Alliance</strong> :{' '}
+    {jouablePar.map((r, i) => (
+      <>
+        {i > 0 && ', '}
+        <a href={`/races/${r.slug}/`}>{r.nom}</a>
+      </>
+    ))}
+    . Données du {g.maj}.
+  </p>
+
+  <h2>Le plan en une minute</h2>
+  <table>
+    <thead>
+      <tr>
+        <th>Niveaux</th>
+        <th>Spé</th>
+        <th>Objectif</th>
+      </tr>
+    </thead>
+    <tbody>
+      {g.plan.map((p) => (
+        <tr>
+          <td>{p.niveaux}</td>
+          <td>{p.spe}</td>
+          <td>{p.objectif}</td>
+        </tr>
+      ))}
+    </tbody>
+  </table>
+
+  <h2>Quelle race ?</h2>
+  <p>{g.conseilsRace}</p>
+
+  <h2>Le guide</h2>
+  <ul>
+    {liens.map(([href, label, d]) => (
+      <li>
+        <a href={`/${g.slug}/${href}`}>{label}</a> : {d}
+      </li>
+    ))}
+  </ul>
+
+  <h2>Sources</h2>
+  <ul>
+    {g.sources.map((s) => (
+      <li>
+        <a href={s.url}>{s.nom}</a>
+      </li>
+    ))}
+  </ul>
+  <p>
+    Le texte vient de ces pages ; ce qui n'est écrit nulle part pour Forever est marqué « repère
+    Classic, à confirmer ».
+  </p>
+</GuideLayout>

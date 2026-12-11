@@ -1,0 +1,66 @@
+---
+import GuideLayout from '../../layouts/GuideLayout.astro';
+import type { GuideClasse } from '../../data/guides/types';
+import RxpCommun from '../../components/RxpCommun.astro';
+import { cheminsGuides, nomAnglais } from '../../data/guides';
+
+export const getStaticPaths = cheminsGuides;
+const { g } = Astro.props as { g: GuideClasse };
+---
+
+<GuideLayout
+  frontmatter={{
+    title: 'Leveling',
+    lead: `Suis le Dungeon Guide de RestedXP du début à la fin, entraîne-toi tous les deux niveaux et fais tes quêtes de classe de ${g.nom.toLowerCase()}.`,
+  }}
+>
+  <RxpCommun slug={g.slug} poids={`${nomAnglais(g)} (la spé que tu joues)`} />
+
+  <h2>Par palier : sorts, achats, quoi utiliser</h2>
+  <table>
+    <thead>
+      <tr>
+        <th>Niveaux</th>
+        <th>Sorts à prendre</th>
+        <th>À utiliser</th>
+        <th>Achats</th>
+      </tr>
+    </thead>
+    <tbody>
+      {g.paliers.map((p) => (
+        <tr>
+          <td>{p.niveaux}</td>
+          <td>{p.sorts}</td>
+          <td>{p.utiliser}</td>
+          <td>{p.achats}</td>
+        </tr>
+      ))}
+    </tbody>
+  </table>
+
+  <h2>Quêtes de classe</h2>
+  <table>
+    <thead>
+      <tr>
+        <th>Niveau</th>
+        <th>Quête</th>
+        <th>Détail</th>
+      </tr>
+    </thead>
+    <tbody>
+      {g.quetes.map((q) => (
+        <tr>
+          <td>{q.niveau}</td>
+          <td>
+            <strong>{q.quete}</strong>
+          </td>
+          <td>{q.detail}</td>
+        </tr>
+      ))}
+    </tbody>
+  </table>
+  <p>
+    La rotation et les statistiques sont sur la page <a href={`/${g.slug}/jouer/`}>Jouer</a>, les
+    talents sur <a href={`/${g.slug}/competences/`}>Compétences</a>.
+  </p>
+</GuideLayout>

@@ -1,0 +1,44 @@
+---
+import GuideLayout from '../../layouts/GuideLayout.astro';
+import { cheminsGuides } from '../../data/guides';
+import type { GuideClasse } from '../../data/guides/types';
+
+export const getStaticPaths = cheminsGuides;
+const { g } = Astro.props as { g: GuideClasse };
+---
+
+<GuideLayout
+  frontmatter={{
+    title: 'Jouer',
+    lead: `Rotations du ${g.nom.toLowerCase()} en solo et en groupe, et les statistiques à chercher.`,
+  }}
+>
+  {g.rotations.map((r) => (
+    <>
+      <h2>{r.titre}</h2>
+      <ol>
+        {r.etapes.map((e) => (
+          <li>{e}</li>
+        ))}
+      </ol>
+      {r.note && <p>{r.note}</p>}
+    </>
+  ))}
+  <h2>Statistiques</h2>
+  <table>
+    <thead>
+      <tr>
+        <th>Contexte</th>
+        <th>Ordre de priorité</th>
+      </tr>
+    </thead>
+    <tbody>
+      {g.stats.map((s) => (
+        <tr>
+          <td>{s.contexte}</td>
+          <td>{s.ordre}</td>
+        </tr>
+      ))}
+    </tbody>
+  </table>
+</GuideLayout>

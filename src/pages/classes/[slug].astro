@@ -2,6 +2,7 @@
 import FicheLayout from '../../layouts/FicheLayout.astro';
 import { classes, type Classe } from '../../data/classes';
 import { races } from '../../data/races';
+import { guides } from '../../data/site';
 
 export function getStaticPaths() {
   return classes.map((c) => ({ params: { slug: c.slug }, props: { c } }));
@@ -12,6 +13,13 @@ const jouablePar = races.filter((r) => r.classes.includes(c.slug));
 ---
 
 <FicheLayout title={c.nom} lead={c.resume}>
+  {guides[c.slug] && (
+    <p>
+      <strong>
+        <a href={`/${c.slug}/`}>Guide complet du {c.nom.toLowerCase()} →</a>
+      </strong>
+    </p>
+  )}
   <p>
     <strong>Rôles</strong> : {c.roles}. <strong>Races Alliance</strong> :{' '}
     {jouablePar.map((r, i) => (
