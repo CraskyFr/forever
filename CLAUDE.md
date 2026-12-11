@@ -1,4 +1,4 @@
-# Forever — guide du prêtre Humain sur WoW Forever
+# Forever — guides de classe pour WoW Forever (Alliance)
 
 Site statique (Astro 7 + Tailwind CSS 4 + MDX), en français, même stack que le portfolio (`CraskyFr/portfolio`). Destiné à Vercel.
 Contenu repris du guide Claude Docs « Guide Prêtre WoW Forever : du niveau 1 au heal 60 » (https://claude.ai/artifact/SnkVHyfobUadK6nbr7ofp4) le 09/12/2026 ; **le site fait foi depuis** (modifier les pages, plus le document).
@@ -18,9 +18,9 @@ En ligne sur https://forever.paulbodin.fr (CNAME `forever` chez OVH vers Vercel 
 
 ## Structure
 
-- `src/pages/*.mdx` : une page du guide par fichier (accueil, leveling, compétences, soins, stuff, métiers), gabarit `src/layouts/GuideLayout.astro` (frontmatter `title`, `lead`)
-- `src/data/site.ts` : nom, description, date de mise à jour (`asOf`), menu
-- `src/data/classes.ts` et `src/data/races.ts` : fiches courtes des autres classes et des races de l'Alliance (Alliance seulement), pages `/classes/<slug>/` et `/races/<slug>/` générées ; le prêtre garde le guide complet. Statistiques des autres classes = repères Classic marqués « à confirmer » tant qu'aucune source Forever ne les publie
+- `src/pages/index.astro` : accueil, choix de la classe (retenu dans le navigateur). `src/pages/<classe>/*.mdx` : guide complet d'une classe (prêtre : `src/pages/pretre/`), gabarit `src/layouts/GuideLayout.astro` (frontmatter `title`, `lead`). Anciennes adresses du prêtre (`/stuff/`…) redirigées dans `astro.config.mjs`
+- `src/data/site.ts` : nom, description, date de mise à jour (`asOf`), `guides` (classes qui ont un guide complet et pages de leur menu), menu général ; l'en-tête choisit le menu selon le premier segment de l'adresse
+- `src/data/classes.ts` et `src/data/races.ts` : fiches courtes des autres classes et des races de l'Alliance (Alliance seulement), pages `/classes/<slug>/` et `/races/<slug>/` générées ; en attendant le guide complet de la classe (ajouter alors la classe à `guides` et créer `src/pages/<slug>/`). Statistiques des autres classes = repères Classic marqués « à confirmer » tant qu'aucune source Forever ne les publie
 - `src/styles/global.css` : palette (accent or), thème clair/sombre, styles du texte
 
 ## Conventions
