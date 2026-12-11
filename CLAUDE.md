@@ -20,6 +20,7 @@ En ligne sur https://forever.paulbodin.fr (CNAME `forever` chez OVH vers Vercel 
 
 - `src/pages/*.mdx` : une page du guide par fichier (accueil, leveling, compétences, soins, stuff, métiers), gabarit `src/layouts/GuideLayout.astro` (frontmatter `title`, `lead`)
 - `src/data/site.ts` : nom, description, date de mise à jour (`asOf`), menu
+- `src/data/classes.ts` et `src/data/races.ts` : fiches courtes des autres classes et des races de l'Alliance (Alliance seulement), pages `/classes/<slug>/` et `/races/<slug>/` générées ; le prêtre garde le guide complet. Statistiques des autres classes = repères Classic marqués « à confirmer » tant qu'aucune source Forever ne les publie
 - `src/styles/global.css` : palette (accent or), thème clair/sombre, styles du texte
 
 ## Conventions

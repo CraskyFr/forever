@@ -8,7 +8,6 @@ export const site = {
 
 // Pages du guide, dans l'ordre du menu.
 export const nav = [
-  { href: '/', label: 'Accueil' },
   { href: '/leveling/', label: 'Leveling' },
   { href: '/donjons/', label: 'Donjons' },
   { href: '/competences/', label: 'Compétences' },
@@ -18,4 +17,5 @@ export const nav = [
   { href: '/metiers/', label: 'Métiers' },
   { href: '/en-jeu/', label: 'En jeu' },
   { href: '/addons/', label: 'Addons' },
+  { href: '/classes/', label: 'Classes' },
 ];

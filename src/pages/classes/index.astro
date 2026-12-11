@@ -1,0 +1,59 @@
+---
+import FicheLayout from '../../layouts/FicheLayout.astro';
+import { classes } from '../../data/classes';
+import { races } from '../../data/races';
+---
+
+<FicheLayout
+  fil={false}
+  title="Classes et races"
+  lead="Les autres classes et les races de l'Alliance en fiches courtes : spé pour monter, spé au 60, statistiques, raciaux. Le prêtre a son guide complet dans le reste du site."
+>
+  <h2>Classes</h2>
+  <div class="not-prose grid gap-3 sm:grid-cols-2">
+    <a
+      href="/"
+      class="border-border bg-surface hover:border-accent flex items-center gap-3 rounded-lg border p-3 transition-colors"
+    >
+      <img
+        src="/icons/spell_holy_penance.jpg"
+        alt=""
+        width="36"
+        height="36"
+        class="size-9 rounded"
+      />
+      <span>
+        <strong>Prêtre</strong>
+        <br />
+        <span class="text-muted text-sm">Guide complet</span>
+      </span>
+    </a>
+    {classes.map((c) => (
+      <a
+        href={`/classes/${c.slug}/`}
+        class="border-border bg-surface hover:border-accent flex items-center gap-3 rounded-lg border p-3 transition-colors"
+      >
+        <img src={`/icons/${c.icone}.jpg`} alt="" width="36" height="36" class="size-9 rounded" />
+        <span>
+          <strong>{c.nom}</strong>
+          <br />
+          <span class="text-muted text-sm">{c.roles}</span>
+        </span>
+      </a>
+    ))}
+  </div>
+
+  <h2>Races de l'Alliance</h2>
+  <div class="not-prose grid gap-3 sm:grid-cols-2">
+    {races.map((r) => (
+      <a
+        href={`/races/${r.slug}/`}
+        class="border-border bg-surface hover:border-accent rounded-lg border p-3 transition-colors"
+      >
+        <strong>{r.nom}</strong>
+        <br />
+        <span class="text-muted text-sm">{r.depart}</span>
+      </a>
+    ))}
+  </div>
+</FicheLayout>
