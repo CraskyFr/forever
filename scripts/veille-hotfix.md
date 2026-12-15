@@ -9,7 +9,8 @@ Dernière veille : {{DEPUIS}}. Aujourd'hui : {{AUJOURDHUI}}.
    RESUME: <une phrase : ce que tu as lu et pourquoi rien ne change>
 4. Si quelque chose touche le site :
    - crée la branche `veille/{{AUJOURDHUI}}` depuis main ;
-   - corrige les pages et données concernées, en citant la source (lien) et la date dans la page ; mets `asOf` de src/data/site.ts à la date du jour ;
+   - corrige les pages et données concernées, en citant la source (lien) et la date dans la page ;
+   - écris les noms de sorts, talents, objets et zones en français, sous leur nom du client (tables wago.tools, voir CLAUDE.md) ; un ajout de Forever absent du client reste en anglais ; mets `asOf` de src/data/site.ts à la date du jour ;
    - un build de talents qui ne respecte plus les paliers fait échouer le build : corrige alors le build ou signale-le dans le texte de la page ;
    - vérifie : `docker run --rm -u 1000:1000 -e HOME=/tmp -v "$PWD":/app -w /app node:22-alpine sh -c 'npm run format && npm run check && npm run build'` doit réussir ;
    - fais un seul commit avec l'identité Git du dépôt (déjà configurée), message en français, sans aucune mention de Claude ni ligne Co-Authored-By ;

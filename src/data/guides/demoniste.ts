@@ -12,7 +12,7 @@ export const guide: GuideClasse = {
   icone: 'classicon_warlock',
   roles: 'DPS à distance (DoTs, démons, invocations)',
   resume:
-    'Tu montes en Affliction : Corruption instantanée, ton démon tient le monstre, Life Tap pour le mana et Drain Life pour la vie, donc presque jamais de pause. Au 60, tu respécialises pour le raid : Affliction avec Wrack, Démonologie avec Demonic Pact ou Destruction pour le burst.',
+    'Tu montes en Affliction : Corruption instantanée, ton démon tient le monstre, Connexion pour le mana et Drain de vie pour la vie, donc presque jamais de pause. Au 60, tu respécialises pour le raid : Affliction avec Calvaire, Démonologie avec Pacte démoniaque ou Destruction pour le burst.',
   maj: '11 décembre 2026',
 
   plan: [
@@ -26,26 +26,26 @@ export const guide: GuideClasse = {
       niveaux: '10-30',
       spe: 'Affliction (vers 39/12/0)',
       objectif:
-        'Voidwalker à 10, Sayaad à 20. Corruption instantanée à 14. Baguette en remplissage.',
+        'Marcheur du Vide à 10, Sayaad à 20. Corruption instantanée à 14. Baguette en remplissage.',
     },
     {
       niveaux: '30-40',
       spe: 'Affliction',
-      objectif: 'Drain Life rang 3 remplace la baguette. Felhunter à 30, Siphon Life à 40.',
+      objectif: 'Drain de vie rang 3 remplace la baguette. Felhunter à 30, Siphon de vie à 40.',
     },
     {
       niveaux: '40-60',
       spe: 'Affliction',
-      objectif: 'Felsteed à 40, Inferno à 50. Shadow Mastery finie à 58.',
+      objectif: "Palefroi corrompu à 40, Inferno à 50. Maîtrise de l'ombre finie à 58.",
     },
     {
       niveaux: '60',
       spe: 'Affliction raid (35/11/5) ou Démonologie (2/31/18) ou Destruction (14/4/33)',
-      objectif: 'Respec, cap de toucher, pré-raid de Couture, Dreadsteed.',
+      objectif: "Respec, cap de toucher, pré-raid de Couture, Destrier de l'effroi.",
     },
   ],
   conseilsRace:
-    "À l'Alliance, seuls Humain et Gnome peuvent être démonistes. Humain par défaut : Ruthless donne 1 % de critique à tous tes sorts et Will to Survive retire les étourdissements. Gnome : Eureka! renforce les dégâts directs (Shadow Bolt) mais pas les DoTs, donc il est faible en Affliction et meilleur en Destruction ou Démonologie ; Expansive Mind ajoute 5 % de mana et Escape Artist casse les ralentissements. L'écart est petit : prends le look qui te plaît.",
+    "À l'Alliance, seuls Humain et Gnome peuvent être démonistes. Humain par défaut : Ruthless donne 1 % de critique à tous tes sorts et Volonté de survie retire les étourdissements. Gnome : Eureka! renforce les dégâts directs (Trait de l'ombre) mais pas les DoTs, donc il est faible en Affliction et meilleur en Destruction ou Démonologie ; Pensée expansive ajoute 5 % de mana et Maître de l'évasion casse les ralentissements. L'écart est petit : prends le look qui te plaît.",
 
   arbres: [
     {
@@ -53,32 +53,32 @@ export const guide: GuideClasse = {
       name: 'Affliction',
       tiers: [
         [
-          t('Improved Life Tap', 2, 'spell_shadow_burningspirit'),
+          t('Connexion améliorée', 2, 'spell_shadow_burningspirit'),
           t('Suppression', 5, 'spell_shadow_unsummonbuilding'),
-          t('Improved Corruption', 5, 'spell_shadow_abominationexplosion'),
+          t('Corruption améliorée', 5, 'spell_shadow_abominationexplosion'),
         ],
         [
-          t('Grim Reach', 2, 'spell_shadow_callofbone'),
-          t('Soul Harvest', 2, 'inv_elemental_primal_shadow'),
+          t('Allonge sinistre', 2, 'spell_shadow_callofbone'),
+          t("Récolte d'âmes", 2, 'inv_elemental_primal_shadow'),
           t('Improved Drains', 3, 'spell_shadow_haunting'),
         ],
         [
           t('Improved Bane of Agony', 2, 'spell_shadow_curseofsargeras'),
-          t('Fel Concentration', 3, 'spell_shadow_fingerofdeath'),
-          t('Amplify Curse', 1, 'spell_shadow_contagion'),
-          t('Pandemic', 3, 'spell_shadow_unstableaffliction_2'),
+          t('Concentration corrompue', 3, 'spell_shadow_fingerofdeath'),
+          t('Malédiction amplifiée', 1, 'spell_shadow_contagion'),
+          t('Pandémie', 3, 'spell_shadow_unstableaffliction_2'),
         ],
         [
-          t('Malevolence', 5, 'spell_shadow_focusedpower'),
-          t('Nightfall', 2, 'spell_shadow_twilight'),
-          t('Curse of Exhaustion', 1, 'spell_shadow_grimward'),
+          t('Malveillance', 5, 'spell_shadow_focusedpower'),
+          t('Crépuscule', 2, 'spell_shadow_twilight'),
+          t('Malédiction de fatigue', 1, 'spell_shadow_grimward'),
         ],
         [
-          t('Siphon Life', 1, 'spell_shadow_requiem'),
-          t('Soul Siphon', 3, 'spell_shadow_lifedrain02'),
+          t('Siphon de vie', 1, 'spell_shadow_requiem'),
+          t("Siphon d'âme", 3, 'spell_shadow_lifedrain02'),
         ],
-        [t('Shadow Mastery', 5, 'spell_shadow_shadetruesight')],
-        [t('Wrack', 1, 'ability_deathknight_hemorrhagicfever')],
+        [t("Maîtrise de l'ombre", 5, 'spell_shadow_shadetruesight')],
+        [t('Calvaire', 1, 'ability_deathknight_hemorrhagicfever')],
       ],
     },
     {
@@ -86,34 +86,34 @@ export const guide: GuideClasse = {
       name: 'Démonologie',
       tiers: [
         [
-          t('Improved Health Funnel', 2, 'spell_shadow_lifedrain'),
-          t('Improved Imp', 3, 'spell_shadow_summonimp'),
-          t('Demonic Embrace', 5, 'spell_shadow_metamorphosis'),
-          t('Unholy Power', 5, 'spell_shadow_shadowworddominate'),
+          t('Captation de vie améliorée', 2, 'spell_shadow_lifedrain'),
+          t('Diablotin amélioré', 3, 'spell_shadow_summonimp'),
+          t('Baiser démoniaque', 5, 'spell_shadow_metamorphosis'),
+          t('Puissance impie', 5, 'spell_shadow_shadowworddominate'),
         ],
         [
-          t('Demonic Aegis', 2, 'spell_shadow_ragingscream'),
-          t('Improved Voidwalker', 3, 'spell_shadow_summonvoidwalker'),
+          t('Égide démoniaque', 2, 'spell_shadow_ragingscream'),
+          t('Marcheur du Vide amélioré', 3, 'spell_shadow_summonvoidwalker'),
           t('Fel Vitality', 3, 'spell_shadow_demonictactics'),
           t('Demonic Energies', 2, 'spell_shadow_felmending'),
         ],
         [
-          t('Improved Sayaad', 3, 'ability_warlock_randomizesuccubusincubus'),
-          t('Demonic Sacrifice', 1, 'spell_shadow_psychicscream'),
-          t('Master Summoner', 2, 'spell_shadow_impphaseshift'),
+          t('Sayaad amélioré', 3, 'ability_warlock_randomizesuccubusincubus'),
+          t('Sacrifice démoniaque', 1, 'spell_shadow_psychicscream'),
+          t('Maître invocateur', 2, 'spell_shadow_impphaseshift'),
         ],
         [
-          t('Decimation', 2, 'spell_fire_fireball02'),
-          t('Fel Domination', 1, 'spell_nature_removecurse'),
+          t('Décimation', 2, 'spell_fire_fireball02'),
+          t('Domination corrompue', 1, 'spell_nature_removecurse'),
           t('Demonic Brand', 3, 'ability_demonhunter_chaoticimprint_fire'),
         ],
         [
           t('Improved Felhunter', 3, 'spell_shadow_summonfelhunter'),
-          t('Soul Link', 1, 'spell_shadow_gathershadows'),
-          t('Demonic Knowledge', 3, 'spell_shadow_improvedvampiricembrace'),
+          t('Lien spirituel', 1, 'spell_shadow_gathershadows'),
+          t('Connaissance démoniaque', 3, 'spell_shadow_improvedvampiricembrace'),
         ],
-        [t('Master Demonologist', 5, 'spell_shadow_shadowpact')],
-        [t('Demonic Pact', 1, 'inv_ability_soulharvesterwarlock_demonicsoul')],
+        [t('Maître démonologue', 5, 'spell_shadow_shadowpact')],
+        [t('Pacte démoniaque', 1, 'inv_ability_soulharvesterwarlock_demonicsoul')],
       ],
     },
     {
@@ -121,31 +121,31 @@ export const guide: GuideClasse = {
       name: 'Destruction',
       tiers: [
         [
-          t('Destructive Reach', 2, 'spell_shadow_corpseexplode'),
-          t('Improved Shadow Bolt', 5, 'spell_shadow_shadowbolt'),
-          t('Bane', 5, 'spell_shadow_deathpact'),
+          t('Allonge de destruction', 2, 'spell_shadow_corpseexplode'),
+          t("Trait de l'ombre amélioré", 5, 'spell_shadow_shadowbolt'),
+          t('Fléau', 5, 'spell_shadow_deathpact'),
         ],
         [
           t('Molten Skin', 5, 'ability_mage_moltenarmor'),
-          t('Cataclysm', 3, 'spell_fire_windsofwoe'),
-          t('Aftermath', 5, 'spell_fire_fire'),
+          t('Cataclysme', 3, 'spell_fire_windsofwoe'),
+          t('Conséquences', 5, 'spell_fire_fire'),
         ],
         [
-          t('Ruin', 5, 'spell_shadow_shadowwordpain'),
-          t('Shadowburn', 1, 'spell_shadow_scourgebuild'),
+          t('Ruine', 5, 'spell_shadow_shadowwordpain'),
+          t("Brûlure de l'ombre", 1, 'spell_shadow_scourgebuild'),
         ],
         [
-          t('Intensity', 3, 'spell_fire_lavaspawn'),
-          t('Agonizing Flames', 3, 'spell_fire_soulburn'),
-          t('Conflagrate', 1, 'spell_fire_fireball'),
+          t('Intensité', 3, 'spell_fire_lavaspawn'),
+          t('Flammes déchirantes', 3, 'spell_fire_soulburn'),
+          t('Conflagration', 1, 'spell_fire_fireball'),
         ],
         [
-          t('Pyroclasm', 2, 'spell_fire_volcano'),
+          t('Pyroclasme', 2, 'spell_fire_volcano'),
           t('Bane of Havoc', 1, 'ability_warlock_baneofhavoc'),
-          t('Fire and Brimstone', 3, 'spell_fire_meteorstorm'),
+          t('Feu et soufre', 3, 'spell_fire_meteorstorm'),
         ],
-        [t('Shadow and Flame', 5, 'spell_fire_playingwithfire')],
-        [t('Incinerate', 1, 'spell_fire_burnout')],
+        [t('Ombre et flammes', 5, 'spell_fire_playingwithfire')],
+        [t('Incinérer', 1, 'spell_fire_burnout')],
       ],
     },
   ],
@@ -154,35 +154,35 @@ export const guide: GuideClasse = {
     {
       titre: 'Niveaux 10-60 : Affliction leveling (39/12/0)',
       intro:
-        "Le build de leveling Drain Life : Corruption instantanée d'abord, puis Suppression, Unholy Power pour le démon et les talents de drain. Pas de Wrack ni de Demonic Sacrifice : respec au 60.",
+        "Le build de leveling Drain de vie : Corruption instantanée d'abord, puis Suppression, Puissance impie pour le démon et les talents de drain. Pas de Calvaire ni de Sacrifice démoniaque : respec au 60.",
       source: {
         nom: 'timesaver.gg, Warlock leveling',
         url: 'https://timesaver.gg/guides/wow-forever/warlock/leveling',
       },
       etapes: [
-        { levels: '10-14', picks: [{ talent: 'Improved Corruption', points: 5 }] },
+        { levels: '10-14', picks: [{ talent: 'Corruption améliorée', points: 5 }] },
         { levels: '15-18', picks: [{ talent: 'Suppression', points: 4 }] },
-        { levels: '19-23', picks: [{ talent: 'Unholy Power', points: 5 }] },
+        { levels: '19-23', picks: [{ talent: 'Puissance impie', points: 5 }] },
         { levels: '24-25', picks: [{ talent: 'Demonic Energies', points: 2 }] },
-        { levels: '26-27', picks: [{ talent: 'Improved Life Tap', points: 2 }] },
+        { levels: '26-27', picks: [{ talent: 'Connexion améliorée', points: 2 }] },
         { levels: '28-30', picks: [{ talent: 'Improved Drains', points: 3 }] },
-        { levels: '31-33', picks: [{ talent: 'Fel Concentration', points: 3 }] },
-        { levels: '34-36', picks: [{ talent: 'Pandemic', points: 3 }] },
-        { levels: '37-39', picks: [{ talent: 'Soul Siphon', points: 3 }] },
-        { levels: '40', picks: [{ talent: 'Siphon Life', points: 1 }] },
-        { levels: '41-45', picks: [{ talent: 'Malevolence', points: 5 }] },
+        { levels: '31-33', picks: [{ talent: 'Concentration corrompue', points: 3 }] },
+        { levels: '34-36', picks: [{ talent: 'Pandémie', points: 3 }] },
+        { levels: '37-39', picks: [{ talent: "Siphon d'âme", points: 3 }] },
+        { levels: '40', picks: [{ talent: 'Siphon de vie', points: 1 }] },
+        { levels: '41-45', picks: [{ talent: 'Malveillance', points: 5 }] },
         { levels: '46-47', picks: [{ talent: 'Improved Bane of Agony', points: 2 }] },
-        { levels: '48-49', picks: [{ talent: 'Nightfall', points: 2 }] },
+        { levels: '48-49', picks: [{ talent: 'Crépuscule', points: 2 }] },
         { levels: '50', picks: [{ talent: 'Suppression', points: 1 }] },
         { levels: '51-53', picks: [{ talent: 'Fel Vitality', points: 3 }] },
-        { levels: '54-58', picks: [{ talent: 'Shadow Mastery', points: 5 }] },
-        { levels: '59-60', picks: [{ talent: 'Master Summoner', points: 2 }] },
+        { levels: '54-58', picks: [{ talent: "Maîtrise de l'ombre", points: 5 }] },
+        { levels: '59-60', picks: [{ talent: 'Maître invocateur', points: 2 }] },
       ],
     },
     {
       titre: 'Niveau 60 : Affliction raid (35/11/5)',
       intro:
-        "Imp sacrifié (Demonic Sacrifice, +15 % de dégâts d'Ombre), Corruption, Bane of Agony et Siphon Life entretenus, puis Wrack en canalisation. Le choix raid de timesaver.",
+        "Imp sacrifié (Sacrifice démoniaque, +15 % de dégâts d'Ombre), Corruption, Bane of Agony et Siphon de vie entretenus, puis Calvaire en canalisation. Le choix raid de timesaver.",
       source: {
         nom: 'timesaver.gg, Affliction Warlock',
         url: 'https://timesaver.gg/guides/wow-forever/warlock/affliction',
@@ -192,23 +192,23 @@ export const guide: GuideClasse = {
           levels: '60',
           note: 'respec complet au 60, rangée par rangée',
           picks: [
-            { talent: 'Improved Life Tap', points: 2 },
+            { talent: 'Connexion améliorée', points: 2 },
             { talent: 'Suppression', points: 5 },
-            { talent: 'Improved Corruption', points: 5 },
+            { talent: 'Corruption améliorée', points: 5 },
             { talent: 'Improved Bane of Agony', points: 2 },
-            { talent: 'Amplify Curse', points: 1 },
-            { talent: 'Pandemic', points: 3 },
-            { talent: 'Malevolence', points: 5 },
-            { talent: 'Nightfall', points: 2 },
-            { talent: 'Siphon Life', points: 1 },
-            { talent: 'Soul Siphon', points: 3 },
-            { talent: 'Shadow Mastery', points: 5 },
-            { talent: 'Wrack', points: 1 },
-            { talent: 'Demonic Embrace', points: 5 },
-            { talent: 'Demonic Aegis', points: 2 },
+            { talent: 'Malédiction amplifiée', points: 1 },
+            { talent: 'Pandémie', points: 3 },
+            { talent: 'Malveillance', points: 5 },
+            { talent: 'Crépuscule', points: 2 },
+            { talent: 'Siphon de vie', points: 1 },
+            { talent: "Siphon d'âme", points: 3 },
+            { talent: "Maîtrise de l'ombre", points: 5 },
+            { talent: 'Calvaire', points: 1 },
+            { talent: 'Baiser démoniaque', points: 5 },
+            { talent: 'Égide démoniaque', points: 2 },
             { talent: 'Fel Vitality', points: 3 },
-            { talent: 'Demonic Sacrifice', points: 1 },
-            { talent: 'Improved Shadow Bolt', points: 5 },
+            { talent: 'Sacrifice démoniaque', points: 1 },
+            { talent: "Trait de l'ombre amélioré", points: 5 },
           ],
         },
       ],
@@ -216,7 +216,7 @@ export const guide: GuideClasse = {
     {
       titre: 'Niveau 60 : Affliction donjons (30/0/21)',
       intro:
-        "Démon sorti, Shadow Bolt en remplissage à l'arrêt et Shadowburn en mouvement : tu ne peux pas canaliser Wrack en bougeant.",
+        "Démon sorti, Trait de l'ombre en remplissage à l'arrêt et Brûlure de l'ombre en mouvement : tu ne peux pas canaliser Calvaire en bougeant.",
       source: {
         nom: 'timesaver.gg, Affliction Warlock',
         url: 'https://timesaver.gg/guides/wow-forever/warlock/affliction',
@@ -226,22 +226,22 @@ export const guide: GuideClasse = {
           levels: '60',
           note: 'respec complet au 60, rangée par rangée',
           picks: [
-            { talent: 'Improved Life Tap', points: 2 },
+            { talent: 'Connexion améliorée', points: 2 },
             { talent: 'Suppression', points: 5 },
-            { talent: 'Improved Corruption', points: 5 },
+            { talent: 'Corruption améliorée', points: 5 },
             { talent: 'Improved Bane of Agony', points: 1 },
-            { talent: 'Amplify Curse', points: 1 },
-            { talent: 'Pandemic', points: 3 },
-            { talent: 'Malevolence', points: 5 },
-            { talent: 'Nightfall', points: 2 },
-            { talent: 'Siphon Life', points: 1 },
-            { talent: 'Shadow Mastery', points: 5 },
-            { talent: 'Improved Shadow Bolt', points: 5 },
-            { talent: 'Bane', points: 5 },
-            { talent: 'Cataclysm', points: 2 },
-            { talent: 'Ruin', points: 5 },
-            { talent: 'Shadowburn', points: 1 },
-            { talent: 'Agonizing Flames', points: 3 },
+            { talent: 'Malédiction amplifiée', points: 1 },
+            { talent: 'Pandémie', points: 3 },
+            { talent: 'Malveillance', points: 5 },
+            { talent: 'Crépuscule', points: 2 },
+            { talent: 'Siphon de vie', points: 1 },
+            { talent: "Maîtrise de l'ombre", points: 5 },
+            { talent: "Trait de l'ombre amélioré", points: 5 },
+            { talent: 'Fléau', points: 5 },
+            { talent: 'Cataclysme', points: 2 },
+            { talent: 'Ruine', points: 5 },
+            { talent: "Brûlure de l'ombre", points: 1 },
+            { talent: 'Flammes déchirantes', points: 3 },
           ],
         },
       ],
@@ -249,9 +249,9 @@ export const guide: GuideClasse = {
     {
       titre: 'Niveau 60 : Démonologie raid et donjons (2/31/18)',
       intro:
-        "Sacrifie le Sayaad (+15 % de dégâts de Feu), puis invoque l'Imp : Demonic Pact garde le bonus. Searing Pain en remplissage. Avec 1/5 Suppression, il faut 16 % de toucher en équipement sur un boss de raid, et Corruption n'est pas instantanée.",
+        "Sacrifie le Sayaad (+15 % de dégâts de Feu), puis invoque l'Imp : Pacte démoniaque garde le bonus. Douleur brûlante en remplissage. Avec 1/5 Suppression, il faut 16 % de toucher en équipement sur un boss de raid, et Corruption n'est pas instantanée.",
       source: {
-        nom: 'timesaver.gg, Demonology Warlock',
+        nom: 'timesaver.gg, Démonologie Warlock',
         url: 'https://timesaver.gg/guides/wow-forever/warlock/demonology',
       },
       etapes: [
@@ -260,23 +260,23 @@ export const guide: GuideClasse = {
           note: 'respec complet au 60, rangée par rangée',
           picks: [
             { talent: 'Suppression', points: 1 },
-            { talent: 'Improved Corruption', points: 1 },
-            { talent: 'Improved Imp', points: 3 },
-            { talent: 'Unholy Power', points: 5 },
+            { talent: 'Corruption améliorée', points: 1 },
+            { talent: 'Diablotin amélioré', points: 3 },
+            { talent: 'Puissance impie', points: 5 },
             { talent: 'Fel Vitality', points: 3 },
             { talent: 'Demonic Energies', points: 2 },
-            { talent: 'Demonic Sacrifice', points: 1 },
-            { talent: 'Master Summoner', points: 2 },
-            { talent: 'Decimation', points: 2 },
+            { talent: 'Sacrifice démoniaque', points: 1 },
+            { talent: 'Maître invocateur', points: 2 },
+            { talent: 'Décimation', points: 2 },
             { talent: 'Demonic Brand', points: 3 },
-            { talent: 'Soul Link', points: 1 },
-            { talent: 'Demonic Knowledge', points: 3 },
-            { talent: 'Master Demonologist', points: 5 },
-            { talent: 'Demonic Pact', points: 1 },
-            { talent: 'Bane', points: 5 },
-            { talent: 'Aftermath', points: 5 },
-            { talent: 'Ruin', points: 5 },
-            { talent: 'Agonizing Flames', points: 3 },
+            { talent: 'Lien spirituel', points: 1 },
+            { talent: 'Connaissance démoniaque', points: 3 },
+            { talent: 'Maître démonologue', points: 5 },
+            { talent: 'Pacte démoniaque', points: 1 },
+            { talent: 'Fléau', points: 5 },
+            { talent: 'Conséquences', points: 5 },
+            { talent: 'Ruine', points: 5 },
+            { talent: 'Flammes déchirantes', points: 3 },
           ],
         },
       ],
@@ -284,7 +284,7 @@ export const guide: GuideClasse = {
     {
       titre: 'Niveau 60 : Destruction raid (14/4/33)',
       intro:
-        "Destruction jusqu'à Incinerate avec Shadow and Flame 5/5. En donjon, timesaver déplace 2 points de Suppression (3/5) vers Improved Corruption (5/5) pour une Corruption instantanée.",
+        "Destruction jusqu'à Incinérer avec Ombre et flammes 5/5. En donjon, timesaver déplace 2 points de Suppression (3/5) vers Corruption améliorée (5/5) pour une Corruption instantanée.",
       source: {
         nom: 'timesaver.gg, Destruction Warlock',
         url: 'https://timesaver.gg/guides/wow-forever/warlock/destruction',
@@ -294,23 +294,23 @@ export const guide: GuideClasse = {
           levels: '60',
           note: 'respec complet au 60, rangée par rangée',
           picks: [
-            { talent: 'Improved Life Tap', points: 2 },
+            { talent: 'Connexion améliorée', points: 2 },
             { talent: 'Suppression', points: 5 },
-            { talent: 'Improved Corruption', points: 3 },
-            { talent: 'Amplify Curse', points: 1 },
-            { talent: 'Pandemic', points: 3 },
-            { talent: 'Unholy Power', points: 4 },
-            { talent: 'Bane', points: 5 },
-            { talent: 'Cataclysm', points: 3 },
-            { talent: 'Aftermath', points: 5 },
-            { talent: 'Ruin', points: 5 },
-            { talent: 'Shadowburn', points: 1 },
-            { talent: 'Agonizing Flames', points: 3 },
-            { talent: 'Conflagrate', points: 1 },
+            { talent: 'Corruption améliorée', points: 3 },
+            { talent: 'Malédiction amplifiée', points: 1 },
+            { talent: 'Pandémie', points: 3 },
+            { talent: 'Puissance impie', points: 4 },
+            { talent: 'Fléau', points: 5 },
+            { talent: 'Cataclysme', points: 3 },
+            { talent: 'Conséquences', points: 5 },
+            { talent: 'Ruine', points: 5 },
+            { talent: "Brûlure de l'ombre", points: 1 },
+            { talent: 'Flammes déchirantes', points: 3 },
+            { talent: 'Conflagration', points: 1 },
             { talent: 'Bane of Havoc', points: 1 },
-            { talent: 'Fire and Brimstone', points: 3 },
-            { talent: 'Shadow and Flame', points: 5 },
-            { talent: 'Incinerate', points: 1 },
+            { talent: 'Feu et soufre', points: 3 },
+            { talent: 'Ombre et flammes', points: 5 },
+            { talent: 'Incinérer', points: 1 },
           ],
         },
       ],
@@ -321,50 +321,51 @@ export const guide: GuideClasse = {
     {
       niveaux: '1-9',
       sorts:
-        '4 : Corruption, Curse of Weakness. 6 : Shadow Bolt (rang), Life Tap. 8 : Bane of Agony, Fear.',
+        "4 : Corruption, Malédiction de faiblesse. 6 : Trait de l'ombre (rang), Connexion. 8 : Bane of Agony, Peur.",
       utiliser:
-        'Imp devant, Corruption puis Shadow Bolt. Life Tap quand tu as de la vie en trop. Achève à la baguette.',
+        "Imp devant, Corruption puis Trait de l'ombre. Connexion quand tu as de la vie en trop. Achève à la baguette.",
       achats:
         'Chaque rang au maître de classe tous les 2 niveaux. Une baguette dès que possible (quête ou Enchantement).',
     },
     {
       niveaux: '10-18',
       sorts:
-        '10 : Demon Skin, Immolate, Drain Soul, Create Healthstone. 12 : Health Funnel. 14 : Drain Life, Curse of Recklessness. 16 : Unending Breath. 18 : Create Soulstone, Searing Pain.',
+        "10 : Peau de démon, Immolation, Siphon d'âme, Création de Pierre de soins. 12 : Captation de vie. 14 : Drain de vie, Malédiction de témérité. 16 : Respiration interminable. 18 : Création de Pierre d'âme, Douleur brûlante.",
       utiliser:
-        'Voidwalker pour tenir le monstre. Deux monstres : DoT et Fear sur le premier, démon sur le second. Drain Soul rang 1 pour achever et gagner un Soul Shard.',
-      achats: 'Quête du Voidwalker à 10 (Gakin the Darkbinder, Stormwind). Rangs au maître.',
+        "Marcheur du Vide pour tenir le monstre. Deux monstres : DoT et Peur sur le premier, démon sur le second. Siphon d'âme rang 1 pour achever et gagner un Fragment d'âme.",
+      achats: 'Quête du Marcheur du Vide à 10 (Gakin the Darkbinder, Stormwind). Rangs au maître.',
     },
     {
       niveaux: '20-28',
       sorts:
-        '20 : Ritual of Summoning, Demon Armor, Rain of Fire, Curse of the Elements, Sayaad. 22 : Eye of Kilrogg. 24 : Drain Mana, Sense Demons. 26 : Detect Invisibility, Curse of Tongues. 28 : Banish, Create Firestone.',
+        "20 : Rituel d'invocation, Armure démoniaque, Pluie de feu, Curse of the Elements, Sayaad. 22 : Oeil de Kilrogg. 24 : Drain de mana, Détection des démons. 26 : Détection de l'invisibilité, Malédiction des langages. 28 : Bannir, Création de Pierre de feu.",
       utiliser:
-        "Sayaad (Succubus ou Incubus) : ton démon de 20 à 60 selon timesaver. Demon Armor remplace Demon Skin. Ritual of Summoning : seule invocation du jeu, les Meeting Stones n'invoquent pas.",
+        "Sayaad (Succubus ou Incubus) : ton démon de 20 à 60 selon timesaver. Armure démoniaque remplace Peau de démon. Rituel d'invocation : seule invocation du jeu, les Meeting Stones n'invoquent pas.",
       achats:
-        'Quête du Sayaad à 20 (Gakin the Darkbinder, Stormwind). Sac à Soul Shards : repère Classic, à confirmer.',
+        "Quête du Sayaad à 20 (Gakin the Darkbinder, Stormwind). Sac à Eclats d'âme : repère Classic, à confirmer.",
     },
     {
       niveaux: '30-38',
       sorts:
-        '30 : Drain Life rang 3, Subjugate Demon (ancien Enslave Demon), Hellfire. 32 : Shadow Ward. 36 : Create Spellstone. 38 : Siphon Life (rang du talent).',
+        "30 : Drain de vie rang 3, Subjugation de démon (ancien Enslave Demon), Flammes infernales. 32 : Gardien de l'ombre. 36 : Création de Pierre de sort. 38 : Siphon de vie (rang du talent).",
       utiliser:
-        'Drain Life devient ton remplissage à la place de la baguette. Hellfire dans un groupe de monstres (il te brûle aussi). Spellstone sur ton arme en Affliction ou Démonologie.',
+        'Drain de vie devient ton remplissage à la place de la baguette. Flammes infernales dans un groupe de monstres (il te brûle aussi). Pierre de sort sur ton arme en Affliction ou Démonologie.',
       achats: 'Quête du Felhunter à 30 (mêmes maîtres que pour le Sayaad).',
     },
     {
       niveaux: '40-48',
-      sorts: '40 : Howl of Terror, Felsteed. 42 : Death Coil. 48 : Soul Fire.',
+      sorts: "40 : Hurlement de terreur, Palefroi corrompu. 42 : Voile mortel. 48 : Feu de l'âme.",
       utiliser:
-        'Siphon Life sur chaque monstre qui vit assez longtemps : Soul Siphon renforce Drain Life pour chaque DoT posé.',
+        "Siphon de vie sur chaque monstre qui vit assez longtemps : Siphon d'âme renforce Drain de vie pour chaque DoT posé.",
       achats:
-        'Felsteed (monture) à 40 auprès de ton maître de classe en capitale. Le prix est un repère Classic, à confirmer.',
+        'Palefroi corrompu (monture) à 40 auprès de ton maître de classe en capitale. Le prix est un repère Classic, à confirmer.',
     },
     {
       niveaux: '50-60',
-      sorts: "50 : quête de l'Inferno. 60 : Bane of Doom, Portal of Summoning, Ritual of Doom.",
+      sorts:
+        "50 : quête de l'Inferno. 60 : Plaie funeste, Portail d'invocation, Rituel de malédiction.",
       utiliser:
-        'Bane of Doom sur une cible qui vit encore au moins une minute, sinon Bane of Agony. Au 60, respec pour le raid.',
+        'Plaie funeste sur une cible qui vit encore au moins une minute, sinon Bane of Agony. Au 60, respec pour le raid.',
       achats:
         "Quête de l'Inferno (Niby the Almighty, Gangrebois). Au total environ 106 po de sorts au maître jusqu'au 60, aux prix de Classic (classicwowforever).",
     },
@@ -374,11 +375,11 @@ export const guide: GuideClasse = {
       niveau: '1',
       quete: 'Imp',
       detail:
-        'Quête de la zone de départ : Northshire Valley (Humain) ou Coldridge Valley (Gnome).',
+        'Quête de la zone de départ : Vallée de Northshire (Humain) ou Vallée des Frigères (Gnome).',
     },
     {
       niveau: '10',
-      quete: 'Voidwalker',
+      quete: 'Marcheur du Vide',
       detail: 'Gakin the Darkbinder, Stormwind. Il tient mieux un deuxième monstre que l’Imp.',
     },
     {
@@ -389,20 +390,20 @@ export const guide: GuideClasse = {
     {
       niveau: '30',
       quete: 'Felhunter',
-      detail: 'Mêmes maîtres que la quête du Sayaad. Spell Lock et Devour Magic.',
+      detail: 'Mêmes maîtres que la quête du Sayaad. Verrou magique et Dévorer la magie.',
     },
     {
       niveau: '40',
-      quete: 'Felsteed',
+      quete: 'Palefroi corrompu',
       detail:
         "Ton maître de classe en capitale. Le 8 décembre, Blizzard a corrigé des démonistes qui n'apprenaient pas la monte Apprentice avec cette monture : monte dessus pour la recevoir.",
     },
-    { niveau: '50', quete: 'Inferno', detail: 'Niby the Almighty, Gangrebois (Felwood).' },
+    { niveau: '50', quete: 'Inferno', detail: 'Niby the Almighty, Gangrebois (Gangrebois).' },
     {
       niveau: '60',
       quete: 'Dreadsteed of Xoroth',
       detail:
-        "Chaîne de Mor'zul Bloodbringer (Burning Steppes) : composants du rituel, une étape à Scholomance, rituel final à Dire Maul Ouest. Elle apprend Journeyman Riding depuis le 25 novembre ; si tu l'as finie avant, Ursula Deline (Slaughtered Lamb, Stormwind) te l'apprend gratuitement. Étapes détaillées et coûts : repère Classic, à confirmer.",
+        "Chaîne de Mor'zul Bloodbringer (Steppes ardentes) : composants du rituel, une étape à Scholomance, rituel final à Hache-tripes Ouest. Elle apprend Compagnon cavalier depuis le 25 novembre ; si tu l'as finie avant, Ursula Deline (Slaughtered Lamb, Stormwind) te l'apprend gratuitement. Étapes détaillées et coûts : repère Classic, à confirmer.",
     },
   ],
 
@@ -411,75 +412,75 @@ export const guide: GuideClasse = {
       titre: 'Solo Affliction (leveling)',
       etapes: [
         'Envoie ton démon sur la cible.',
-        'Corruption sur chaque monstre (instantanée avec 5/5 Improved Corruption).',
+        'Corruption sur chaque monstre (instantanée avec 5/5 Corruption améliorée).',
         'Bane of Agony si le monstre vit plus de 24 secondes.',
-        'Immolate au début si le monstre vit plus de 8 secondes ; Siphon Life dès que tu l’as.',
-        'Avant 30 : baguette. À partir de 30 : Drain Life en remplissage.',
+        'Immolation au début si le monstre vit plus de 8 secondes ; Siphon de vie dès que tu l’as.',
+        'Avant 30 : baguette. À partir de 30 : Drain de vie en remplissage.',
         'Achève à la baguette : ne lance pas une canalisation pour les derniers points de vie.',
-        'Life Tap quand le mana est bas et la vie haute.',
+        'Connexion quand le mana est bas et la vie haute.',
       ],
-      note: 'Un monstre presque mort ne mérite pas tous tes DoTs : baguette. Démon mort au début : réinvoque-le plutôt que Health Funnel.',
+      note: 'Un monstre presque mort ne mérite pas tous tes DoTs : baguette. Démon mort au début : réinvoque-le plutôt que Captation de vie.',
     },
     {
-      titre: 'Deux monstres (Fear)',
+      titre: 'Deux monstres (Peur)',
       etapes: [
-        'DoTs sur le premier, puis Fear.',
+        'DoTs sur le premier, puis Peur.',
         'Démon sur le second, DoTs dessus aussi.',
-        'Tue le second avec ton remplissage ; refais Fear sur le premier quand il revient.',
+        'Tue le second avec ton remplissage ; refais Peur sur le premier quand il revient.',
         'Le second mort, envoie le démon sur le premier et finis-le.',
       ],
-      note: 'Les ticks de DoT cassent rarement Fear, un Shadow Bolt souvent. Un monstre en fuite peut amener un autre groupe.',
+      note: "Les ticks de DoT cassent rarement Peur, un Trait de l'ombre souvent. Un monstre en fuite peut amener un autre groupe.",
     },
     {
       titre: 'Groupe de monstres (AoE)',
       etapes: [
         'Démon devant, ou le tank qui tient le groupe en donjon.',
-        'Corruption, Bane of Agony et Siphon Life sur ceux qui vivront longtemps.',
-        'Hellfire au milieu du groupe : surveille ta vie, il te brûle aussi.',
-        'Tu ne peux pas rester dedans : Rain of Fire.',
+        'Corruption, Bane of Agony et Siphon de vie sur ceux qui vivront longtemps.',
+        'Flammes infernales au milieu du groupe : surveille ta vie, il te brûle aussi.',
+        'Tu ne peux pas rester dedans : Pluie de feu.',
       ],
     },
     {
       titre: 'Raid Affliction (35/11/5)',
       etapes: [
-        'Imp sacrifié (Demonic Sacrifice) avant le combat.',
-        'Bane of Agony, puis ta malédiction de raid, puis Corruption et Siphon Life, chacun rafraîchi à la fin.',
-        'Shadow Bolt instantané quand Shadow Trance (Nightfall) se déclenche.',
-        'Wrack en canalisation : Corruption, Bane of Agony et Siphon Life tiquent deux fois plus vite pendant ce temps.',
-        'Life Tap après une canalisation complète si le mana manque ; Drain Life dans les trous.',
+        'Imp sacrifié (Sacrifice démoniaque) avant le combat.',
+        'Bane of Agony, puis ta malédiction de raid, puis Corruption et Siphon de vie, chacun rafraîchi à la fin.',
+        "Trait de l'ombre instantané quand Transe de l'ombre (Crépuscule) se déclenche.",
+        'Calvaire en canalisation : Corruption, Bane of Agony et Siphon de vie tiquent deux fois plus vite pendant ce temps.',
+        'Connexion après une canalisation complète si le mana manque ; Drain de vie dans les trous.',
       ],
-      note: 'Les trois DoTs doivent être posés avant Wrack. Wrack a changé le 10 novembre : chiffres exacts à vérifier en jeu.',
+      note: 'Les trois DoTs doivent être posés avant Calvaire. Calvaire a changé le 10 novembre : chiffres exacts à vérifier en jeu.',
     },
     {
       titre: 'Démonologie au 60 (2/31/18)',
       etapes: [
-        'Sayaad sacrifié, puis Imp invoqué (Demonic Pact garde le bonus).',
-        'Ton Bane : Bane of Doom s’il reste au moins une minute, sinon Bane of Agony.',
+        'Sayaad sacrifié, puis Imp invoqué (Pacte démoniaque garde le bonus).',
+        'Ton Fléau : Plaie funeste s’il reste au moins une minute, sinon Bane of Agony.',
         'Ta malédiction de raid.',
-        'Searing Pain quand Demonic Brand n’est plus sur la cible.',
-        'Immolate, puis Corruption.',
-        'Life Tap dans le trou avant un rafraîchissement.',
-        'Remplissage : Searing Pain (timesaver) ou Shadow Bolt selon la page.',
+        'Douleur brûlante quand Demonic Brand n’est plus sur la cible.',
+        'Immolation, puis Corruption.',
+        'Connexion dans le trou avant un rafraîchissement.',
+        "Remplissage : Douleur brûlante (timesaver) ou Trait de l'ombre selon la page.",
       ],
       note: 'Réinvoquer le démon sacrifié annule le bonus. Ton démon actuel est étourdi pendant une invocation : change de démon avant le pull.',
     },
     {
       titre: 'Destruction au 60 (14/4/33)',
       etapes: [
-        'Ton Bane (Doom ou Agony), puis ta malédiction.',
-        'Immolate, puis Corruption, chacun rafraîchi à la fin.',
-        'Conflagrate et Shadowburn dès qu’ils sont prêts.',
-        'Life Tap dans le trou avant un rafraîchissement si le mana manque.',
-        'Incinerate dans tous les autres trous (25 % de plus sur une cible sous Immolate).',
+        'Ton Fléau (Destin funeste ou Agonie), puis ta malédiction.',
+        'Immolation, puis Corruption, chacun rafraîchi à la fin.',
+        "Conflagration et Brûlure de l'ombre dès qu’ils sont prêts.",
+        'Connexion dans le trou avant un rafraîchissement si le mana manque.',
+        'Incinérer dans tous les autres trous (25 % de plus sur une cible sous Immolation).',
       ],
-      note: 'Deux cibles : Bane of Havoc sur la seconde. 3 ou plus : Bane of Havoc sur une, puis Hellfire. Avec Shadow and Flame 5/5, Conflagrate ne consomme plus Immolate.',
+      note: 'Deux cibles : Bane of Havoc sur la seconde. 3 ou plus : Bane of Havoc sur une, puis Flammes infernales. Avec Ombre et flammes 5/5, Conflagration ne consomme plus Immolation.',
     },
   ],
   stats: [
     {
       contexte: 'Leveling (toutes spés)',
       ordre:
-        'Puissance des sorts, Intelligence et Esprit. L’Esprit n’est pas perdu : Life Tap en profite dans Forever.',
+        'Puissance des sorts, Intelligence et Esprit. L’Esprit n’est pas perdu : Connexion en profite dans Forever.',
     },
     {
       contexte: 'Affliction au 60',
@@ -499,7 +500,7 @@ export const guide: GuideClasse = {
     {
       contexte: 'Consommables au 60',
       ordre:
-        'Flask of Supreme Power, Greater Arcane Elixir, Brilliant Wizard Oil (cumulable avec Firestone ou Spellstone sur l’arme).',
+        'Flacon de pouvoir suprême, Elixir des arcanes supérieur, Huile de sorcier brillante (cumulable avec Pierre de feu ou Pierre de sort sur l’arme).',
     },
   ],
 
@@ -510,7 +511,7 @@ export const guide: GuideClasse = {
         { emplacement: 'Dos', objet: "Forest Oracle's Cloak — quête « Teldrassil » (Teldrassil)" },
         {
           emplacement: 'Torse',
-          objet: 'Apprentice Wizard\'s Gown — quête « WANTED: "Hogger" » (Elwynn Forest)',
+          objet: 'Apprentice Wizard\'s Gown — quête « WANTED: "Hogger" » (Forêt d\'Elwynn)',
         },
         {
           emplacement: 'Poignets',
@@ -526,7 +527,7 @@ export const guide: GuideClasse = {
         },
         {
           emplacement: 'Jambes',
-          objet: "Rancher's Trousers — quête « Protecting the Herd » (Dun Morogh)",
+          objet: 'Pantalon de Rancher — quête « Protecting the Herd » (Dun Morogh)',
         },
         {
           emplacement: 'Pieds',
@@ -534,7 +535,7 @@ export const guide: GuideClasse = {
         },
         {
           emplacement: 'Main droite',
-          objet: "Apprentice's Spellstaff — quête « Rare Books » (Elwynn Forest)",
+          objet: "Apprentice's Spellstaff — quête « Rare Books » (Forêt d'Elwynn)",
         },
         {
           emplacement: 'Baguette',
@@ -548,7 +549,8 @@ export const guide: GuideClasse = {
         { emplacement: 'Cou', objet: 'Ephemeral Choker — The Hall of Thanes: Faldrim Anvilmar' },
         {
           emplacement: 'Dos',
-          objet: 'Cloak of the Honored Guest — quête « Exploring the Alliance » (Stormwind City)',
+          objet:
+            'Cloak of the Honored Guest — quête « Exploring the Alliance » (Cité de Stormwind)',
         },
         {
           emplacement: 'Torse',
@@ -564,11 +566,13 @@ export const guide: GuideClasse = {
         },
         {
           emplacement: 'Taille',
-          objet: "Captain Sander's Sash — quête « Captain Sander's Hidden Treasure » (Westfall)",
+          objet:
+            "Echarpe du capitaine Sander — quête « Captain Sander's Hidden Treasure » (Marche de l'Ouest)",
         },
         {
           emplacement: 'Jambes',
-          objet: "Leggings of the People's Militia — quête « Red Leather Bandanas » (Westfall)",
+          objet:
+            "Leggings of the People's Militia — quête « Red Leather Bandanas » (Marche de l'Ouest)",
         },
         {
           emplacement: 'Pieds',
@@ -591,13 +595,16 @@ export const guide: GuideClasse = {
         { emplacement: 'Tête', objet: 'Shadow Circlet — Couture' },
         {
           emplacement: 'Cou',
-          objet: 'Tarnished Locket — quête « Remember That I Love You » (Duskwood)',
+          objet: 'Tarnished Locket — quête « Remember That I Love You » (Bois de la Pénombre)',
         },
         {
           emplacement: 'Épaules',
-          objet: 'Slime-encrusted Pads — Wailing Caverns: Mutanus the Devourer',
+          objet: 'Ailettes visqueuses — Cavernes des Lamentations: Mutanus the Devourer',
         },
-        { emplacement: 'Dos', objet: 'Sporid Cape — Wailing Caverns: Verdan the Everliving' },
+        {
+          emplacement: 'Dos',
+          objet: 'Cape des spores — Cavernes des Lamentations: Verdan the Everliving',
+        },
         {
           emplacement: 'Torse',
           objet: 'Robes of the Disgraced Thane — The Hall of Thanes: Durgen Dirgehammer',
@@ -606,11 +613,14 @@ export const guide: GuideClasse = {
           emplacement: 'Poignets',
           objet: 'Aetherwisp Bracers — The Hall of Thanes: Faldrim Anvilmar',
         },
-        { emplacement: 'Mains', objet: 'Serpent Gloves — Wailing Caverns: Lord Serpentis' },
-        { emplacement: 'Taille', objet: 'Slither Cord — Wailing Caverns: Lord Pythas' },
+        {
+          emplacement: 'Mains',
+          objet: 'Gants du serpent — Cavernes des Lamentations: Lord Serpentis',
+        },
+        { emplacement: 'Taille', objet: 'Slither Cord — Cavernes des Lamentations: Lord Pythas' },
         {
           emplacement: 'Jambes',
-          objet: 'Scarab Trousers — quête « Escape Through Stealth » (Darkshore)',
+          objet: 'Pantalon du scarabée — quête « Escape Through Stealth » (Sombrivage)',
         },
         {
           emplacement: 'Pieds',
@@ -618,15 +628,15 @@ export const guide: GuideClasse = {
         },
         {
           emplacement: 'Doigt',
-          objet: "Minor Channeling Ring — quête « WANTED: Chok'sul » (Loch Modan)",
+          objet: "Anneau de canalisation mineure — quête « WANTED: Chok'sul » (Loch Modan)",
         },
-        { emplacement: 'Doigt', objet: 'Lavishly Jeweled Ring — The Deadmines: Gilnid' },
-        { emplacement: 'Bijou', objet: "Lookie's Spyglass — The Deadmines: Cookie" },
+        { emplacement: 'Doigt', objet: 'Anneau somptueux — Les Mortemines: Gilnid' },
+        { emplacement: 'Bijou', objet: "Lookie's Spyglass — Les Mortemines: Cookie" },
         {
           emplacement: 'Main droite',
-          objet: 'Emberstone Staff — The Deadmines: Captain Greenskin',
+          objet: 'Bâton de Pierrebraise — Les Mortemines: Captain Greenskin',
         },
-        { emplacement: 'Baguette', objet: "Cookie's Stirring Rod — The Deadmines: Cookie" },
+        { emplacement: 'Baguette', objet: 'Bâton à touiller de Macaron — Les Mortemines: Cookie' },
       ],
     },
     {
@@ -634,14 +644,17 @@ export const guide: GuideClasse = {
       pieces: [
         {
           emplacement: 'Tête',
-          objet: "Blindwatcher's Sight — Shadowfang Keep: Odo the Blindwatcher",
+          objet: "Blindwatcher's Sight — Donjon d'Ombrecroc: Odo the Blindwatcher",
         },
         {
           emplacement: 'Cou',
-          objet: 'Tarnished Locket — quête « Remember That I Love You » (Duskwood)',
+          objet: 'Tarnished Locket — quête « Remember That I Love You » (Bois de la Pénombre)',
         },
-        { emplacement: 'Épaules', objet: 'Feline Mantle — Shadowfang Keep: Wolf Master Nandos' },
-        { emplacement: 'Dos', objet: 'Thornweaver Drape — Razorfen Kraul: Roogug' },
+        {
+          emplacement: 'Épaules',
+          objet: "Mantelet félin — Donjon d'Ombrecroc: Wolf Master Nandos",
+        },
+        { emplacement: 'Dos', objet: 'Thornweaver Drape — Kraal de Tranchebauge: Roogug' },
         {
           emplacement: 'Torse',
           objet: 'Robes of the Disgraced Thane — The Hall of Thanes: Durgen Dirgehammer',
@@ -650,34 +663,37 @@ export const guide: GuideClasse = {
           emplacement: 'Poignets',
           objet: 'Aetherwisp Bracers — The Hall of Thanes: Faldrim Anvilmar',
         },
-        { emplacement: 'Mains', objet: 'Serpent Gloves — Wailing Caverns: Lord Serpentis' },
-        { emplacement: 'Taille', objet: 'Belt of Arugal — Shadowfang Keep: Archmage Arugal' },
+        {
+          emplacement: 'Mains',
+          objet: 'Gants du serpent — Cavernes des Lamentations: Lord Serpentis',
+        },
+        { emplacement: 'Taille', objet: "Ceinture d'Arugal — Donjon d'Ombrecroc: Archmage Arugal" },
         {
           emplacement: 'Jambes',
-          objet: 'Gaze Dreamer Pants — Blackfathom Deeps: Twilight Lord Kelris',
+          objet: 'Pantalon du rêveur — Profondeurs de Brassenoire: Twilight Lord Kelris',
         },
         {
           emplacement: 'Pieds',
-          objet: "Incinerator's Boots — quête « WANTED: Incinerator Gar'im » (Redridge Mountains)",
+          objet: "Incinerator's Boots — quête « WANTED: Incinerator Gar'im » (Les Carmines)",
         },
-        { emplacement: 'Doigt', objet: 'Dark Horde Band — The Stockade: Targorr the Dread' },
+        { emplacement: 'Doigt', objet: 'Dark Horde Band — La Prison: Targorr the Dread' },
         {
           emplacement: 'Doigt',
-          objet: "Minor Channeling Ring — quête « WANTED: Chok'sul » (Loch Modan)",
+          objet: "Anneau de canalisation mineure — quête « WANTED: Chok'sul » (Loch Modan)",
         },
         {
           emplacement: 'Bijou',
-          objet: 'Worgenbane Talisman — Shadowfang Keep: Commander Springvale',
+          objet: "Worgenbane Talisman — Donjon d'Ombrecroc: Commander Springvale",
         },
-        { emplacement: 'Bijou', objet: "Roogug's Severed Head — Razorfen Kraul: Roogug" },
+        { emplacement: 'Bijou', objet: "Roogug's Severed Head — Kraal de Tranchebauge: Roogug" },
         {
           emplacement: 'Main droite',
-          objet: "Staff of Soran'ruk — quête « The Orb of Soran'ruk »",
+          objet: "Bâton de Soran'ruk — quête « The Orb of Soran'ruk »",
         },
         {
           emplacement: 'Baguette',
           objet:
-            'Gravestone Scepter — quête « Blackfathom Villainy (Blackfathom Deeps) / (Horde) / · / Quest: Blackfathom Villainy » (Blackfathom Deeps)',
+            'Sceptre du tombeau — quête « Blackfathom Villainy (Profondeurs de Brassenoire) / (Horde) / · / Quest: Blackfathom Villainy » (Profondeurs de Brassenoire)',
         },
       ],
     },
@@ -686,27 +702,30 @@ export const guide: GuideClasse = {
       pieces: [
         {
           emplacement: 'Tête',
-          objet: 'Dread Mage Hat — quête « You Have Served Us Well » (Stormwind City)',
+          objet: "Chapeau de mage d'effroi — quête « You Have Served Us Well » (Cité de Stormwind)",
         },
         {
           emplacement: 'Cou',
-          objet: "Master Sergeant's Insignia — vendeur Officer Areyn (Stormwind City)",
+          objet: 'Insigne de sergent-chef — vendeur Officer Areyn (Cité de Stormwind)',
         },
         {
           emplacement: 'Épaules',
-          objet: 'Death Speaker Mantle — Razorfen Kraul: Death Speaker Jargba',
+          objet: 'Mantelet de nécrorateur — Kraal de Tranchebauge: Death Speaker Jargba',
         },
-        { emplacement: 'Dos', objet: 'Thornweaver Drape — Razorfen Kraul: Roogug' },
+        { emplacement: 'Dos', objet: 'Thornweaver Drape — Kraal de Tranchebauge: Roogug' },
         {
           emplacement: 'Torse',
           objet: "Violet Sorcerer's Robes — City of Dalaran: Arcanic Enigma",
         },
-        { emplacement: 'Poignets', objet: 'Spidertank Oilrag — Gnomeregan: Electrocutioner 6000' },
+        {
+          emplacement: 'Poignets',
+          objet: 'Chiffon graisseux de mécano-tank — Gnomeregan: Electrocutioner 6000',
+        },
         { emplacement: 'Mains', objet: 'Ephemeral Grips — City of Dalaran: Arcane Anomaly' },
-        { emplacement: 'Taille', objet: 'Belt of Arugal — Shadowfang Keep: Archmage Arugal' },
+        { emplacement: 'Taille', objet: "Ceinture d'Arugal — Donjon d'Ombrecroc: Archmage Arugal" },
         {
           emplacement: 'Jambes',
-          objet: 'Gaze Dreamer Pants — Blackfathom Deeps: Twilight Lord Kelris',
+          objet: 'Pantalon du rêveur — Profondeurs de Brassenoire: Twilight Lord Kelris',
         },
         { emplacement: 'Pieds', objet: 'Glinteye Slippers — Excavation Site: Wetlands: Saltspine' },
         {
@@ -715,16 +734,16 @@ export const guide: GuideClasse = {
         },
         {
           emplacement: 'Doigt',
-          objet: 'Snake Hoop — quête « Willix the Importer » (Razorfen Kraul)',
+          objet: 'Arceau du serpent — quête « Willix the Importer » (Kraal de Tranchebauge)',
         },
         {
           emplacement: 'Bijou',
-          objet: 'Worgenbane Talisman — Shadowfang Keep: Commander Springvale',
+          objet: "Worgenbane Talisman — Donjon d'Ombrecroc: Commander Springvale",
         },
-        { emplacement: 'Bijou', objet: "Roogug's Severed Head — Razorfen Kraul: Roogug" },
+        { emplacement: 'Bijou', objet: "Roogug's Severed Head — Kraal de Tranchebauge: Roogug" },
         {
           emplacement: 'Main droite',
-          objet: 'Swinetusk Shank — Razorfen Kraul: Agathelos the Raging',
+          objet: 'Croc de swinetusk — Kraal de Tranchebauge: Agathelos the Raging',
         },
         {
           emplacement: 'Main gauche',
@@ -741,30 +760,34 @@ export const guide: GuideClasse = {
       pieces: [
         {
           emplacement: 'Tête',
-          objet: 'Electromagnetic Gigaflux Reactivator — Gnomeregan: Mekgineer Thermaplugg',
+          objet: 'Réactivateur de gigaflux électromagnétique — Gnomeregan: Mekgineer Thermaplugg',
         },
         {
           emplacement: 'Cou',
-          objet: "Master Sergeant's Insignia — vendeur Officer Areyn (Stormwind City)",
+          objet: 'Insigne de sergent-chef — vendeur Officer Areyn (Cité de Stormwind)',
         },
         {
           emplacement: 'Épaules',
-          objet: 'Bloodmage Mantle — Scarlet Monastery: Bloodmage Thalnos',
+          objet: 'Mantelet de mage de sang — Monastère écarlate: Bloodmage Thalnos',
         },
         {
           emplacement: 'Dos',
-          objet: 'Brilliant Cloak — quête « Strahnbrad Mystery » (Alterac Mountains)',
+          objet: "Brilliant Cloak — quête « Strahnbrad Mystery » (Montagnes d'Alterac)",
         },
         {
           emplacement: 'Torse',
-          objet: 'Dustfall Robes — quête « Hints of a New Plague? » (Hillsbrad Foothills)',
+          objet:
+            "Robe Poussière-d'automne — quête « Hints of a New Plague? » (Contreforts d'Hillsbrad)",
         },
-        { emplacement: 'Poignets', objet: 'Spidertank Oilrag — Gnomeregan: Electrocutioner 6000' },
+        {
+          emplacement: 'Poignets',
+          objet: 'Chiffon graisseux de mécano-tank — Gnomeregan: Electrocutioner 6000',
+        },
         { emplacement: 'Mains', objet: 'Ephemeral Grips — City of Dalaran: Arcane Anomaly' },
-        { emplacement: 'Taille', objet: 'Belt of Arugal — Shadowfang Keep: Archmage Arugal' },
+        { emplacement: 'Taille', objet: "Ceinture d'Arugal — Donjon d'Ombrecroc: Archmage Arugal" },
         {
           emplacement: 'Jambes',
-          objet: 'Gaze Dreamer Pants — Blackfathom Deeps: Twilight Lord Kelris',
+          objet: 'Pantalon du rêveur — Profondeurs de Brassenoire: Twilight Lord Kelris',
         },
         { emplacement: 'Pieds', objet: 'Glinteye Slippers — Excavation Site: Wetlands: Saltspine' },
         {
@@ -777,13 +800,16 @@ export const guide: GuideClasse = {
         },
         {
           emplacement: 'Bijou',
-          objet: 'Worgenbane Talisman — Shadowfang Keep: Commander Springvale',
+          objet: "Worgenbane Talisman — Donjon d'Ombrecroc: Commander Springvale",
         },
-        { emplacement: 'Bijou', objet: "Roogug's Severed Head — Razorfen Kraul: Roogug" },
-        { emplacement: 'Main droite', objet: 'Hypnotic Blade — Scarlet Monastery: Arcanist Doan' },
+        { emplacement: 'Bijou', objet: "Roogug's Severed Head — Kraal de Tranchebauge: Roogug" },
+        {
+          emplacement: 'Main droite',
+          objet: 'Lame hypnotique — Monastère écarlate: Arcanist Doan',
+        },
         {
           emplacement: 'Main gauche',
-          objet: 'Orb of the Forgotten Seer — Scarlet Monastery: Bloodmage Thalnos',
+          objet: 'Orb of the Forgotten Seer — Monastère écarlate: Bloodmage Thalnos',
         },
         {
           emplacement: 'Baguette',
@@ -796,27 +822,33 @@ export const guide: GuideClasse = {
       pieces: [
         {
           emplacement: 'Tête',
-          objet: 'Electromagnetic Gigaflux Reactivator — Gnomeregan: Mekgineer Thermaplugg',
+          objet: 'Réactivateur de gigaflux électromagnétique — Gnomeregan: Mekgineer Thermaplugg',
         },
         {
           emplacement: 'Cou',
-          objet: 'Triune Amulet — Scarlet Monastery: High Inquisitor Whitemane',
+          objet: 'Amulette de Triune — Monastère écarlate: High Inquisitor Whitemane',
         },
         {
           emplacement: 'Épaules',
-          objet: 'Bloodmage Mantle — Scarlet Monastery: Bloodmage Thalnos',
+          objet: 'Mantelet de mage de sang — Monastère écarlate: Bloodmage Thalnos',
         },
         {
           emplacement: 'Dos',
-          objet: 'Brilliant Cloak — quête « Strahnbrad Mystery » (Alterac Mountains)',
+          objet: "Brilliant Cloak — quête « Strahnbrad Mystery » (Montagnes d'Alterac)",
         },
         {
           emplacement: 'Torse',
-          objet: 'Robes of the Lich — Razorfen Downs: Amnennar the Coldbringer',
+          objet: 'Robes of the Lich — Souilles de Tranchebauge: Amnennar the Coldbringer',
         },
-        { emplacement: 'Poignets', objet: 'Spidertank Oilrag — Gnomeregan: Electrocutioner 6000' },
+        {
+          emplacement: 'Poignets',
+          objet: 'Chiffon graisseux de mécano-tank — Gnomeregan: Electrocutioner 6000',
+        },
         { emplacement: 'Mains', objet: 'Ephemeral Grips — City of Dalaran: Arcane Anomaly' },
-        { emplacement: 'Taille', objet: 'Deathmage Sash — Razorfen Downs: Mordresh Fire Eye' },
+        {
+          emplacement: 'Taille',
+          objet: 'Echarpe de mage mortel — Souilles de Tranchebauge: Mordresh Fire Eye',
+        },
         {
           emplacement: 'Jambes',
           objet: "Shadecaster's Leggings — Krol'dok Stronghold: Twilight Commander Zarmok",
@@ -828,20 +860,20 @@ export const guide: GuideClasse = {
         },
         {
           emplacement: 'Doigt',
-          objet: 'Purified Ring — quête « Bring the Light » (Razorfen Downs)',
+          objet: 'Purified Ring — quête « Bring the Light » (Souilles de Tranchebauge)',
         },
         {
           emplacement: 'Bijou',
-          objet: 'Worgenbane Talisman — Shadowfang Keep: Commander Springvale',
+          objet: "Worgenbane Talisman — Donjon d'Ombrecroc: Commander Springvale",
         },
-        { emplacement: 'Bijou', objet: "Roogug's Severed Head — Razorfen Kraul: Roogug" },
+        { emplacement: 'Bijou', objet: "Roogug's Severed Head — Kraal de Tranchebauge: Roogug" },
         {
           emplacement: 'Main droite',
           objet: "Shadowlight Athame — Krol'dok Stronghold: Twilight Commander Zarmok",
         },
         {
           emplacement: 'Main gauche',
-          objet: "Mordresh's Lifeless Skull — Razorfen Downs: Mordresh Fire Eye",
+          objet: 'Crâne sans vie de Mordresh — Souilles de Tranchebauge: Mordresh Fire Eye',
         },
         { emplacement: 'Baguette', objet: 'White Obsidian Wand — Uldaman: Obsidian Sentinel' },
       ],
@@ -849,33 +881,36 @@ export const guide: GuideClasse = {
     {
       tranche: 'Niveau 45',
       pieces: [
-        { emplacement: 'Tête', objet: "Bad Mojo Mask — Zul'Farrak: Shadowpriest Sezz'ziz" },
+        { emplacement: 'Tête', objet: "Masque du grand mojo — Zul'Farrak: Shadowpriest Sezz'ziz" },
         {
           emplacement: 'Cou',
-          objet: "Talvash's Enhancing Necklace — quête « Restoring the Necklace » (Uldaman)",
+          objet: "Collier d'amélioration de Talvash — quête « Restoring the Necklace » (Uldaman)",
         },
         {
           emplacement: 'Épaules',
-          objet: 'Bloodmage Mantle — Scarlet Monastery: Bloodmage Thalnos',
+          objet: 'Mantelet de mage de sang — Monastère écarlate: Bloodmage Thalnos',
         },
         {
           emplacement: 'Dos',
-          objet: 'Brilliant Cloak — quête « Strahnbrad Mystery » (Alterac Mountains)',
+          objet: "Brilliant Cloak — quête « Strahnbrad Mystery » (Montagnes d'Alterac)",
         },
-        { emplacement: 'Torse', objet: 'Acumen Robes — quête « Twisted Evils » (Maraudon)' },
-        { emplacement: 'Poignets', objet: 'Spidertank Oilrag — Gnomeregan: Electrocutioner 6000' },
+        { emplacement: 'Torse', objet: 'Robe de sagacité — quête « Twisted Evils » (Maraudon)' },
+        {
+          emplacement: 'Poignets',
+          objet: 'Chiffon graisseux de mécano-tank — Gnomeregan: Electrocutioner 6000',
+        },
         {
           emplacement: 'Mains',
           objet: 'Prisoner Handwraps — quête « Dunston Checks Out » (Riverglades)',
         },
-        { emplacement: 'Taille', objet: 'Satyrmane Sash — Maraudon: Lord Vyletongue' },
+        { emplacement: 'Taille', objet: 'Echarpe en crin de satyre — Maraudon: Lord Vyletongue' },
         {
           emplacement: 'Jambes',
           objet: "Shadecaster's Leggings — Krol'dok Stronghold: Twilight Commander Zarmok",
         },
         {
           emplacement: 'Pieds',
-          objet: 'Southsea Mojo Boots — quête « Southsea Shakedown » (Tanaris)',
+          objet: 'Bottes mojo des Mers du sud — quête « Southsea Shakedown » (Tanaris)',
         },
         { emplacement: 'Doigt', objet: "Brainlash — Zul'Farrak: Sergeant Bly" },
         {
@@ -885,7 +920,7 @@ export const guide: GuideClasse = {
         { emplacement: 'Bijou', objet: "Theka's Last Breath — Zul'Farrak: Theka the Martyr" },
         {
           emplacement: 'Bijou',
-          objet: "Thunderbrew's Boot Flask — quête « Sweet Amber » (Westfall)",
+          objet: "Flacon de botte de Thunderbrew — quête « Sweet Amber » (Marche de l'Ouest)",
         },
         {
           emplacement: 'Main droite',
@@ -893,7 +928,7 @@ export const guide: GuideClasse = {
         },
         {
           emplacement: 'Main gauche',
-          objet: "Mordresh's Lifeless Skull — Razorfen Downs: Mordresh Fire Eye",
+          objet: 'Crâne sans vie de Mordresh — Souilles de Tranchebauge: Mordresh Fire Eye',
         },
         { emplacement: 'Baguette', objet: "Peacekeeper Wand — Zul'Farrak: Ruuzlu" },
       ],
@@ -901,86 +936,125 @@ export const guide: GuideClasse = {
     {
       tranche: 'Niveau 50',
       pieces: [
-        { emplacement: 'Tête', objet: "Bad Mojo Mask — Zul'Farrak: Shadowpriest Sezz'ziz" },
+        { emplacement: 'Tête', objet: "Masque du grand mojo — Zul'Farrak: Shadowpriest Sezz'ziz" },
         {
           emplacement: 'Cou',
-          objet: "Talvash's Enhancing Necklace — quête « Restoring the Necklace » (Uldaman)",
+          objet: "Collier d'amélioration de Talvash — quête « Restoring the Necklace » (Uldaman)",
         },
         {
           emplacement: 'Épaules',
-          objet: 'Kentic Amice — Blackrock Depths: High Interrogator Gerstahn',
+          objet: "Amict d'illumination — Profondeurs de Blackrock: High Interrogator Gerstahn",
         },
-        { emplacement: 'Dos', objet: 'Spritecaster Cape — Blackrock Depths: Houndmaster Grebmar' },
-        { emplacement: 'Torse', objet: 'Robes of Servitude — quête « Trolls of a Feather »' },
-        { emplacement: 'Poignets', objet: 'Spidertank Oilrag — Gnomeregan: Electrocutioner 6000' },
+        {
+          emplacement: 'Dos',
+          objet: "Cape de l'esprit follet — Profondeurs de Blackrock: Houndmaster Grebmar",
+        },
+        { emplacement: 'Torse', objet: 'Robe de servitude — quête « Trolls of a Feather »' },
+        {
+          emplacement: 'Poignets',
+          objet: 'Chiffon graisseux de mécano-tank — Gnomeregan: Electrocutioner 6000',
+        },
         {
           emplacement: 'Mains',
           objet: 'Prisoner Handwraps — quête « Dunston Checks Out » (Riverglades)',
         },
-        { emplacement: 'Taille', objet: "Ban'thok Sash — Blackrock Depths: Ok'thor the Breaker" },
+        {
+          emplacement: 'Taille',
+          objet: "Echarpe de Ban'thok — Profondeurs de Blackrock: Ok'thor the Breaker",
+        },
         {
           emplacement: 'Jambes',
           objet: "Shadecaster's Leggings — Krol'dok Stronghold: Twilight Commander Zarmok",
         },
         {
           emplacement: 'Pieds',
-          objet: 'Southsea Mojo Boots — quête « Southsea Shakedown » (Tanaris)',
+          objet: 'Bottes mojo des Mers du sud — quête « Southsea Shakedown » (Tanaris)',
         },
-        { emplacement: 'Doigt', objet: "Cyclopean Band — Blackrock Depths: Ok'thor the Breaker" },
+        {
+          emplacement: 'Doigt',
+          objet: "Anneau des Cyclopes — Profondeurs de Blackrock: Ok'thor the Breaker",
+        },
         { emplacement: 'Doigt', objet: "Brainlash — Zul'Farrak: Sergeant Bly" },
-        { emplacement: 'Bijou', objet: 'Abyss Shard — quête « Trolls of a Feather »' },
+        { emplacement: 'Bijou', objet: 'Eclat abyssal — quête « Trolls of a Feather »' },
         { emplacement: 'Bijou', objet: "Zarla's Snack Pouch — Alcaz Prison: Blazeroar" },
-        { emplacement: 'Main droite', objet: 'Soul Harvester — quête « Trolls of a Feather »' },
+        {
+          emplacement: 'Main droite',
+          objet: "Moissonneuse d'âmes — quête « Trolls of a Feather »",
+        },
         { emplacement: 'Baguette', objet: "Tidesong Wand — Alcaz Prison: Tidemistress Ca'zass" },
       ],
     },
     {
       tranche: 'Niveau 55',
       pieces: [
-        { emplacement: 'Tête', objet: 'Crimson Felt Hat — Stratholme: Magistrate Barthilas' },
+        {
+          emplacement: 'Tête',
+          objet: 'Chapeau de feutre cramoisi — Stratholme: Magistrate Barthilas',
+        },
         {
           emplacement: 'Cou',
-          objet: "Talvash's Enhancing Necklace — quête « Restoring the Necklace » (Uldaman)",
+          objet: "Collier d'amélioration de Talvash — quête « Restoring the Necklace » (Uldaman)",
         },
         {
           emplacement: 'Épaules',
-          objet: 'Kentic Amice — Blackrock Depths: High Interrogator Gerstahn',
+          objet: "Amict d'illumination — Profondeurs de Blackrock: High Interrogator Gerstahn",
         },
-        { emplacement: 'Dos', objet: 'Spritecaster Cape — Blackrock Depths: Houndmaster Grebmar' },
+        {
+          emplacement: 'Dos',
+          objet: "Cape de l'esprit follet — Profondeurs de Blackrock: Houndmaster Grebmar",
+        },
         {
           emplacement: 'Torse',
           objet: 'Robes of Dark Summons — Blackmaw Hold: Impaan the Imprisoner',
         },
         {
           emplacement: 'Poignets',
-          objet: 'Manacle Cuffs — quête « The Love Potion » (Blackrock Depths)',
+          objet: 'Bracelets de prisonnier — quête « The Love Potion » (Profondeurs de Blackrock)',
         },
-        { emplacement: 'Mains', objet: 'Gloves of Shadowy Mist — Dire Maul: Zevrim Thornhoof' },
-        { emplacement: 'Taille', objet: "Ban'thok Sash — Blackrock Depths: Ok'thor the Breaker" },
+        {
+          emplacement: 'Mains',
+          objet: 'Gants de la brume ombreuse — Hache-tripes: Zevrim Thornhoof',
+        },
+        {
+          emplacement: 'Taille',
+          objet: "Echarpe de Ban'thok — Profondeurs de Blackrock: Ok'thor the Breaker",
+        },
         {
           emplacement: 'Jambes',
           objet: "Shadecaster's Leggings — Krol'dok Stronghold: Twilight Commander Zarmok",
         },
-        { emplacement: 'Pieds', objet: 'Omnicast Boots — Blackrock Depths: Golem Lord Argelmach' },
-        { emplacement: 'Doigt', objet: 'Ring of Demonic Guile — Dire Maul: Alzzin the Wildshaper' },
-        { emplacement: 'Doigt', objet: "Cyclopean Band — Blackrock Depths: Ok'thor the Breaker" },
-        { emplacement: 'Bijou', objet: 'Abyss Shard — quête « Trolls of a Feather »' },
+        {
+          emplacement: 'Pieds',
+          objet: 'Bottes de concentration — Profondeurs de Blackrock: Golem Lord Argelmach',
+        },
+        {
+          emplacement: 'Doigt',
+          objet: 'Anneau de fourberie démoniaque — Hache-tripes: Alzzin the Wildshaper',
+        },
+        {
+          emplacement: 'Doigt',
+          objet: "Anneau des Cyclopes — Profondeurs de Blackrock: Ok'thor the Breaker",
+        },
+        { emplacement: 'Bijou', objet: 'Eclat abyssal — quête « Trolls of a Feather »' },
         {
           emplacement: 'Bijou',
-          objet: 'Cleansed Vilebranch Icon — quête « Saving Sharpbeak » (The Hinterlands)',
+          objet: 'Cleansed Vilebranch Icon — quête « Saving Sharpbeak » (Les Hinterlands)',
         },
-        { emplacement: 'Main droite', objet: 'Soul Harvester — quête « Trolls of a Feather »' },
-        { emplacement: 'Baguette', objet: "Lethtendris's Wand — Dire Maul: Lethtendris" },
+        {
+          emplacement: 'Main droite',
+          objet: "Moissonneuse d'âmes — quête « Trolls of a Feather »",
+        },
+        { emplacement: 'Baguette', objet: 'Baguette de Lethtendris — Hache-tripes: Lethtendris' },
       ],
     },
   ],
   bis60: [
-    { emplacement: 'Tête', objet: "Spellweaver's Turban — Blackrock Spire : General Drakkisath" },
+    { emplacement: 'Tête', objet: 'Turban de tisse-sort — Pic Blackrock : General Drakkisath' },
     {
       emplacement: 'Cou',
       objet: 'Orb of the Darkmoon — quête « 1200 Tickets - Orb of the Darkmoon »',
     },
-    { emplacement: 'Épaules', objet: 'Demonheart Spaulders — Couture (300)' },
+    { emplacement: 'Épaules', objet: 'Spallières coeur-de-démon — Couture (300)' },
     { emplacement: 'Dos', objet: 'Fel Cape — Couture (300) ; Destruction : Shroud of the Exile' },
     {
       emplacement: 'Torse',
@@ -994,20 +1068,26 @@ export const guide: GuideClasse = {
     {
       emplacement: 'Mains',
       objet:
-        'Felcloth Gloves — Couture (280) ; Démonologie : Demonheart Gloves ; Destruction : Hands of Power',
+        'Gants en gangrétoffe — Couture (280) ; Démonologie : Demonheart Gloves ; Destruction : Mains de puissance',
     },
     { emplacement: 'Taille', objet: 'Belt of the Archmage — Couture (295)' },
     { emplacement: 'Jambes', objet: 'Demonheart Leggings — Couture (300)' },
     { emplacement: 'Pieds', objet: 'Demonheart Boots — Couture (300)' },
-    { emplacement: 'Doigt', objet: 'Rune Band of Wizardry — Blackrock Spire : Lord Valthalak' },
+    {
+      emplacement: 'Doigt',
+      objet: 'Anneau runique de sorcellerie — Pic Blackrock : Lord Valthalak',
+    },
     { emplacement: 'Doigt', objet: "Jereman's Bauble — quête « Return to Jereman » (Mount Hyjal)" },
-    { emplacement: 'Bijou', objet: 'Abyss Shard — quête « Trolls of a Feather »' },
+    { emplacement: 'Bijou', objet: 'Eclat abyssal — quête « Trolls of a Feather »' },
     {
       emplacement: 'Bijou',
       objet:
-        "Smolderweb's Eye — Blackrock Spire : Mother Smolderweb ; Démonologie et Destruction : Pimgib's Collar",
+        'Oeil de Couveuse — Pic Blackrock : Mother Smolderweb ; Démonologie et Destruction : Collier de Pimgib',
     },
-    { emplacement: 'Main droite', objet: 'Sageblade — Forge (300, lié quand équipé : achète-la)' },
+    {
+      emplacement: 'Main droite',
+      objet: 'Lame feuille-de-saule — Forge (300, lié quand équipé : achète-la)',
+    },
     {
       emplacement: 'Main gauche',
       objet:
@@ -1017,66 +1097,66 @@ export const guide: GuideClasse = {
     {
       emplacement: 'Attention',
       objet:
-        "Les pièces Demonheart sont « Unique-Equipped: Artisan's Tier (1) » : une seule à la fois. Garde la meilleure, remplace les autres (ex. Mantle of the Timbermaw, Omnicast Boots). Patrons vendus par Aisarra Nightmeadow (Mount Hyjal).",
+        "Les pièces Demonheart sont « Unique-Equipped: Artisan's Tier (1) » : une seule à la fois. Garde la meilleure, remplace les autres (ex. Mantle of the Timbermaw, Bottes de concentration). Patrons vendus par Aisarra Nightmeadow (Mount Hyjal).",
     },
   ],
 
   raid: [
-    'Une malédiction et un Bane par démoniste sur la même cible : Bane of Agony (ou Bane of Doom) ne chasse plus ta malédiction. Répartissez les malédictions de raid entre démonistes.',
-    "Curse of the Elements augmente maintenant tous les dégâts magiques subis ; Curse of Shadow n'existe plus dans Forever.",
-    'Curse of Recklessness, Curse of Weakness et Curse of Tongues restent des malédictions : un seul de ces choix par démoniste et par cible.',
+    'Une malédiction et un Fléau par démoniste sur la même cible : Bane of Agony (ou Plaie funeste) ne chasse plus ta malédiction. Répartissez les malédictions de raid entre démonistes.',
+    "Curse of the Elements augmente maintenant tous les dégâts magiques subis ; Malédiction de l'ombre n'existe plus dans Forever.",
+    'Malédiction de témérité, Malédiction de faiblesse et Malédiction des langages restent des malédictions : un seul de ces choix par démoniste et par cible.',
     "Toucher d'abord : 12 % en équipement avec 5/5 Suppression (Affliction, Destruction), 16 % en Démonologie 2/31/18. Un DoT résisté ne fait rien.",
-    "Les DoTs peuvent faire des critiques dans Forever : Pandemic augmente leur bonus de critique, d'où le critique juste après le toucher.",
+    "Les DoTs peuvent faire des critiques dans Forever : Pandémie augmente leur bonus de critique, d'où le critique juste après le toucher.",
     'Suppression réduit ta menace de 20 % à 5/5 ; le cap reste ton souci principal.',
-    "Ritual of Summoning est la seule invocation du jeu (les Meeting Stones n'invoquent pas) : prévois des Soul Shards avant le raid.",
+    "Rituel d'invocation est la seule invocation du jeu (les Meeting Stones n'invoquent pas) : prévois des Eclats d'âme avant le raid.",
     'Healthstones et Soulstones pour le raid ; les Healthstones soignent 25 % de plus depuis le 8 décembre.',
-    'Banish sur les démons et élémentaires, Fear sur les cibles autorisées : repère Classic, à confirmer selon les boss de Barrow Deeps, Hyjal Summit et Onyxia.',
-    'Démon : réinvoquer le démon sacrifié annule Demonic Sacrifice, et ton démon actuel est étourdi pendant une invocation : prépare-toi avant le pull.',
+    'Bannir sur les démons et élémentaires, Peur sur les cibles autorisées : repère Classic, à confirmer selon les boss de Barrow Deeps, Hyjal Summit et Onyxia.',
+    'Démon : réinvoquer le démon sacrifié annule Sacrifice démoniaque, et ton démon actuel est étourdi pendant une invocation : prépare-toi avant le pull.',
   ],
 
   macros: [
     {
       titre: 'Corruption sur la souris',
       code: '#showtooltip Corruption\n/cast [@mouseover,harm,nodead] Corruption; Corruption',
-      note: 'Copie-la pour Bane of Agony et Siphon Life.',
+      note: 'Copie-la pour Bane of Agony et Siphon de vie.',
     },
     {
-      titre: 'Drain Life sans se couper',
-      code: '#showtooltip Drain Life\n/cast [nochanneling:Drain Life] Drain Life',
+      titre: 'Drain de vie sans se couper',
+      code: '#showtooltip Drain de vie\n/cast [nochanneling:Drain de vie] Drain de vie',
       note: 'Tu peux spammer la touche sans interrompre la canalisation (method.gg).',
     },
     {
-      titre: 'Amplify Curse + Bane of Agony',
-      code: '#showtooltip\n/cast Amplify Curse\n/cast Bane of Agony',
+      titre: 'Malédiction amplifiée + Bane of Agony',
+      code: '#showtooltip\n/cast Malédiction amplifiée\n/cast Bane of Agony',
       note: 'Pour l’ouverture ou dès qu’Amplify Curse est prêt (method.gg).',
     },
     {
-      titre: 'Drain Soul ou Shadowburn',
-      code: '#showtooltip\n/cast [mod:shift] Shadowburn; Drain Soul',
-      note: 'Drain Soul pour un Soul Shard ; Maj pour Shadowburn.',
+      titre: "Siphon d'âme ou Brûlure de l'ombre",
+      code: "#showtooltip\n/cast [mod:shift] Brûlure de l'ombre; Siphon d'âme",
+      note: "Siphon d'âme pour un Fragment d'âme ; Maj pour Brûlure de l'ombre.",
     },
     {
-      titre: 'Shadow Bolt ou Soul Fire',
-      code: '#showtooltip\n/cast [mod:shift] Soul Fire; Shadow Bolt',
+      titre: "Trait de l'ombre ou Feu de l'âme",
+      code: "#showtooltip\n/cast [mod:shift] Feu de l'âme; Trait de l'ombre",
     },
     {
-      titre: 'Immolate ou Conflagrate',
-      code: '#showtooltip\n/cast [mod:shift] Immolate; Conflagrate',
-      note: 'Maj pose Immolate, sinon Conflagrate.',
+      titre: 'Immolation ou Conflagration',
+      code: '#showtooltip\n/cast [mod:shift] Immolation; Conflagration',
+      note: 'Maj pose Immolation, sinon Conflagration.',
     },
     {
-      titre: 'Life Tap ou Health Funnel',
-      code: '#showtooltip\n/cast [mod:shift] Health Funnel; Life Tap',
+      titre: 'Connexion ou Captation de vie',
+      code: '#showtooltip\n/cast [mod:shift] Captation de vie; Connexion',
     },
     {
       titre: 'Pierres',
-      code: '#showtooltip\n/cast [mod:shift] Create Soulstone; [mod:ctrl] Create Spellstone; [mod:alt] Create Firestone; Create Healthstone',
+      code: "#showtooltip\n/cast [mod:shift] Création de Pierre d'âme; [mod:ctrl] Création de Pierre de sort; [mod:alt] Création de Pierre de feu; Création de Pierre de soins",
       note: 'Pour utiliser une pierre, glisse la pierre elle-même du sac vers ta barre.',
     },
     {
       titre: 'Envoyer le démon et ouvrir',
-      code: '#showtooltip Immolate\n/petattack\n/cast Immolate',
-      note: 'En Affliction, remplace Immolate par Corruption ; avec Demonic Brand, par Searing Pain.',
+      code: '#showtooltip Immolation\n/petattack\n/cast Immolation',
+      note: 'En Affliction, remplace Immolation par Corruption ; avec Demonic Brand, par Douleur brûlante.',
     },
     {
       titre: 'Rappeler le démon',
@@ -1085,20 +1165,20 @@ export const guide: GuideClasse = {
     },
     {
       titre: 'Capacité du démon',
-      code: '#showtooltip\n/cast [pet:Felhunter] Spell Lock; [pet:Voidwalker] Sacrifice; [pet:Succubus/Incubus] Seduction',
+      code: '#showtooltip\n/cast [pet:Felhunter] Verrou magique; [pet:Marcheur du Vide] Sacrifice; [pet:Succubus/Incubus] Séduction',
     },
     {
-      titre: 'Spell Lock sur le focus',
-      code: '#showtooltip Spell Lock\n/cast [@focus,harm,nodead] Spell Lock; Spell Lock',
+      titre: 'Verrou magique sur le focus',
+      code: '#showtooltip Verrou magique\n/cast [@focus,harm,nodead] Verrou magique; Verrou magique',
       note: 'Cible l’ennemi et tape /focus une fois.',
     },
     {
-      titre: 'Fear sur le focus',
-      code: '#showtooltip Fear\n/cast [@focus,harm,nodead] Fear; Fear',
+      titre: 'Peur sur le focus',
+      code: '#showtooltip Peur\n/cast [@focus,harm,nodead] Peur; Peur',
     },
     {
       titre: 'Réinvocation rapide',
-      code: '#showtooltip\n/cast Fel Domination\n/cast Summon Felhunter',
+      code: "#showtooltip\n/cast Domination corrompue\n/cast Invocation d'un chasseur corrompu",
       note: 'Mets le démon que tu veux.',
     },
   ],
@@ -1116,7 +1196,7 @@ export const guide: GuideClasse = {
     {
       addon: 'ForeverAuras',
       pourquoi:
-        'Fork de WeakAuras pour Forever : suivre tes DoTs, Shadow Trance et Soul Shards. Certaines conditions ne marchent plus comme avant.',
+        "Fork de WeakAuras pour Forever : suivre tes DoTs, Transe de l'ombre et Eclats d'âme. Certaines conditions ne marchent plus comme avant.",
     },
     {
       addon: 'Forever Threat',
@@ -1124,13 +1204,13 @@ export const guide: GuideClasse = {
     },
     {
       addon: 'Auctionator',
-      pourquoi: 'Vendre tissus et objets, acheter Sageblade et les pièces de Couture.',
+      pourquoi: 'Vendre tissus et objets, acheter Lame feuille-de-saule et les pièces de Couture.',
     },
     { addon: 'Baganator', pourquoi: 'Sacs regroupés et cherchables (demande Syndicator).' },
     { addon: 'Leatrix Plus', pourquoi: 'Petites options de confort.' },
   ],
   metiers:
-    "Couture + Enchantement pour monter et pour le raid. La Couture fait la plupart de ton pré-raid (Robe of the Void, Belt of the Archmage, pièces Demonheart, Fel Cape, Felcloth Gloves) ; Robe of the Void et Netherpearl Cuffs sont liées quand ramassées, donc à fabriquer toi-même. L'Enchantement fait tes baguettes à chaque palier, Torch of Light (meilleure baguette), Frozen Heart of the Mountain (bijou lié) et Brilliant Wizard Oil. Au 60, Alchimie à la place de l'Enchantement pour tes Flask of Supreme Power et élixirs. Ingénierie + Couture si tu fais du PvP. Herboristerie + Minage si tu veux juste de l'or. Achète Sageblade plutôt que monter la Forge. Prends Secourisme, Cuisine et Pêche : elles ne prennent pas de place.",
+    "Couture + Enchantement pour monter et pour le raid. La Couture fait la plupart de ton pré-raid (Robe of the Void, Belt of the Archmage, pièces Demonheart, Fel Cape, Gants en gangrétoffe) ; Robe of the Void et Netherpearl Cuffs sont liées quand ramassées, donc à fabriquer toi-même. L'Enchantement fait tes baguettes à chaque palier, Torch of Light (meilleure baguette), Frozen Heart of the Mountain (bijou lié) et Huile de sorcier brillante. Au 60, Alchimie à la place de l'Enchantement pour tes Flacon de pouvoir suprême et élixirs. Ingénierie + Couture si tu fais du PvP. Herboristerie + Minage si tu veux juste de l'or. Achète Lame feuille-de-saule plutôt que monter la Forge. Prends Secourisme, Cuisine et Pêche : elles ne prennent pas de place.",
 
   sources: [
     {
@@ -1155,7 +1235,7 @@ export const guide: GuideClasse = {
       url: 'https://timesaver.gg/guides/wow-forever/warlock/affliction',
     },
     {
-      nom: 'timesaver.gg, Demonology Warlock',
+      nom: 'timesaver.gg, Démonologie Warlock',
       url: 'https://timesaver.gg/guides/wow-forever/warlock/demonology',
     },
     {
