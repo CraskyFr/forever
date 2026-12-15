@@ -53,7 +53,7 @@ const steps = Astro.props.steps.map((step) => {
       {s.picks.length === 1 ? (
         <>
           <p class="text-lg font-semibold">
-            {s.first.talent.name}{' '}
+            {s.first.talent.fr ?? s.first.talent.name}{' '}
             <span class="text-accent">
               {s.first.rank}/{s.first.talent.max}
             </span>
@@ -70,7 +70,9 @@ const steps = Astro.props.steps.map((step) => {
           </p>
           <p class="text-muted text-sm">
             {s.note && <>{s.note} : </>}
-            {s.picks.map((p) => `${p.talent.name} ${p.rank}/${p.talent.max}`).join(', ')}
+            {s.picks
+              .map((p) => `${p.talent.fr ?? p.talent.name} ${p.rank}/${p.talent.max}`)
+              .join(', ')}
           </p>
         </>
       )}
@@ -93,10 +95,13 @@ const steps = Astro.props.steps.map((step) => {
                     const rank = s.ranks.get(talent.name) ?? 0;
                     const isNew = s.newNames.has(talent.name);
                     return (
-                      <span class="relative" title={`${talent.name} ${rank}/${talent.max}`}>
+                      <span
+                        class="relative"
+                        title={`${talent.fr ? `${talent.fr} (${talent.name})` : talent.name} ${rank}/${talent.max}`}
+                      >
                         <img
                           src={`/icons/${talent.icon}.jpg`}
-                          alt={`${talent.name} ${rank}/${talent.max}`}
+                          alt={`${talent.fr ?? talent.name} ${rank}/${talent.max}`}
                           width="32"
                           height="32"
                           loading="lazy"

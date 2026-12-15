@@ -25,7 +25,7 @@ En ligne sur https://forever.paulbodin.fr (CNAME `forever` chez OVH vers Vercel 
 
 ## Conventions
 
-- Tout le texte en français ; noms de sorts, talents et objets en anglais (comme le client et les addons).
+- Tout le texte en français ; noms de sorts, talents et objets en anglais (comme le client et les addons). **Exception depuis le 15/12/2026, à la demande de Paul : la page Compétences du prêtre et ses arbres sont en français** (champ `fr` des talents dans `src/data/talents.ts` : noms officiels Wowhead à icône identique, ceux propres à Forever repris de conquestcapped ; Holy Binding et Twilight Focus sans nom français publié). Pour trouver un nom français officiel : `nether.wowhead.com/classic/tooltip/spell/<id>?locale=2` (id via `wowhead.com/classic/search/suggestions-template?q=<nom anglais>`).
 - En MDX, pas de `<` ni d'accolades dans le texte (interprétés comme du code).
 - Infos Forever incertaines : le dire dans la page (« à confirmer en jeu »), jamais de chiffre inventé ; mettre `asOf` à jour à chaque révision du contenu.
 - Git : comme le portfolio, branche de feature, fusion dans `main` par PR une fois la CI verte. Paul apparaît seul sur GitHub : son identité Git, aucune ligne `Co-Authored-By` ni mention de Claude dans les commits et les PR.

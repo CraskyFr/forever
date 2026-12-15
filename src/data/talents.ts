@@ -7,7 +7,8 @@
 export type TreeId = string;
 
 export interface Talent {
-  name: string;
+  name: string; // nom anglais : clé des builds, comme RestedXP et les calculateurs
+  fr?: string; // nom français affiché, s'il existe
   icon: string; // fichier de public/icons, sans .jpg
   max: number;
 }
@@ -18,7 +19,63 @@ export interface Tree {
   tiers: Talent[][]; // palier 1 en premier ; le palier N demande 5 × (N − 1) points dans l'arbre
 }
 
-const t = (name: string, max: number, icon: string): Talent => ({ name, max, icon });
+// Noms français (affichés à la place de l'anglais). Officiels (Wowhead, données Blizzard, icône identique vérifiée),
+// sauf ceux propres à Forever, repris du guide français de conquestcapped.com (seule source publiée, décembre 2026).
+// Holy Binding et Twilight Focus : aucun nom français publié, l'anglais reste affiché.
+const FR: Record<string, string> = {
+  Blackout: 'Aveuglement',
+  'Blessed Recovery': 'Rétablissement béni',
+  'Dark Inspiration': 'Sombre inspiration',
+  Darkness: 'Ténèbres',
+  'Devouring Contagion': 'Contagion dévorante',
+  'Divine Aegis': 'Égide divine',
+  'Divine Fury': 'Fureur divine',
+  'Early Demise': 'Trépas prématuré',
+  'Holy Nova': 'Nova sacrée',
+  'Holy Precision': 'Précision sacrée',
+  'Holy Reach': 'Allonge du Sacré',
+  'Holy Specialization': 'Spécialisation (Sacré)',
+  'Improved Healing': 'Soin amélioré',
+  'Improved Inner Fire': 'Feu intérieur amélioré',
+  'Improved Mana Burn': 'Brûlure de mana améliorée',
+  'Improved Mind Blast': 'Attaque mentale améliorée',
+  'Improved Mind Flay': 'Fouet mental amélioré',
+  'Improved Power Word: Shield': 'Mot de pouvoir : Bouclier amélioré',
+  'Improved Psychic Scream': 'Cri psychique amélioré',
+  'Improved Renew': 'Rénovation améliorée',
+  'Improved Shadow Word: Pain': "Mot de l'ombre : Douleur amélioré",
+  'Inner Focus': 'Focalisation améliorée',
+  Inspiration: 'Inspiration',
+  'Litany of Light': 'Litanie de Lumière',
+  Martyrdom: 'Martyre',
+  Meditation: 'Méditation',
+  'Mental Agility': 'Sagacité',
+  'Mental Strength': 'Force mentale',
+  'Mind Flay': 'Fouet mental',
+  Penance: 'Pénitence',
+  'Power Infusion': 'Infusion de puissance',
+  'Power in Light': 'Puissance de la Lumière',
+  'Prayer of Mending': 'Prière de guérison',
+  'Renewed Hope': "Regain d'espoir",
+  'Searing Light': 'Lumière incendiaire',
+  'Shadow Focus': "Focalisation de l'ombre",
+  'Shadow Reach': "Allonge de l'Ombre",
+  'Shadow Weaving': "Tissage de l'ombre",
+  Shadowform: "Forme d'Ombre",
+  Silence: 'Silence',
+  'Silent Resolve': 'Résolution silencieuse',
+  'Soul Warding': "Protection de l'âme",
+  'Spell Warding': 'Protection contre les sorts',
+  'Spirit Tap': 'Connexion spirituelle',
+  'Spirit of Redemption': 'Esprit de rédemption',
+  'Spiritual Guidance': 'Direction spirituelle',
+  'Spiritual Healing': 'Soins spirituels',
+  'Twin Disciplines': 'Disciplines jumelles',
+  'Vampiric Embrace': 'Étreinte vampirique',
+  'Wand Specialization': 'Spécialisation Baguette',
+};
+
+const t = (name: string, max: number, icon: string): Talent => ({ name, max, icon, fr: FR[name] });
 
 export const trees: Tree[] = [
   {
