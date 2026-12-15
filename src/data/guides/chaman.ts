@@ -10,15 +10,15 @@ const ts = {
   url: 'https://timesaver.gg/guides/wow-forever/shaman/leveling',
 };
 const tsResto = {
-  nom: 'Timesaver — Restoration Shaman',
+  nom: 'Timesaver — Restauration Shaman',
   url: 'https://timesaver.gg/guides/wow-forever/shaman/restoration',
 };
 const tsEnh = {
-  nom: 'Timesaver — Enhancement Shaman',
+  nom: 'Timesaver — Amélioration Shaman',
   url: 'https://timesaver.gg/guides/wow-forever/shaman/enhancement',
 };
 const tsEle = {
-  nom: 'Timesaver — Elemental Shaman',
+  nom: 'Timesaver — Élémentaire Shaman',
   url: 'https://timesaver.gg/guides/wow-forever/shaman/elemental',
 };
 
@@ -28,7 +28,7 @@ export const guide: GuideClasse = {
   icone: 'classicon_shaman',
   roles: 'Soigneur, DPS mêlée, DPS distance',
   resume:
-    "Monte en Amélioration (18/25/8) : c'est la spé la plus rapide en solo. Au 60, passe Restauration pour les raids et donjons (0/17/34) : Chain Heal fait du chaman un soigneur très demandé.",
+    "Monte en Amélioration (18/25/8) : c'est la spé la plus rapide en solo. Au 60, passe Restauration pour les raids et donjons (0/17/34) : Salve de guérison fait du chaman un soigneur très demandé.",
   maj: '11 décembre 2026',
 
   plan: [
@@ -36,35 +36,35 @@ export const guide: GuideClasse = {
       niveaux: '1-10',
       spe: 'Pas de talents',
       objectif:
-        'Totem de Terre au 4 (Teo Hammerstorm, Anvilmar), Rockbiter Weapon et Lightning Shield au 8, totem de Feu au 10.',
+        'Totem de Terre au 4 (Teo Hammerstorm, Anvilmar), Arme Croque-roc et Bouclier de foudre au 8, totem de Feu au 10.',
     },
     {
       niveaux: '10-25',
       spe: 'Amélioration',
       objectif:
-        'Thundering Strikes, Mental Dexterity, Elemental Weapons, puis Stormstrike au 25. Totem d’Eau au 20 et Ghost Wolf.',
+        'Frappe foudroyante, Dextérité mentale, Armes élémentaires, puis Courroux naturel au 25. Totem d’Eau au 20 et Loup fantôme.',
     },
     {
       niveaux: '25-34',
       spe: 'Amélioration',
       objectif:
-        'Improved Ghost Wolf, Flurry, Improved Stormstrike. Totem d’Air et Windfury Weapon au 30.',
+        'Loup fantôme amélioré, Rafale, Improved Stormstrike. Totem d’Air et Arme Furie-des-vents au 30.',
     },
     {
       niveaux: '35-52',
       spe: 'Élémentaire (points de soutien)',
       objectif:
-        'Concussion, Elemental Devastation, Call of Flame, Convection, Trial by Fire, Earthbound. Chain Heal au 40 : tu peux soigner les donjons.',
+        'Commotion, Dévastation élémentaire, Appel des flammes, Convection, Trial by Feu, Earthbound. Salve de guérison au 40 : tu peux soigner les donjons.',
     },
     {
       niveaux: '53-60',
       spe: 'Restauration (points de soutien)',
       objectif:
-        'Tidal Focus (+5 % de toucher) et Mindfulness. Au 60, respec 0/17/34 pour soigner les raids.',
+        'Focalisation des flots (+5 % de toucher) et Mindfulness. Au 60, respec 0/17/34 pour soigner les raids.',
     },
   ],
   conseilsRace:
-    "Côté Alliance, le chaman est forcément Nain. Ses raciaux sur Forever : Artisan's Precision (+1 % de toucher aux sorts et attaques), Stoneform (retire et immunise contre saignements, poisons et maladies, −10 % de dégâts physiques pendant 8 s), Big Game Hunter (+5 % de dégâts contre les bêtes) et Find Treasure. Timesaver le classe en « top pick » Alliance ; l'écart entre races reste faible.",
+    "Côté Alliance, le chaman est forcément Nain. Ses raciaux sur Forever : Artisan's Precision (+1 % de toucher aux sorts et attaques), Forme de pierre (retire et immunise contre saignements, poisons et maladies, −10 % de dégâts physiques pendant 8 s), Chasseur de gros gibiers (+5 % de dégâts contre les bêtes) et Découverte de trésors. Timesaver le classe en « top pick » Alliance ; l'écart entre races reste faible.",
 
   arbres: [
     {
@@ -73,30 +73,30 @@ export const guide: GuideClasse = {
       tiers: [
         [
           t('Convection', 5, 'spell_nature_wispsplode'),
-          t('Concussion', 5, 'spell_nature_earthshock'),
+          t('Commotion', 5, 'spell_nature_earthshock'),
         ],
         [
-          t('Elemental Devastation', 3, 'spell_fire_elementaldevastation'),
-          t('Reverberation', 5, 'spell_frost_frostward'),
+          t('Dévastation élémentaire', 3, 'spell_fire_elementaldevastation'),
+          t('Réverbération', 5, 'spell_frost_frostward'),
           t('Elemental Alacrity', 3, 'spell_lightning_lightningbolt01'),
-          t('Call of Flame', 3, 'spell_fire_immolation'),
+          t('Appel des flammes', 3, 'spell_fire_immolation'),
         ],
         [
-          t('Elemental Focus', 1, 'spell_shadow_manaburn'),
-          t('Elemental Warding', 3, 'spell_nature_spiritarmor'),
+          t('Focalisation élémentaire', 1, 'spell_shadow_manaburn'),
+          t('Protection contre les éléments', 3, 'spell_nature_spiritarmor'),
         ],
         [
           t('Trial by Fire', 2, 'spell_fire_sealoffire'),
-          t('Eye of the Storm', 3, 'spell_nature_eyeofthestorm'),
+          t('Oeil du cyclone', 3, 'spell_nature_eyeofthestorm'),
           t('Earthbound', 1, 'spell_nature_stranglevines'),
         ],
         [
-          t('Elemental Reach', 2, 'spell_nature_stormreach'),
-          t('Call of Thunder', 1, 'spell_nature_callstorm'),
+          t('Allonge élémentaire', 2, 'spell_nature_stormreach'),
+          t('Appel de la foudre', 1, 'spell_nature_callstorm'),
           t('Lightning Overload', 3, 'spell_nature_lightningoverload'),
         ],
-        [t('Elemental Fury', 5, 'spell_fire_volcano')],
-        [t('Lightning Mastery', 1, 'spell_nature_unrelentingstorm')],
+        [t('Fureur élémentaire', 5, 'spell_fire_volcano')],
+        [t('Maîtrise de la foudre', 1, 'spell_nature_unrelentingstorm')],
       ],
     },
     {
@@ -104,32 +104,32 @@ export const guide: GuideClasse = {
       name: 'Amélioration',
       tiers: [
         [
-          t("Earth's Grasp", 2, 'spell_nature_stoneclawtotem'),
-          t('Thundering Strikes', 5, 'ability_thunderbolt'),
-          t('Ancestral Knowledge', 5, 'spell_shadow_grimward'),
+          t('Emprise de la terre', 2, 'spell_nature_stoneclawtotem'),
+          t('Frappe foudroyante', 5, 'ability_thunderbolt'),
+          t('Connaissance ancestrale', 5, 'spell_shadow_grimward'),
         ],
         [
-          t('Guardian Totems', 2, 'spell_nature_stoneskintotem'),
-          t('Mental Dexterity', 3, 'spell_nature_mentalquickness'),
-          t('Improved Lightning Shield', 3, 'spell_nature_lightningshield'),
+          t('Totems gardiens', 2, 'spell_nature_stoneskintotem'),
+          t('Dextérité mentale', 3, 'spell_nature_mentalquickness'),
+          t('Bouclier de foudre amélioré', 3, 'spell_nature_lightningshield'),
         ],
         [
-          t('Elemental Weapons', 3, 'spell_fire_flametounge'),
+          t('Armes élémentaires', 3, 'spell_fire_flametounge'),
           t('Shamanistic Focus', 1, 'spell_nature_elementalabsorption'),
           t('Anticipation', 3, 'spell_nature_mirrorimage'),
         ],
         [
-          t('Toughness', 5, 'spell_holy_devotion'),
-          t('Flurry', 5, 'ability_ghoulfrenzy'),
-          t('Stormstrike', 1, 'ability_shaman_stormstrike'),
-          t('Improved Ghost Wolf', 2, 'spell_nature_spiritwolf'),
+          t('Résistance', 5, 'spell_holy_devotion'),
+          t('Rafale', 5, 'ability_ghoulfrenzy'),
+          t('Courroux naturel', 1, 'ability_shaman_stormstrike'),
+          t('Loup fantôme amélioré', 2, 'spell_nature_spiritwolf'),
         ],
         [
           t('Spirit Weapons', 1, 'ability_parry'),
-          t('Mental Quickness', 2, 'spell_nature_sleep'),
+          t('Rapidité mentale', 2, 'spell_nature_sleep'),
           t('Improved Stormstrike', 2, 'spell_shaman_improvedstormstrike'),
         ],
-        [t('Maelstrom Weapon', 5, 'spell_shaman_maelstromweapon')],
+        [t('Arme du Maelström', 5, 'spell_shaman_maelstromweapon')],
         [t('Rage of the Farseer', 1, 'spell_nature_bloodlust')],
       ],
     },
@@ -138,31 +138,31 @@ export const guide: GuideClasse = {
       name: 'Restauration',
       tiers: [
         [
-          t('Improved Healing Wave', 5, 'spell_nature_magicimmunity'),
-          t('Tidal Focus', 5, 'spell_frost_manarecharge'),
+          t('Vague de soins améliorée', 5, 'spell_nature_magicimmunity'),
+          t('Focalisation des flots', 5, 'spell_frost_manarecharge'),
         ],
         [
           t('Mindfulness', 3, 'spell_nature_sleep'),
           t('Natural Grace', 3, 'spell_nature_healingtouch'),
-          t('Totemic Focus', 5, 'spell_nature_moonglow'),
-          t('Improved Reincarnation', 2, 'spell_nature_reincarnation'),
+          t('Focalisation totémique', 5, 'spell_nature_moonglow'),
+          t('Réincarnation améliorée', 2, 'spell_nature_reincarnation'),
         ],
         [
-          t('Ancestral Healing', 3, 'spell_nature_undyingstrength'),
-          t('Healing Focus', 3, 'spell_nature_healingwavelesser'),
-          t('Water Shield', 1, 'ability_shaman_watershield'),
+          t('Guérison des anciens', 3, 'spell_nature_undyingstrength'),
+          t('Focalisation des soins', 3, 'spell_nature_healingwavelesser'),
+          t("Bouclier d'eau", 1, 'ability_shaman_watershield'),
         ],
         [
-          t('Tidal Mastery', 5, 'spell_nature_tranquility'),
-          t('Restorative Totems', 5, 'spell_nature_manaregentotem'),
-          t('Mana Tide Totem', 1, 'spell_frost_summonwaterelemental'),
+          t('Maîtrise des flots', 5, 'spell_nature_tranquility'),
+          t('Totems de restauration', 5, 'spell_nature_manaregentotem'),
+          t('Totem de Vague de mana', 1, 'spell_frost_summonwaterelemental'),
         ],
         [
-          t('Healing Way', 3, 'spell_nature_healingway'),
-          t("Nature's Swiftness", 1, 'spell_nature_ravenform'),
+          t('Flots de soins', 3, 'spell_nature_healingway'),
+          t('Rapidité de la nature', 1, 'spell_nature_ravenform'),
         ],
         [t('Purification', 5, 'spell_frost_wizardmark')],
-        [t('Riptide', 1, 'spell_nature_riptide')],
+        [t('Remous', 1, 'spell_nature_riptide')],
       ],
     },
   ],
@@ -171,105 +171,109 @@ export const guide: GuideClasse = {
     {
       titre: 'Niveaux 10-60 : Amélioration (18/25/8)',
       intro:
-        'Le build de leveling de Timesaver, le plus rapide en solo : Stormstrike dès le 25, Windfury Weapon au 30. Les points du 35 au 60 vont en Élémentaire puis en Restauration.',
+        'Le build de leveling de Timesaver, le plus rapide en solo : Courroux naturel dès le 25, Arme Furie-des-vents au 30. Les points du 35 au 60 vont en Élémentaire puis en Restauration.',
       source: ts,
       etapes: [
         {
           levels: '10-14',
-          picks: [{ talent: 'Thundering Strikes', points: 5 }],
+          picks: [{ talent: 'Frappe foudroyante', points: 5 }],
           note: '+5 % de critique',
         },
         {
           levels: '15-17',
-          picks: [{ talent: 'Mental Dexterity', points: 3 }],
+          picks: [{ talent: 'Dextérité mentale', points: 3 }],
           note: "puissance d'attaque = 100 % de ton Intelligence",
         },
-        { levels: '18-19', picks: [{ talent: 'Improved Lightning Shield', points: 2 }] },
-        { levels: '20-22', picks: [{ talent: 'Elemental Weapons', points: 3 }] },
+        { levels: '18-19', picks: [{ talent: 'Bouclier de foudre amélioré', points: 2 }] },
+        { levels: '20-22', picks: [{ talent: 'Armes élémentaires', points: 3 }] },
         {
           levels: '23',
           picks: [{ talent: 'Shamanistic Focus', points: 1 }],
-          note: 'Shocks et Lightning Shield 45 % moins chers',
+          note: 'Shocks et Bouclier de foudre 45 % moins chers',
         },
         { levels: '24', picks: [{ talent: 'Anticipation', points: 1 }] },
-        { levels: '25', picks: [{ talent: 'Stormstrike', points: 1 }] },
+        { levels: '25', picks: [{ talent: 'Courroux naturel', points: 1 }] },
         {
           levels: '26-27',
-          picks: [{ talent: 'Improved Ghost Wolf', points: 2 }],
-          note: 'Ghost Wolf instantané et utilisable en intérieur',
+          picks: [{ talent: 'Loup fantôme amélioré', points: 2 }],
+          note: 'Loup fantôme instantané et utilisable en intérieur',
         },
-        { levels: '28-29', picks: [{ talent: 'Flurry', points: 2 }] },
+        { levels: '28-29', picks: [{ talent: 'Rafale', points: 2 }] },
         {
           levels: '30-31',
           picks: [{ talent: 'Improved Stormstrike', points: 2 }],
-          note: 'régénération de mana après Stormstrike',
+          note: 'régénération de mana après Courroux naturel',
         },
-        { levels: '32-33', picks: [{ talent: 'Mental Quickness', points: 2 }] },
+        { levels: '32-33', picks: [{ talent: 'Rapidité mentale', points: 2 }] },
         { levels: '34', picks: [{ talent: 'Spirit Weapons', points: 1 }] },
-        { levels: '35-39', picks: [{ talent: 'Concussion', points: 5 }] },
-        { levels: '40-42', picks: [{ talent: 'Elemental Devastation', points: 3 }] },
-        { levels: '43-45', picks: [{ talent: 'Call of Flame', points: 3 }] },
-        { levels: '46', picks: [{ talent: 'Elemental Focus', points: 1 }] },
+        { levels: '35-39', picks: [{ talent: 'Commotion', points: 5 }] },
+        { levels: '40-42', picks: [{ talent: 'Dévastation élémentaire', points: 3 }] },
+        { levels: '43-45', picks: [{ talent: 'Appel des flammes', points: 3 }] },
+        { levels: '46', picks: [{ talent: 'Focalisation élémentaire', points: 1 }] },
         { levels: '47-49', picks: [{ talent: 'Convection', points: 3 }] },
         { levels: '50-51', picks: [{ talent: 'Trial by Fire', points: 2 }] },
         { levels: '52', picks: [{ talent: 'Earthbound', points: 1 }] },
-        { levels: '53-57', picks: [{ talent: 'Tidal Focus', points: 5 }], note: '+5 % de toucher' },
+        {
+          levels: '53-57',
+          picks: [{ talent: 'Focalisation des flots', points: 5 }],
+          note: '+5 % de toucher',
+        },
         { levels: '58-60', picks: [{ talent: 'Mindfulness', points: 3 }] },
       ],
     },
     {
       titre: 'Niveaux 10-60 : Restauration (0/10/41)',
       intro:
-        'Pour une deuxième spé de soin en donjon (Riptide dès le 40). Lent en solo : quête en Amélioration, soigne en Restauration.',
+        'Pour une deuxième spé de soin en donjon (Remous dès le 40). Lent en solo : quête en Amélioration, soigne en Restauration.',
       source: tsResto,
       etapes: [
-        { levels: '10-14', picks: [{ talent: 'Tidal Focus', points: 5 }] },
+        { levels: '10-14', picks: [{ talent: 'Focalisation des flots', points: 5 }] },
         { levels: '15-17', picks: [{ talent: 'Mindfulness', points: 3 }] },
-        { levels: '18-19', picks: [{ talent: 'Improved Healing Wave', points: 2 }] },
-        { levels: '20', picks: [{ talent: 'Water Shield', points: 1 }] },
-        { levels: '21-23', picks: [{ talent: 'Improved Healing Wave', points: 3 }] },
-        { levels: '24', picks: [{ talent: 'Ancestral Healing', points: 1 }] },
-        { levels: '25', picks: [{ talent: 'Mana Tide Totem', points: 1 }] },
-        { levels: '26-30', picks: [{ talent: 'Tidal Mastery', points: 5 }] },
-        { levels: '31', picks: [{ talent: "Nature's Swiftness", points: 1 }] },
-        { levels: '32-34', picks: [{ talent: 'Healing Way', points: 3 }] },
+        { levels: '18-19', picks: [{ talent: 'Vague de soins améliorée', points: 2 }] },
+        { levels: '20', picks: [{ talent: "Bouclier d'eau", points: 1 }] },
+        { levels: '21-23', picks: [{ talent: 'Vague de soins améliorée', points: 3 }] },
+        { levels: '24', picks: [{ talent: 'Guérison des anciens', points: 1 }] },
+        { levels: '25', picks: [{ talent: 'Totem de Vague de mana', points: 1 }] },
+        { levels: '26-30', picks: [{ talent: 'Maîtrise des flots', points: 5 }] },
+        { levels: '31', picks: [{ talent: 'Rapidité de la nature', points: 1 }] },
+        { levels: '32-34', picks: [{ talent: 'Flots de soins', points: 3 }] },
         { levels: '35-39', picks: [{ talent: 'Purification', points: 5 }] },
-        { levels: '40', picks: [{ talent: 'Riptide', points: 1 }] },
-        { levels: '41-45', picks: [{ talent: 'Thundering Strikes', points: 5 }] },
-        { levels: '46-47', picks: [{ talent: 'Ancestral Healing', points: 2 }] },
-        { levels: '48-52', picks: [{ talent: 'Restorative Totems', points: 5 }] },
-        { levels: '53-55', picks: [{ talent: 'Healing Focus', points: 3 }] },
-        { levels: '56-60', picks: [{ talent: 'Ancestral Knowledge', points: 5 }] },
+        { levels: '40', picks: [{ talent: 'Remous', points: 1 }] },
+        { levels: '41-45', picks: [{ talent: 'Frappe foudroyante', points: 5 }] },
+        { levels: '46-47', picks: [{ talent: 'Guérison des anciens', points: 2 }] },
+        { levels: '48-52', picks: [{ talent: 'Totems de restauration', points: 5 }] },
+        { levels: '53-55', picks: [{ talent: 'Focalisation des soins', points: 3 }] },
+        { levels: '56-60', picks: [{ talent: 'Connaissance ancestrale', points: 5 }] },
       ],
     },
     {
       titre: 'Niveau 60 : Restauration raid et donjons (0/17/34)',
       intro:
-        'Le build de raid de Timesaver. Par rapport au 0/10/41, il lâche Restorative Totems et 2 points de Tidal Focus pour Improved Ghost Wolf (loup en intérieur). Sur un combat statique, tu peux garder le 0/10/41.',
+        'Le build de raid de Timesaver. Par rapport au 0/10/41, il lâche Totems de restauration et 2 points de Focalisation des flots pour Loup fantôme amélioré (loup en intérieur). Sur un combat statique, tu peux garder le 0/10/41.',
       source: tsResto,
       etapes: [
         {
           levels: '60',
           note: 'respec complet, rangée par rangée',
           picks: [
-            { talent: "Earth's Grasp", points: 2 },
-            { talent: 'Thundering Strikes', points: 5 },
-            { talent: 'Ancestral Knowledge', points: 5 },
-            { talent: 'Guardian Totems', points: 2 },
+            { talent: 'Emprise de la terre', points: 2 },
+            { talent: 'Frappe foudroyante', points: 5 },
+            { talent: 'Connaissance ancestrale', points: 5 },
+            { talent: 'Totems gardiens', points: 2 },
             { talent: 'Shamanistic Focus', points: 1 },
-            { talent: 'Improved Ghost Wolf', points: 2 },
-            { talent: 'Improved Healing Wave', points: 5 },
-            { talent: 'Tidal Focus', points: 3 },
+            { talent: 'Loup fantôme amélioré', points: 2 },
+            { talent: 'Vague de soins améliorée', points: 5 },
+            { talent: 'Focalisation des flots', points: 3 },
             { talent: 'Mindfulness', points: 3 },
-            { talent: 'Ancestral Healing', points: 3 },
-            { talent: 'Healing Focus', points: 3 },
-            { talent: 'Water Shield', points: 1 },
-            { talent: 'Tidal Mastery', points: 5 },
-            { talent: 'Mana Tide Totem', points: 1 },
-            { talent: 'Healing Way', points: 3 },
-            { talent: "Nature's Swiftness", points: 1 },
+            { talent: 'Guérison des anciens', points: 3 },
+            { talent: 'Focalisation des soins', points: 3 },
+            { talent: "Bouclier d'eau", points: 1 },
+            { talent: 'Maîtrise des flots', points: 5 },
+            { talent: 'Totem de Vague de mana', points: 1 },
+            { talent: 'Flots de soins', points: 3 },
+            { talent: 'Rapidité de la nature', points: 1 },
             { talent: 'Purification', points: 5 },
-            { talent: 'Riptide', points: 1 },
+            { talent: 'Remous', points: 1 },
           ],
         },
       ],
@@ -277,31 +281,31 @@ export const guide: GuideClasse = {
     {
       titre: 'Niveau 60 : Amélioration raid (17/34/0)',
       intro:
-        "Le leveling s'arrête avant Maelstrom Weapon et Rage of the Farseer : respec au 60. En donjon, avec peu de toucher sur ton stuff, Timesaver propose aussi un 17/26/8 qui garde Tidal Focus.",
+        "Le leveling s'arrête avant Arme du Maelström et Rage of the Farseer : respec au 60. En donjon, avec peu de toucher sur ton stuff, Timesaver propose aussi un 17/26/8 qui garde Focalisation des flots.",
       source: tsEnh,
       etapes: [
         {
           levels: '60',
           note: 'respec complet, rangée par rangée',
           picks: [
-            { talent: 'Concussion', points: 5 },
-            { talent: 'Elemental Devastation', points: 3 },
-            { talent: 'Reverberation', points: 3 },
-            { talent: 'Call of Flame', points: 3 },
-            { talent: 'Elemental Focus', points: 1 },
+            { talent: 'Commotion', points: 5 },
+            { talent: 'Dévastation élémentaire', points: 3 },
+            { talent: 'Réverbération', points: 3 },
+            { talent: 'Appel des flammes', points: 3 },
+            { talent: 'Focalisation élémentaire', points: 1 },
             { talent: 'Trial by Fire', points: 2 },
-            { talent: 'Thundering Strikes', points: 5 },
-            { talent: 'Ancestral Knowledge', points: 3 },
-            { talent: 'Mental Dexterity', points: 3 },
-            { talent: 'Elemental Weapons', points: 3 },
+            { talent: 'Frappe foudroyante', points: 5 },
+            { talent: 'Connaissance ancestrale', points: 3 },
+            { talent: 'Dextérité mentale', points: 3 },
+            { talent: 'Armes élémentaires', points: 3 },
             { talent: 'Shamanistic Focus', points: 1 },
-            { talent: 'Flurry', points: 5 },
-            { talent: 'Stormstrike', points: 1 },
-            { talent: 'Improved Ghost Wolf', points: 2 },
+            { talent: 'Rafale', points: 5 },
+            { talent: 'Courroux naturel', points: 1 },
+            { talent: 'Loup fantôme amélioré', points: 2 },
             { talent: 'Spirit Weapons', points: 1 },
-            { talent: 'Mental Quickness', points: 2 },
+            { talent: 'Rapidité mentale', points: 2 },
             { talent: 'Improved Stormstrike', points: 2 },
-            { talent: 'Maelstrom Weapon', points: 5 },
+            { talent: 'Arme du Maelström', points: 5 },
             { talent: 'Rage of the Farseer', points: 1 },
           ],
         },
@@ -310,7 +314,7 @@ export const guide: GuideClasse = {
     {
       titre: 'Niveau 60 : Élémentaire raid et donjons (32/11/8)',
       intro:
-        "Le build de raid Élémentaire de Timesaver : Élémentaire jusqu'à Lightning Mastery, plus Tidal Focus pour 5 % de toucher. Spé classée C en DPS par Timesaver : à jouer pour le style.",
+        "Le build de raid Élémentaire de Timesaver : Élémentaire jusqu'à Maîtrise de la foudre, plus Focalisation des flots pour 5 % de toucher. Spé classée C en DPS par Timesaver : à jouer pour le style.",
       source: tsEle,
       etapes: [
         {
@@ -318,20 +322,20 @@ export const guide: GuideClasse = {
           note: 'respec complet, rangée par rangée',
           picks: [
             { talent: 'Convection', points: 5 },
-            { talent: 'Concussion', points: 5 },
+            { talent: 'Commotion', points: 5 },
             { talent: 'Elemental Alacrity', points: 3 },
-            { talent: 'Call of Flame', points: 3 },
-            { talent: 'Elemental Focus', points: 1 },
+            { talent: 'Appel des flammes', points: 3 },
+            { talent: 'Focalisation élémentaire', points: 1 },
             { talent: 'Trial by Fire', points: 2 },
-            { talent: 'Eye of the Storm', points: 3 },
-            { talent: 'Call of Thunder', points: 1 },
+            { talent: 'Oeil du cyclone', points: 3 },
+            { talent: 'Appel de la foudre', points: 1 },
             { talent: 'Lightning Overload', points: 3 },
-            { talent: 'Elemental Fury', points: 5 },
-            { talent: 'Lightning Mastery', points: 1 },
-            { talent: 'Thundering Strikes', points: 5 },
-            { talent: 'Ancestral Knowledge', points: 5 },
+            { talent: 'Fureur élémentaire', points: 5 },
+            { talent: 'Maîtrise de la foudre', points: 1 },
+            { talent: 'Frappe foudroyante', points: 5 },
+            { talent: 'Connaissance ancestrale', points: 5 },
             { talent: 'Shamanistic Focus', points: 1 },
-            { talent: 'Tidal Focus', points: 5 },
+            { talent: 'Focalisation des flots', points: 5 },
             { talent: 'Mindfulness', points: 3 },
           ],
         },
@@ -343,40 +347,41 @@ export const guide: GuideClasse = {
     {
       niveaux: '1-10',
       sorts:
-        'Earth Shock (4), Healing Wave et Earthbind Totem (6), Lightning Shield, Lightning Bolt, Stoneclaw Totem, Rockbiter Weapon (8), Flametongue Weapon, Flame Shock, Strength of Earth Totem (10)',
+        'Horion de terre (4), Vague de soins et Totem de lien terrestre (6), Bouclier de foudre, Eclair, Totem de Griffes de pierre, Arme Croque-roc (8), Arme Langue de feu, Horion de flammes, Totem de Force de la Terre (10)',
       utiliser:
-        'Rockbiter Weapon sur ton arme, Lightning Shield avant chaque pull, Earth Shock pour finir ou interrompre.',
+        'Arme Croque-roc sur ton arme, Bouclier de foudre avant chaque pull, Horion de terre pour finir ou interrompre.',
       achats: 'Rien d’obligatoire. Fais la quête du totem de Terre au 4 et celle du Feu au 10.',
     },
     {
       niveaux: '12-20',
       sorts:
-        'Purge, Ancestral Spirit, Fire Nova (12), Stoneskin Totem (14), Cure Poison (16), Tremor Totem (18), Ghost Wolf, Searing Totem, Lesser Healing Wave, Frostbrand Weapon, Frost Shock, Totemic Recall, Call of the Elements (20)',
-      utiliser: 'Ghost Wolf pour voyager. Call of the Elements pose tes totems en un sort.',
+        'Expiation, Esprit ancestral, Nova de feu (12), Totem de Peau de pierre (14), Guérison du poison (16), Totem de Séisme (18), Loup fantôme, Totem incendiaire, Vague de soins inférieurs, Arme de givre, Horion de givre, Rappel totémique, Call of the Elements (20)',
+      utiliser: 'Loup fantôme pour voyager. Call of the Elements pose tes totems en un sort.',
       achats:
-        'Skinning + Leatherworking conseillés : le cuir finance la formation. Quête du totem d’Eau au 20.',
+        'Dépeçage + Travail du cuir conseillés : le cuir finance la formation. Quête du totem d’Eau au 20.',
     },
     {
       niveaux: '22-30',
       sorts:
-        'Water Breathing, Cure Disease, Poison Cleansing Totem, Totemic Call (22), Frost Resistance Totem (24), Mana Spring Totem, Far Sight, Magma Totem (26), Water Walking, Fire Resistance Totem, Flametongue Totem (28), Astral Recall, Healing Stream Totem, Grounding Totem, Windfury Weapon, Nature Resistance Totem, Reincarnation, Call of the Ancestors (30)',
-      utiliser: 'Windfury Weapon remplace Rockbiter Weapon au 30. Stormstrike dès qu’il est prêt.',
+        "Respiration aquatique, Guérison des maladies, Totem de Purification du poison, Totemic Call (22), Totem de résistance au Givre (24), Totem Fontaine de mana, Double vue, Totem de Magma (26), Marche sur l'eau, Totem de résistance au Feu, Totem Langue de feu (28), Rappel astral, Totem guérisseur, Totem de Glèbe, Arme Furie-des-vents, Totem de résistance à la Nature, Réincarnation, Call of the Ancestors (30)",
+      utiliser:
+        'Arme Furie-des-vents remplace Arme Croque-roc au 30. Courroux naturel dès qu’il est prêt.',
       achats:
-        'Une arme à deux mains lente : Windfury et Stormstrike en dépendent. Quête du totem d’Air au 30.',
+        'Une arme à deux mains lente : Furie des vents et Courroux naturel en dépendent. Quête du totem d’Air au 30.',
     },
     {
       niveaux: '32-40',
       sorts:
-        'Chain Lightning, Windfury Totem (32), Sentry Totem (34), Windwall Totem (36), Disease Cleansing Totem (38), Chain Heal, Call of the Spirits (40) + nouveaux rangs',
+        "Chaîne d'éclairs, Totem Furie-des-vents (32), Totem Sentinelle (34), Totem de Mur des vents (36), Totem de Purification des maladies (38), Salve de guérison, Call of the Spirits (40) + nouveaux rangs",
       utiliser:
-        'Chain Heal au 40 : tu peux soigner les donjons. Riptide aussi si tu joues Restauration.',
+        'Salve de guérison au 40 : tu peux soigner les donjons. Remous aussi si tu joues Restauration.',
       achats:
         'Prends une deuxième spé Restauration pour les donjons, à côté de la spé de quête (conseil Timesaver).',
     },
     {
       niveaux: '42-50',
       sorts:
-        'Grace of Air Totem (42) + nouveaux rangs (Lightning Bolt, Chain Heal, Windfury Weapon, Healing Stream Totem…)',
+        'Totem de Grâce aérienne (42) + nouveaux rangs (Eclair, Salve de guérison, Arme Furie-des-vents, Totem guérisseur…)',
       utiliser:
         'Garde tes rangs à jour à chaque niveau pair : le formateur ajoute des rangs presque à chaque visite.',
       achats: 'Rangs du formateur.',
@@ -384,10 +389,10 @@ export const guide: GuideClasse = {
     {
       niveaux: '52-60',
       sorts:
-        'Derniers rangs : Lightning Bolt et Chain Lightning (56), Earth Shock et Windfury Weapon (60), Riptide si talent (50 et 60)',
+        "Derniers rangs : Eclair et Chaîne d'éclairs (56), Horion de terre et Arme Furie-des-vents (60), Remous si talent (50 et 60)",
       utiliser: 'Au 60, respec : 0/17/34 pour soigner, 17/34/0 pour la mêlée.',
       achats:
-        'Consommables de raid : Flask of Distilled Wisdom, Greater Mageblood Elixir, Major Mana Potion (soin).',
+        'Consommables de raid : Flacon de sagesse distillée, Greater Mageblood Elixir, Potion de mana majeure (soin).',
     },
   ],
   quetes: [
@@ -409,55 +414,55 @@ export const guide: GuideClasse = {
     {
       titre: 'Solo (Amélioration)',
       etapes: [
-        'Avant le pull : Lightning Shield et tes totems (Strength of Earth, Searing, Grace of Air).',
-        'Pull à distance avec Lightning Bolt rang 1 : le plus rapide et le moins cher.',
+        'Avant le pull : Bouclier de foudre et tes totems (Force de la Terre, Searing, Grâce aérienne).',
+        'Pull à distance avec Eclair rang 1 : le plus rapide et le moins cher.',
         "Ne coupe jamais l'attaque auto : elle fait l'essentiel des dégâts.",
-        'Stormstrike dès qu’il est prêt, y compris juste après une esquive ou une parade qui le réinitialise.',
-        'Earth Shock au rang max, ou garde-le pour interrompre un lanceur de sorts.',
-        'Fire Nova seulement avec du mana en trop.',
+        'Courroux naturel dès qu’il est prêt, y compris juste après une esquive ou une parade qui le réinitialise.',
+        'Horion de terre au rang max, ou garde-le pour interrompre un lanceur de sorts.',
+        'Nova de feu seulement avec du mana en trop.',
       ],
-      note: 'Au-delà de deux monstres, ça devient dur. Si le pull tourne mal : Stoneclaw Totem et Healing Wave.',
+      note: 'Au-delà de deux monstres, ça devient dur. Si le pull tourne mal : Totem de Griffes de pierre et Vague de soins.',
     },
     {
       titre: 'Soin du tank (Restauration)',
       etapes: [
-        'Avant le pull : Water Shield et tes totems (Strength of Earth Totem).',
-        'Riptide sur le tank, recasté à la fin.',
-        'Healing Wave comme soin principal, rang plus bas si le tank est peu touché.',
-        'Lesser Healing Wave si le tank risque de mourir avant que Healing Wave arrive.',
-        "Urgence : Nature's Swiftness puis Healing Wave au rang max.",
+        "Avant le pull : Bouclier d'eau et tes totems (Totem de Force de la Terre).",
+        'Remous sur le tank, recasté à la fin.',
+        'Vague de soins comme soin principal, rang plus bas si le tank est peu touché.',
+        'Vague de soins inférieurs si le tank risque de mourir avant que Vague de soins arrive.',
+        'Urgence : Rapidité de la nature puis Vague de soins au rang max.',
       ],
     },
     {
       titre: 'Soin de groupe (Restauration)',
       etapes: [
-        'Riptide gardé sur le tank.',
-        'Chain Heal dès que deux joueurs ou plus sont blessés, lancé sur la cible de Riptide (+25 %).',
-        'Rangs plus bas de Chain Heal sur les longs combats.',
-        "Healing Wave d'un rang plus bas sur un joueur trop loin pour Chain Heal.",
-        'Mana Tide Totem vers 80 % de mana.',
+        'Remous gardé sur le tank.',
+        'Salve de guérison dès que deux joueurs ou plus sont blessés, lancé sur la cible de Remous (+25 %).',
+        'Rangs plus bas de Salve de guérison sur les longs combats.',
+        "Vague de soins d'un rang plus bas sur un joueur trop loin pour Salve de guérison.",
+        'Totem de Vague de mana vers 80 % de mana.',
       ],
     },
     {
       titre: 'DPS mono-cible (Élémentaire)',
       etapes: [
-        'Searing Totem avant le pull.',
-        'Lightning Bolt pour ouvrir.',
-        'Flame Shock, recasté quand il expire (pas sur un monstre presque mort).',
-        'Lightning Mastery dès qu’il est prêt.',
-        'Chain Lightning sur un proc de Clearcasting hors Lightning Mastery.',
-        'Lightning Bolt dans chaque trou.',
+        'Totem incendiaire avant le pull.',
+        'Eclair pour ouvrir.',
+        'Horion de flammes, recasté quand il expire (pas sur un monstre presque mort).',
+        'Maîtrise de la foudre dès qu’il est prêt.',
+        "Chaîne d'éclairs sur un proc de Idées claires hors Maîtrise de la foudre.",
+        'Eclair dans chaque trou.',
       ],
-      note: 'Pas de Lava Burst sur Forever : Call of Thunder l’a remplacé.',
+      note: 'Pas de Explosion de lave sur Forever : Appel de la foudre l’a remplacé.',
     },
     {
       titre: 'Packs (Élémentaire)',
       etapes: [
-        'Magma Totem là où les monstres vont se tenir.',
-        'Lightning Mastery.',
-        'Chain Lightning et Fire Nova dès qu’ils sont prêts.',
-        "Flame Shock sur jusqu'à trois cibles.",
-        'Lightning Bolt avec le mana restant.',
+        'Totem de Magma là où les monstres vont se tenir.',
+        'Maîtrise de la foudre.',
+        "Chaîne d'éclairs et Nova de feu dès qu’ils sont prêts.",
+        "Horion de flammes sur jusqu'à trois cibles.",
+        'Eclair avec le mana restant.',
       ],
     },
   ],
@@ -465,7 +470,7 @@ export const guide: GuideClasse = {
     {
       contexte: 'Amélioration',
       ordre:
-        "Dégâts de l'arme > Toucher > Force > Intelligence > Critique > Agilité > Endurance. 1 Force = 2 puissance d'attaque ; 1 Intelligence = 1 PA via Mental Dexterity.",
+        "Dégâts de l'arme > Toucher > Force > Intelligence > Critique > Agilité > Endurance. 1 Force = 2 puissance d'attaque ; 1 Intelligence = 1 PA via Dextérité mentale.",
     },
     {
       contexte: 'Restauration',
@@ -479,7 +484,7 @@ export const guide: GuideClasse = {
     {
       contexte: 'Toucher',
       ordre:
-        "Ta mêlée rate 8 % du temps contre un boss. Le Nain a +1 % (Artisan's Precision), Tidal Focus 5/5 donne +5 %.",
+        "Ta mêlée rate 8 % du temps contre un boss. Le Nain a +1 % (Artisan's Precision), Focalisation des flots 5/5 donne +5 %.",
     },
   ],
 
@@ -495,7 +500,7 @@ export const guide: GuideClasse = {
         },
         {
           emplacement: 'Mains',
-          objet: 'Driving Gloves (quête Operation Recombobulation, Dun Morogh)',
+          objet: 'Gants de pilotage (quête Operation Recombobulation, Dun Morogh)',
         },
         { emplacement: 'Taille', objet: 'Belt of Blades (quête Confront Lorthuna, Zephras Isle)' },
         { emplacement: 'Jambes', objet: "Tracker's Pants (quête Unfortunate News, Zephras Isle)" },
@@ -509,34 +514,52 @@ export const guide: GuideClasse = {
     {
       tranche: 'Niveau 20 (Amélioration)',
       pieces: [
-        { emplacement: 'Tête', objet: "Defender's Leather Hood (Leatherworking)" },
-        { emplacement: 'Cou', objet: 'Snake Eye Kaleidoscope (Wailing Caverns, Lady Anacondra)' },
-        { emplacement: 'Épaules', objet: "Serpent's Shoulders (Wailing Caverns, Lady Anacondra)" },
-        { emplacement: 'Dos', objet: 'Glowing Lizardscale Cloak (Wailing Caverns, Skum)' },
+        { emplacement: 'Tête', objet: "Defender's Leather Hood (Travail du cuir)" },
+        {
+          emplacement: 'Cou',
+          objet: 'Snake Eye Kaleidoscope (Cavernes des Lamentations, Lady Anacondra)',
+        },
+        {
+          emplacement: 'Épaules',
+          objet: 'Epaulières ophidiennes (Cavernes des Lamentations, Lady Anacondra)',
+        },
+        {
+          emplacement: 'Dos',
+          objet: 'Cape en écailles de lézard luminescentes (Cavernes des Lamentations, Skum)',
+        },
         {
           emplacement: 'Torse',
-          objet: 'Tunic of Westfall (quête The Defias Brotherhood, Deadmines)',
+          objet: "Tunique de la marche de l'Ouest (quête The Defias Brotherhood, Mortemines)",
         },
         {
           emplacement: 'Poignets',
-          objet: "Bravo's Armbands (quête Underground Assault, Deadmines)",
+          objet: "Bravo's Armbands (quête Underground Assault, Mortemines)",
         },
-        { emplacement: 'Mains', objet: 'Gloves of the Fang (Wailing Caverns)' },
-        { emplacement: 'Taille', objet: 'Blackened Defias Belt (Deadmines, Captain Greenskin)' },
-        { emplacement: 'Jambes', objet: 'Leggings of the Fang (Wailing Caverns, Lord Cobrahn)' },
-        { emplacement: 'Pieds', objet: 'Footpads of the Fang (Wailing Caverns, Lord Serpentis)' },
+        { emplacement: 'Mains', objet: 'Gloves of the Fang (Cavernes des Lamentations)' },
+        { emplacement: 'Taille', objet: 'Ceinture défias noircie (Mortemines, Captain Greenskin)' },
+        {
+          emplacement: 'Jambes',
+          objet: 'Leggings of the Fang (Cavernes des Lamentations, Lord Cobrahn)',
+        },
+        {
+          emplacement: 'Pieds',
+          objet: 'Footpads of the Fang (Cavernes des Lamentations, Lord Serpentis)',
+        },
         {
           emplacement: 'Doigts',
-          objet: 'First Mate Band (Mr. Smite) et Lavishly Jeweled Ring (Gilnid), Deadmines',
+          objet: 'First Mate Band (Mr. Châtiment) et Anneau somptueux (Gilnid), Mortemines',
         },
-        { emplacement: 'Bijou', objet: "Lookie's Spyglass (Deadmines, Cookie)" },
-        { emplacement: 'Arme', objet: "Smite's Mighty Hammer (Deadmines, Mr. Smite)" },
+        { emplacement: 'Bijou', objet: "Lookie's Spyglass (Mortemines, Cookie)" },
+        { emplacement: 'Arme', objet: 'Puissant marteau de Smite (Mortemines, Mr. Châtiment)' },
       ],
     },
     {
       tranche: 'Niveau 30 (Amélioration)',
       pieces: [
-        { emplacement: 'Tête', objet: "Humbert's Helm (Dun Garok Rifleman, Hillsbrad Foothills)" },
+        {
+          emplacement: 'Tête',
+          objet: "Casque d'Humbert (Dun Garok Rifleman, Contreforts d'Hillsbrad)",
+        },
         {
           emplacement: 'Cou',
           objet: 'Thermaplugg Medal of Honor (Gnomeregan, Crowd Pummeler 9-60)',
@@ -554,29 +577,36 @@ export const guide: GuideClasse = {
           objet: 'Garb of Florid Feathers (Excavation Site: Wetlands, Shadetooth)',
         },
         { emplacement: 'Poignets', objet: "Technician's Bracers (quête A Fine Mess, Gnomeregan)" },
-        { emplacement: 'Mains', objet: 'Thorncursed Grips (Razorfen Kraul, Aggem Thorncurse)' },
+        {
+          emplacement: 'Mains',
+          objet: 'Thorncursed Grips (Kraal de Tranchebauge, Aggem Thorncurse)',
+        },
         { emplacement: 'Taille', objet: 'Demolition Girdle (Stockade, Kam Deepfury)' },
-        { emplacement: 'Jambes', objet: 'Ferine Leggings (Razorfen Kraul, Agathelos the Raging)' },
+        {
+          emplacement: 'Jambes',
+          objet: 'Jambières de Ferine (Kraal de Tranchebauge, Agathelos the Raging)',
+        },
         {
           emplacement: 'Pieds',
-          objet: "Disjointed Shoes (quête WANTED: Incinerator Gar'im, Redridge Mountains)",
+          objet: "Disjointed Shoes (quête WANTED: Incinerator Gar'im, Les Carmines)",
         },
         {
           emplacement: 'Doigts',
           objet:
-            "Seal of Wrynn (quête An Audience with the King) et Bonebinder's Signet (City of Dalaran)",
+            "Sceau de Wrynn (quête An Audience with the King) et Bonebinder's Signet (City of Dalaran)",
         },
         {
           emplacement: 'Bijoux',
-          objet: "Worgenbane Talisman (Shadowfang Keep) et Roogug's Severed Head (Razorfen Kraul)",
+          objet:
+            "Worgenbane Talisman (Donjon d'Ombrecroc) et Roogug's Severed Head (Kraal de Tranchebauge)",
         },
-        { emplacement: 'Arme', objet: 'Corpsemaker (Razorfen Kraul, Overlord Ramtusk)' },
+        { emplacement: 'Arme', objet: 'Démembreur (Kraal de Tranchebauge, Overlord Ramtusk)' },
       ],
     },
     {
       tranche: 'Niveau 40 (Amélioration)',
       pieces: [
-        { emplacement: 'Tête', objet: "Raging Berserker's Helm (Scarlet Monastery, Herod)" },
+        { emplacement: 'Tête', objet: 'Heaume du berserker enragé (Monastère écarlate, Herod)' },
         {
           emplacement: 'Cou',
           objet: "Archmagister's Faceted Pendant (City of Dalaran, Shade of the Archmage)",
@@ -586,16 +616,22 @@ export const guide: GuideClasse = {
           emplacement: 'Dos',
           objet: 'Waterlogged Burial Shroud (The Drowned City, Primeval Elemental)',
         },
-        { emplacement: 'Torse', objet: 'Kolkar Marauder Chain (quête Khan Hratha, Desolace)' },
+        { emplacement: 'Torse', objet: 'Kolkar Marauder Chain (quête Khan Hratha, Désolace)' },
         {
           emplacement: 'Poignets',
-          objet: 'Stromgarde Bracers (quête WANTED: Marez Cowl, Arathi Highlands)',
+          objet: "Stromgarde Bracers (quête WANTED: Marez Cowl, Hautes-terres d'Arathi)",
         },
-        { emplacement: 'Mains', objet: 'Scarlet Gauntlets (Scarlet Monastery, Scarlet Centurion)' },
-        { emplacement: 'Taille', objet: "Boar Champion's Belt (Razorfen Downs, Ragglesnout)" },
+        {
+          emplacement: 'Mains',
+          objet: 'Gantelets écarlates (Monastère écarlate, Scarlet Centurion)',
+        },
+        {
+          emplacement: 'Taille',
+          objet: 'Ceinture de champion sanglier (Souilles de Tranchebauge, Ragglesnout)',
+        },
         {
           emplacement: 'Jambes',
-          objet: 'Undertow Legguards (quête The Curse of the Tides, Stranglethorn Vale)',
+          objet: 'Undertow Legguards (quête The Curse of the Tides, Vallée de Strangleronce)',
         },
         { emplacement: 'Pieds', objet: 'Manascale Treads (City of Dalaran, Mana Devourer)' },
         {
@@ -605,7 +641,7 @@ export const guide: GuideClasse = {
         },
         {
           emplacement: 'Arme',
-          objet: 'Bonebiter (quête In the Name of the Light, Scarlet Monastery)',
+          objet: 'Mordos (quête In the Name of the Light, Monastère écarlate)',
         },
       ],
     },
@@ -613,10 +649,10 @@ export const guide: GuideClasse = {
       tranche: 'Niveau 50 (Amélioration)',
       pieces: [
         { emplacement: 'Cou', objet: 'Sentimental Locket (Alcaz Prison, Katerina the Cleaner)' },
-        { emplacement: 'Épaules', objet: 'Rockshard Pauldrons (Uldaman, Ancient Stone Keeper)' },
+        { emplacement: 'Épaules', objet: 'Espauliers Rockshard (Uldaman, Ancient Stone Keeper)' },
         {
           emplacement: 'Dos',
-          objet: 'Blackveil Cape (Blackrock Depths, High Interrogator Gerstahn)',
+          objet: 'Cape du voile noir (Profondeurs de Blackrock, High Interrogator Gerstahn)',
         },
         {
           emplacement: 'Torse',
@@ -626,23 +662,27 @@ export const guide: GuideClasse = {
           emplacement: 'Poignets',
           objet: 'Bracers of the Stone Princess (Maraudon, Princess Theradras)',
         },
-        { emplacement: 'Mains', objet: 'Rockgrip Gauntlets (Maraudon, Landslide)' },
-        { emplacement: 'Jambes', objet: 'Infernal Trickster Leggings (Maraudon, Lord Vyletongue)' },
+        { emplacement: 'Mains', objet: 'Gantelets poigne-de-roc (Maraudon, Landslide)' },
+        {
+          emplacement: 'Jambes',
+          objet: 'Jambières des Entourloupeurs infernaux (Maraudon, Lord Vyletongue)',
+        },
         {
           emplacement: 'Pieds',
-          objet: 'Greaves of Withering Despair (Blackrock Depths, High Interrogator Gerstahn)',
+          objet:
+            'Grèves du désespoir cinglant (Profondeurs de Blackrock, High Interrogator Gerstahn)',
         },
         {
           emplacement: 'Doigts',
           objet:
-            "Blackstone Ring (Maraudon) et Cyclopean Band (Blackrock Depths, Ok'thor the Breaker)",
+            "Anneau de noirepierre (Maraudon) et Anneau des Cyclopes (Profondeurs de Blackrock, Ok'thor the Breaker)",
         },
         {
           emplacement: 'Bijoux',
           objet:
             'Cleansed Vilebranch Medallion (quête Saving Sharpbeak, Hinterlands) et Emblem of Slamming',
         },
-        { emplacement: 'Arme', objet: 'The Rockpounder (Uldaman, Archaedas)' },
+        { emplacement: 'Arme', objet: 'Frappe-roche (Uldaman, Archaedas)' },
       ],
     },
   ],
@@ -655,12 +695,12 @@ export const guide: GuideClasse = {
     {
       emplacement: 'Cou',
       objet:
-        "Resto : Animated Chain Necklace (Stratholme) · Amélio : Beads of Ogre Might (quête Falrin's Vendetta) · Élém : Orb of the Darkmoon (Darkmoon, 1200 tickets)",
+        "Resto : Chaîne de cou animée (Stratholme) · Amélio : Perles de puissance ogre (quête Falrin's Vendetta) · Élém : Orb of the Darkmoon (Darkmoon, 1200 tickets)",
     },
     {
       emplacement: 'Épaules',
       objet:
-        'Resto : Eternity Pauldrons (LW) · Amélio : Truestrike Shoulders (Blackrock Spire) · Élém : Spiritcaller Mantle (LW)',
+        'Resto : Eternity Pauldrons (LW) · Amélio : Epaulières de précision (Pic Blackrock) · Élém : Spiritcaller Mantle (LW)',
     },
     {
       emplacement: 'Dos',
@@ -670,47 +710,47 @@ export const guide: GuideClasse = {
     {
       emplacement: 'Torse',
       objet:
-        'Resto : Red Dragonscale Breastplate (LW) · Amélio : Dawn Armor (LW) · Élém : Tunic of the Crescent Moon (Stratholme)',
+        'Resto : Cuirasse en écailles de dragon rouge (LW) · Amélio : Dawn Armor (LW) · Élém : Tunic of the Crescent Moon (Stratholme)',
     },
     {
       emplacement: 'Poignets',
       objet:
-        'Resto : Loomguard Armbraces (Scholomance) · Amélio : Slashclaw Bracers (Blackrock Spire) · Élém : Brazecore Armguards (Blackrock Spire)',
+        "Resto : Bracières en faisceaux renforcés (Scholomance) · Amélio : Brassards griffes-tranchantes (Pic Blackrock) · Élém : Garde-bras coeur-d'airain (Pic Blackrock)",
     },
     {
       emplacement: 'Mains',
       objet:
-        'Resto : Harmonious Gauntlets (Dire Maul) · Amélio et Élém : Skyfury Gauntlets (quête The Darkreaver Menace)',
+        "Resto : Gantelets d'harmonie (Hache-tripes) · Amélio et Élém : Skyfury Gauntlets (quête The Darkreaver Menace)",
     },
     {
       emplacement: 'Taille',
       objet:
-        'Resto : Eyestalk Cord (Dire Maul) · Amélio : Might of the Timbermaw (LW) · Élém : Barrage Girdle (Stratholme)',
+        'Resto : Corde de pédoncule (Hache-tripes) · Amélio : Might of the Timbermaw (LW) · Élém : Ceinturon du barrage (Stratholme)',
     },
     {
       emplacement: 'Jambes',
       objet:
-        'Resto : Legplates of the Chromatic Defier (quête, Western Plaguelands) · Amélio : Pristine Scorpid Leggings (LW) · Élém : Ironfeather Leggings (LW)',
+        "Resto : Legplates of the Chromatic Defier (quête, Maleterres de l'ouest) · Amélio : Pristine Scorpid Leggings (LW) · Élém : Ironfeather Leggings (LW)",
     },
     {
       emplacement: 'Pieds',
       objet:
-        'Resto : Spiritcaller Greaves (LW) · Amélio : Windreaver Greaves (Scholomance) · Élém : Spiritcaller Boots (LW)',
+        'Resto : Spiritcaller Greaves (LW) · Amélio : Bottes du Déchirevent (Scholomance) · Élém : Spiritcaller Boots (LW)',
     },
     {
       emplacement: 'Doigt 1',
       objet:
-        'Resto : Fordring’s Seal (quête In Dreams) · Amélio : Blackstone Ring (Maraudon) · Élém : Rune Band of Wizardry (Blackrock Spire)',
+        'Resto : Sceau de Fordring (quête In Dreams) · Amélio : Anneau de noirepierre (Maraudon) · Élém : Anneau runique de sorcellerie (Pic Blackrock)',
     },
     {
       emplacement: 'Doigt 2',
       objet:
-        "Resto : Emerald Flame Ring (Dire Maul) · Amélio : Ring of Demonic Guile (Dire Maul) · Élém : Don Mauricio's Band of Domination (Scholomance)",
+        'Resto : Anneau de flamme émeraude (Hache-tripes) · Amélio : Anneau de fourberie démoniaque (Hache-tripes) · Élém : Anneau de domination de Don Mauricio (Scholomance)',
     },
     {
       emplacement: 'Bijou 1',
       objet:
-        "Resto : Second Wind (Blackrock Depths) · Amélio et Élém : Smolderweb's Eye (Blackrock Spire)",
+        'Resto : Second souffle (Profondeurs de Blackrock) · Amélio et Élém : Oeil de Couveuse (Pic Blackrock)',
     },
     {
       emplacement: 'Bijou 2',
@@ -720,31 +760,31 @@ export const guide: GuideClasse = {
     {
       emplacement: 'Main droite',
       objet:
-        "Resto : Hammer of Revitalization (Dire Maul) · Amélio : Forest Defender's Axe (forge) · Élém : Mastersmith's Hammer (Blackrock Spire)",
+        "Resto : Marteau de revitalisation (Hache-tripes) · Amélio : Forest Defender's Axe (forge) · Élém : Marteau du maître-forgeron (Pic Blackrock)",
     },
     {
       emplacement: 'Main gauche',
       objet:
-        'Resto : Evergreen Shield (forge) · Élém : Draconian Aegis of the Legion (Blackrock Spire)',
+        'Resto : Evergreen Shield (forge) · Élém : Draconian Aegis of the Legion (Pic Blackrock)',
     },
   ],
 
   raid: [
     'Restauration est la spé la mieux classée pour les raids (tier S chez les soigneurs selon Timesaver). Respec en 0/17/34.',
-    'Garde Riptide sur ton tank : Chain Heal lancé sur lui soigne 25 % de plus.',
-    'Mana Tide Totem vers 80 % de mana, pour ne pas le gaspiller.',
-    "Nature's Swiftness + Healing Wave en macro : ton soin d'urgence instantané.",
+    'Garde Remous sur ton tank : Salve de guérison lancé sur lui soigne 25 % de plus.',
+    'Totem de Vague de mana vers 80 % de mana, pour ne pas le gaspiller.',
+    "Rapidité de la nature + Vague de soins en macro : ton soin d'urgence instantané.",
     'Totemic Call déplace tes totems actifs vers toi quand le raid bouge : pas besoin de les reposer.',
-    'Les totems ne touchent que ton groupe : place-toi avec les joueurs qui en profitent le plus (Windfury Totem pour la mêlée, Mana Spring pour les lanceurs) (repère Classic, à confirmer).',
-    "Tremor Totem libère ton groupe d'une peur : utile contre Onyxia (repère Classic, à confirmer).",
-    'Élémentaire : dans un raid avec plusieurs lanceurs, Timesaver signale une variante 31/4/16 avec Mana Tide Totem.',
+    'Les totems ne touchent que ton groupe : place-toi avec les joueurs qui en profitent le plus (Totem Furie-des-vents pour la mêlée, Fontaine de mana pour les lanceurs) (repère Classic, à confirmer).',
+    "Totem de Séisme libère ton groupe d'une peur : utile contre Onyxia (repère Classic, à confirmer).",
+    'Élémentaire : dans un raid avec plusieurs lanceurs, Timesaver signale une variante 31/4/16 avec Totem de Vague de mana.',
     'Les premiers épiques de niveau 60 de décembre ne sont pas encore attribués à des boss précis : Timesaver les note « source à confirmer ».',
   ],
 
   macros: [
     {
       titre: 'Interruption',
-      code: '#showtooltip Earth Shock\n/stopcasting\n/cast Earth Shock',
+      code: '#showtooltip Horion de terre\n/stopcasting\n/cast Horion de terre',
       note: 'Coupe ton incantation et interrompt tout de suite.',
     },
     {
@@ -754,32 +794,38 @@ export const guide: GuideClasse = {
     },
     {
       titre: 'Ramasser ou déplacer les totems',
-      code: '#showtooltip\n/cast [mod:shift] Totemic Call; Totemic Recall',
+      code: '#showtooltip\n/cast [mod:shift] Totemic Call; Rappel totémique',
     },
     {
-      titre: 'Tremor Totem',
-      code: '#showtooltip Tremor Totem\n/stopcasting\n/cast Tremor Totem',
+      titre: 'Totem de Séisme',
+      code: '#showtooltip Totem de Séisme\n/stopcasting\n/cast Totem de Séisme',
       note: 'À poser avant la peur.',
     },
-    { titre: 'Ghost Wolf sans annulation', code: '#showtooltip Ghost Wolf\n/cast !Ghost Wolf' },
     {
-      titre: 'Riptide au survol',
-      code: '#showtooltip Riptide\n/cast [@mouseover,help,nodead] Riptide; Riptide',
+      titre: 'Loup fantôme sans annulation',
+      code: '#showtooltip Loup fantôme\n/cast !Loup fantôme',
     },
     {
-      titre: 'Chain Heal au survol',
-      code: '#showtooltip Chain Heal\n/cast [@mouseover,help,nodead] Chain Heal; Chain Heal',
+      titre: 'Remous au survol',
+      code: '#showtooltip Remous\n/cast [@mouseover,help,nodead] Remous; Remous',
     },
     {
-      titre: "Nature's Swiftness + Healing Wave",
-      code: "#showtooltip Healing Wave\n/stopcasting\n/cast Nature's Swiftness\n/cast [@mouseover,help,nodead] Healing Wave; Healing Wave",
+      titre: 'Salve de guérison au survol',
+      code: '#showtooltip Salve de guérison\n/cast [@mouseover,help,nodead] Salve de guérison; Salve de guérison',
+    },
+    {
+      titre: 'Rapidité de la nature + Vague de soins',
+      code: '#showtooltip Vague de soins\n/stopcasting\n/cast Rapidité de la nature\n/cast [@mouseover,help,nodead] Vague de soins; Vague de soins',
       note: 'Si le soin ne part pas au premier appui, appuie une deuxième fois.',
     },
     {
       titre: 'Poison ou maladie',
-      code: '#showtooltip\n/cast [mod:shift,@mouseover,help,nodead] Cure Disease; [mod:shift] Cure Disease; [@mouseover,help,nodead] Cure Poison; Cure Poison',
+      code: '#showtooltip\n/cast [mod:shift,@mouseover,help,nodead] Guérison des maladies; [mod:shift] Guérison des maladies; [@mouseover,help,nodead] Guérison du poison; Guérison du poison',
     },
-    { titre: 'Stormstrike', code: '#showtooltip Stormstrike\n/startattack\n/cast Stormstrike' },
+    {
+      titre: 'Courroux naturel',
+      code: '#showtooltip Courroux naturel\n/startattack\n/cast Courroux naturel',
+    },
     {
       titre: 'Burst Amélioration',
       code: '#showtooltip Rage of the Farseer\n/startattack\n/cast Rage of the Farseer\n/use 13\n/use 14',
@@ -808,7 +854,7 @@ export const guide: GuideClasse = {
     },
   ],
   metiers:
-    "En leveling : Skinning + Leatherworking. Le Leatherworking fabrique douze pièces de la liste pré-raid du chaman (Living Crown, Dawn Armor, Spiritcaller Mantle…). Au 60 : Leatherworking + Alchemy pour la Restauration (Flask of Distilled Wisdom), ou + Enchanting pour l’Élémentaire et l’Amélioration (Frozen Heart of the Mountain). Engineering pour le JcJ. N’apprends pas Blacksmithing ni Tailoring : achète Forest Defender's Axe, Evergreen Shield et Cloak of Earth and Sky.",
+    "En leveling : Dépeçage + Travail du cuir. Le Travail du cuir fabrique douze pièces de la liste pré-raid du chaman (Living Crown, Dawn Armor, Spiritcaller Mantle…). Au 60 : Travail du cuir + Alchimie pour la Restauration (Flacon de sagesse distillée), ou + Enchantement pour l’Élémentaire et l’Amélioration (Frozen Heart of the Mountain). Ingénieur pour le JcJ. N’apprends pas Forge ni Couture : achète Forest Defender's Axe, Evergreen Shield et Cloak of Earth and Sky.",
 
   sources: [
     {
@@ -837,15 +883,15 @@ export const guide: GuideClasse = {
       url: 'https://timesaver.gg/guides/wow-forever/shaman/professions',
     },
     {
-      nom: 'Timesaver — stuff Enhancement',
+      nom: 'Timesaver — stuff Amélioration',
       url: 'https://timesaver.gg/tools/wow-forever/leveling-gear/shaman/enhancement',
     },
     {
-      nom: 'Timesaver — stuff Restoration',
+      nom: 'Timesaver — stuff Restauration',
       url: 'https://timesaver.gg/tools/wow-forever/leveling-gear/shaman/restoration',
     },
     {
-      nom: 'Timesaver — stuff Elemental',
+      nom: 'Timesaver — stuff Élémentaire',
       url: 'https://timesaver.gg/tools/wow-forever/leveling-gear/shaman/elemental',
     },
     { nom: 'WoW Forever Addons — chaman', url: 'https://wowforeveraddons.com/classes/shaman' },

@@ -8,45 +8,45 @@ lead: "L'essentiel à garder ouvert dans un onglet pendant que tu joues : quoi l
 
 **10-40 (hybride, baguette)**
 
-1. Power Word: Shield
-2. Mind Blast
-3. Shadow Word: Pain
+1. Mot de pouvoir : Bouclier
+2. Attaque mentale
+3. Mot de l'ombre : Douleur
 4. Baguette jusqu'au bout (reste **immobile 0,5 s** avant qu'elle tire)
 
-Plusieurs mobs : SW:P sur chacun, tue-en un vite pour Spirit Tap, finis à la baguette.
+Plusieurs mobs : Mot de l'ombre : Douleur sur chacun, tue-en un vite pour Connexion spirituelle, finis à la baguette.
 
-**40-60 (Ombre)** : Shield → Mind Blast → SW:P → SW:Death et Mind Blast dès qu'ils reviennent → Mind Flay entre les deux.
+**40-60 (Ombre)** : Bouclier → Attaque mentale → Mot de l'ombre : Douleur → Mot de l'ombre : Mort et Attaque mentale dès qu'ils reviennent → Fouet mental entre les deux.
 
-**Ça tourne mal** : Psychic Scream (dans un endroit dégagé), Fade, puis Shield et Heal sur toi.
+**Ça tourne mal** : Cri psychique (dans un endroit dégagé), Oubli, puis Bouclier et Soins sur toi.
 
 ## En groupe (heal)
 
-| Situation                  | Sort                                                     |
-| -------------------------- | -------------------------------------------------------- |
-| Tout le temps sur le tank  | Shield et Renew ; Prayer of Mending en Sacré à 60        |
-| Soin normal                | **Heal** (le plus rentable en mana)                      |
-| Quelqu'un va mourir        | Flash Heal, ou **Divine Grace** s'il est sous 50 %       |
-| Le tank prend cher         | Power Word: Shield, puis Penance (spé Discipline)        |
-| Presque tout le groupe bas | Prayer of Healing                                        |
-| Tu prends l'aggro          | Fade (10 s : le tank doit reprendre le mob avant la fin) |
-| Boss qui fear              | Fear Ward sur le tank avant le pull                      |
-| Poison, maladie, magie     | Abolish/Cure Disease, Dispel Magic                       |
+| Situation                  | Sort                                                       |
+| -------------------------- | ---------------------------------------------------------- |
+| Tout le temps sur le tank  | Bouclier et Rénovation ; Prière de guérison en Sacré à 60  |
+| Soin normal                | **Soins** (le plus rentable en mana)                       |
+| Quelqu'un va mourir        | Soins rapides, ou **Grâce divine** s'il est sous 50 %      |
+| Le tank prend cher         | Mot de pouvoir : Bouclier, puis Pénitence (spé Discipline) |
+| Presque tout le groupe bas | Prière de soins                                            |
+| Tu prends l'aggro          | Oubli (10 s : le tank doit reprendre le mob avant la fin)  |
+| Boss qui fear              | Gardien de peur sur le tank avant le pull                  |
+| Poison, maladie, magie     | Abolish/Guérison des maladies, Dissipation de la magie     |
 
 Bois entre chaque pull.
 
 ## À surveiller
 
-| Quoi                   | Recharge ou durée                                                   |
-| ---------------------- | ------------------------------------------------------------------- |
-| Weakened Soul (Shield) | 15 s avant de re-bouclier la même cible (Divine Grace l'efface)     |
-| Mind Blast             | 8 s                                                                 |
-| Psychic Scream, Fade   | 30 s                                                                |
-| Fear Ward              | dure 3 min, recharge 3 min                                          |
-| Inner Focus            | 3 min : le prochain sort est gratuit, garde-le pour un Greater Heal |
-| Will to Survive        | 3 min : retire un étourdissement                                    |
-| Divine Grace           | 5 ou 10 min selon les sources                                       |
+| Quoi                     | Recharge ou durée                                                       |
+| ------------------------ | ----------------------------------------------------------------------- |
+| Ame affaiblie (Bouclier) | 15 s avant de re-bouclier la même cible (Grâce divine l'efface)         |
+| Attaque mentale          | 8 s                                                                     |
+| Cri psychique, Oubli     | 30 s                                                                    |
+| Gardien de peur          | dure 3 min, recharge 3 min                                              |
+| Focalisation améliorée   | 3 min : le prochain sort est gratuit, garde-le pour un Soins supérieurs |
+| Volonté de survie        | 3 min : retire un étourdissement                                        |
+| Grâce divine             | 5 ou 10 min selon les sources                                           |
 
-Valeurs de Classic pour Weakened Soul, Mind Blast, Psychic Scream, Fade et Inner Focus : vérifie l'infobulle en jeu, Forever a pu les changer.
+Valeurs de Classic pour Ame affaiblie, Attaque mentale, Cri psychique, Oubli et Focalisation améliorée : vérifie l'infobulle en jeu, Forever a pu les changer.
 
 ## Macros
 
@@ -58,7 +58,7 @@ Crée-les avec `/macro`. Si ton jeu est en français, remplace les noms anglais 
 
 ```
 #showtooltip
-/cast !Shoot
+/cast !Tir
 ```
 
 ### Soins au survol
@@ -66,19 +66,19 @@ Crée-les avec `/macro`. Si ton jeu est en français, remplace les noms anglais 
 Chaque macro soigne la barre de vie (ou le personnage) que tu survoles, sinon ta cible si c'est un allié, sinon toi. Change seulement le nom du sort pour en faire une par soin.
 
 ```
-#showtooltip Heal
-/cast [@mouseover,help,nodead][help,nodead][@player] Heal
+#showtooltip Soins
+/cast [@mouseover,help,nodead][help,nodead][@player] Soins
 ```
 
-À dupliquer pour **Flash Heal**, **Renew**, **Power Word: Shield**, **Dispel Magic**, **Abolish Disease** et **Divine Grace** (Divine Grace ne se lance pas sur toi : enlève `[@player]`).
+À dupliquer pour **Soins rapides**, **Rénovation**, **Mot de pouvoir : Bouclier**, **Dissipation de la magie**, **Abolir maladie** et **Grâce divine** (Grâce divine ne se lance pas sur toi : enlève `[@player]`).
 
 ### Rang inférieur pour économiser la mana
 
-Sur un tank qui perd peu de vie, un rang plus faible de Heal soigne assez pour bien moins de mana :
+Sur un tank qui perd peu de vie, un rang plus faible de Soins soigne assez pour bien moins de mana :
 
 ```
-#showtooltip Heal
-/cast [@mouseover,help,nodead][help,nodead][@player] Heal(Rank 2)
+#showtooltip Soins
+/cast [@mouseover,help,nodead][help,nodead][@player] Soins(Rang 2)
 ```
 
 Dans un jeu en français, le rang s'écrit `(Rang 2)`.
@@ -88,13 +88,13 @@ Dans un jeu en français, le rang s'écrit `(Rang 2)`.
 Tape `/focus` en ciblant le tank en début de donjon ; ces macros visent alors le tank sans le cibler :
 
 ```
-#showtooltip Fear Ward
-/cast [@focus,help,nodead][help] Fear Ward
+#showtooltip Gardien de peur
+/cast [@focus,help,nodead][help] Gardien de peur
 ```
 
 ```
-#showtooltip Power Word: Shield
-/cast [@focus,help,nodead][help] Power Word: Shield
+#showtooltip Mot de pouvoir : Bouclier
+/cast [@focus,help,nodead][help] Mot de pouvoir : Bouclier
 ```
 
 ### Prévenir le groupe quand ta mana est basse

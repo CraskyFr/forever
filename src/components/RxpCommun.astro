@@ -3,26 +3,26 @@
 // Un seul endroit à mettre à jour quand RXPGuides change (veille des hotfixes).
 interface Props {
   slug: string; // classe, pour le lien vers sa page Donjons
-  poids: string; // poids « Item Upgrades » à choisir dans /rxp, ex. 'Priest Shadow (solo) ou Discipline'
+  poids: string; // poids « Item Upgrades » à choisir dans /rxp, ex. 'Priest Ombre (solo) ou Discipline'
 }
 const { slug, poids } = Astro.props;
 const tranches = [
-  ['Dungeon Guide 1-20', 'Hall of Thanes (17-18), Ruins of Lordaeron (18-19), Deadmines (19-20)'],
+  ['Dungeon Guide 1-20', 'Hall of Thanes (17-18), Ruines de Lordaeron (18-19), Mortemines (19-20)'],
   [
     'Dungeon Guide 20-30',
-    'The Stockade (24-27, avec Duskwood et Redridge), Excavation Site: Wetlands (27-29)',
+    'La Prison (24-27, avec Bois de la Pénombre et les Carmines), Excavation Site: Wetlands (27-29)',
   ],
   [
     'Dungeon Guide 30-40',
-    'Gnomeregan (30-32, avec Duskwood), City of Dalaran (32-33) ; passage aux Riverglades (38-40)',
+    'Gnomeregan (30-32, avec Bois de la Pénombre), City of Dalaran (32-33) ; passage aux Riverglades (38-40)',
   ],
   [
     'Dungeon Guide 40-50',
-    "Razorfen Downs (40), Krol'dok Stronghold (42-44, Riverglades), Uldaman (46), Zul'Farrak (46-47)",
+    "Souilles de Tranchebauge (40), Krol'dok Stronghold (42-44, Riverglades), Uldaman (46), Zul'Farrak (46-47)",
   ],
   [
     'Dungeon Guide 50-60',
-    "Maraudon (52-53, avec Feralas), Blackrock Depths (56-57, avec Burning Steppes), puis Plaguelands et Winterspring/Silithus jusqu'à 60",
+    "Maraudon (52-53, avec Feralas), Profondeurs de Blackrock (56-57, avec Steppes ardentes), puis Maleterres et Berceau-de-l'Hiver/Silithus jusqu'à 60",
   ],
 ];
 ---

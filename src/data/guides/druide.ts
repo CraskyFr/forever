@@ -13,7 +13,7 @@ export const guide: GuideClasse = {
   icone: 'classicon_druid',
   roles: 'Tank, DPS mêlée, DPS distance, Soigneur',
   resume:
-    'Monte en Feral (7/34/10) : tu te soignes entre les combats, tu cours vite en Cat Form et tu peux tanker en Bear Form. Au 60, respécialise-toi : Feral 9/32/10 en raid (ou sa variante tank), Restoration 18/0/33 pour soigner, Balance 35/0/16 en Moonkin Form.',
+    "Monte en Farouche (7/34/10) : tu te soignes entre les combats, tu cours vite en Forme de félin et tu peux tanker en Forme d'ours. Au 60, respécialise-toi : Farouche 9/32/10 en raid (ou sa variante tank), Restauration 18/0/33 pour soigner, Équilibre 35/0/16 en Forme de sélénien.",
   maj: '11 décembre 2026',
 
   plan: [
@@ -21,109 +21,109 @@ export const guide: GuideClasse = {
       niveaux: '1-9',
       spe: 'Pas de talents',
       objectif:
-        'Joue lanceur de sorts : Wrath, Moonfire, Rejuvenation entre deux combats. Entangling Roots sur un monstre en trop.',
+        'Joue lanceur de sorts : Colère, Eclat lunaire, Récupération entre deux combats. Sarments sur un monstre en trop.',
     },
     {
       niveaux: '10-19',
-      spe: 'Feral (Furor, Feral Swiftness, Feral Instinct)',
+      spe: 'Farouche (Fureur, Feral Swiftness, Instinct farouche)',
       objectif:
-        'Quête de Bear Form au 10, Aquatic Form au 16. Le passage lent : tiens bon jusqu’au félin.',
+        "Quête de Forme d'ours au 10, Forme aquatique au 16. Le passage lent : tiens bon jusqu’au félin.",
     },
     {
       niveaux: '20-40',
-      spe: 'Feral jusqu’à Shifting Power (31 points)',
+      spe: 'Farouche jusqu’à Shifting Power (31 points)',
       objectif:
-        'Quête The Great Cat Spirit au 20, puis Cat Form tout le temps. Travel Form au 30, Dire Bear Form au 40.',
+        "Quête The Great Cat Spirit au 20, puis Forme de félin tout le temps. Forme de voyage au 30, Forme d'ours redoutable au 40.",
     },
     {
       niveaux: '40',
       spe: 'Double spé',
       objectif:
-        'La double spé s’ouvre au 40 (50 po d’après Wowhead, relayé par wowclassicforever.info). Spé 2 Restoration pour les donjons : « quête en Feral, soigne en Restoration ».',
+        'La double spé s’ouvre au 40 (50 po d’après Wowhead, relayé par wowclassicforever.info). Spé 2 Restauration pour les donjons : « quête en Farouche, soigne en Restauration ».',
     },
     {
       niveaux: '41-60',
-      spe: 'Heart of the Wild, Naturalist, Genesis',
+      spe: 'Heart of the Wild, Naturaliste, Genèse',
       objectif:
-        'Fin du build 7/34/10 hors Feral : Heart of the Wild, Naturalist, puis Genesis et Nature’s Majesty.',
+        'Fin du build 7/34/10 hors Farouche : Heart of the Wild, Naturaliste, puis Genèse et Nature’s Majesty.',
     },
     {
       niveaux: '60',
       spe: 'Respé selon le rôle',
       objectif:
-        'Feral 9/32/10 (DPS ou variante tank), Restoration 18/0/33 ou Balance 35/0/16 pour les raids du 9 décembre.',
+        'Farouche 9/32/10 (DPS ou variante tank), Restauration 18/0/33 ou Équilibre 35/0/16 pour les raids du 9 décembre.',
     },
   ],
 
   conseilsRace:
-    "Côté Alliance, deux races : Night Elf et High Order Skyborne. Night Elf est le choix de timesaver.gg pour toutes les spés : Elune's Light donne +10 % de critique aux sorts et attaques pendant 15 s, le meilleur racial pour un Feral. Shadowmeld te sort du combat et Quickness ajoute 1 % d'esquive et 2 % de vitesse. High Order Skyborne est juste derrière pour les lanceurs : Wind Blessed donne 2 % de hâte en permanence et Read Leyline +50 % de régénération de vie et de mana pendant 15 s (doublé près d'une ligne tellurique). L'écart reste faible face aux talents et au stuff. Tes formes Bear, Cat et Moonkin changent d'apparence selon la race : choisis celle qui te plaît.",
+    "Côté Alliance, deux races : Night Elf et High Order Skyborne. Night Elf est le choix de timesaver.gg pour toutes les spés : Elune's Light donne +10 % de critique aux sorts et attaques pendant 15 s, le meilleur racial pour un Farouche. Camouflage dans l'ombre te sort du combat et Quickness ajoute 1 % d'esquive et 2 % de vitesse. High Order Skyborne est juste derrière pour les lanceurs : Wind Blessed donne 2 % de hâte en permanence et Read Leyline +50 % de régénération de vie et de mana pendant 15 s (doublé près d'une ligne tellurique). L'écart reste faible face aux talents et au stuff. Tes formes Bear, Cat et Moonkin changent d'apparence selon la race : choisis celle qui te plaît.",
 
   arbres: [
     {
       id: 'equilibre',
-      name: 'Balance',
+      name: 'Équilibre',
       tiers: [
         [
-          t('Genesis', 5, 'spell_arcane_arcane03'),
+          t('Genèse', 5, 'spell_arcane_arcane03'),
           t('Starlight Wrath', 5, 'spell_nature_abolishmagic'),
         ],
         [
-          t("Nature's Reach", 2, 'spell_nature_naturetouchgrow'),
-          t('Moonglow', 3, 'spell_nature_sentinal'),
+          t('Allonge de la Nature', 2, 'spell_nature_naturetouchgrow'),
+          t('Lueur de la lune', 3, 'spell_nature_sentinal'),
           t("Nature's Majesty", 2, 'inv_staff_01'),
           t('Moon and Stars', 2, 'spell_nature_starfall'),
         ],
         [
-          t('Improved Entangling Roots', 3, 'spell_nature_stranglevines'),
-          t("Nature's Splendor", 1, 'spell_nature_natureresistancetotem'),
+          t('Sarments améliorés', 3, 'spell_nature_stranglevines'),
+          t('Splendeur de la nature', 1, 'spell_nature_natureresistancetotem'),
         ],
         [
-          t('Insect Swarm', 1, 'spell_nature_insectswarm'),
+          t("Essaim d'insectes", 1, 'spell_nature_insectswarm'),
           t('Vengeance', 5, 'spell_nature_purge'),
-          t('Improved Starfire', 2, 'spell_arcane_starfire'),
+          t('Feu stellaire amélioré', 2, 'spell_arcane_starfire'),
         ],
         [
-          t('Overgrowth', 2, 'inv_misc_herb_15'),
-          t("Nature's Grace", 1, 'spell_nature_naturesblessing'),
-          t('Eclipse', 3, 'ability_druid_eclipse'),
+          t('Surcroissance', 2, 'inv_misc_herb_15'),
+          t('Grâce de la nature', 1, 'spell_nature_naturesblessing'),
+          t('Éclipse', 3, 'ability_druid_eclipse'),
         ],
-        [t('Dreamstate', 5, 'ability_druid_dreamstate')],
-        [t('Moonkin Form', 1, 'spell_nature_forceofnature')],
+        [t('État de rêve', 5, 'ability_druid_dreamstate')],
+        [t('Forme de sélénien', 1, 'spell_nature_forceofnature')],
       ],
     },
     {
       id: 'farouche',
-      name: 'Feral Combat',
+      name: 'Combat farouche',
       tiers: [
         [
-          t('Ferocity', 5, 'ability_hunter_pet_hyena'),
-          t('Furor', 5, 'spell_holy_blessingofstamina'),
+          t('Férocité', 5, 'ability_hunter_pet_hyena'),
+          t('Fureur', 5, 'spell_holy_blessingofstamina'),
         ],
         [
           t('Feral Swiftness', 2, 'spell_nature_spiritwolf'),
-          t('Feral Instinct', 3, 'ability_ambush'),
-          t('Brutal Impact', 2, 'ability_druid_bash'),
-          t('Thick Hide', 3, 'inv_misc_pelt_bear_03'),
+          t('Instinct farouche', 3, 'ability_ambush'),
+          t('Impact brutal', 2, 'ability_druid_bash'),
+          t('Peau épaisse', 3, 'inv_misc_pelt_bear_03'),
         ],
         [
-          t('Feral Charge', 1, 'ability_hunter_pet_bear'),
+          t('Charge farouche', 1, 'ability_hunter_pet_bear'),
           t('Shredding Attacks', 3, 'spell_shadow_vampiricaura'),
-          t('Savage Fury', 2, 'ability_druid_ravage'),
-          t('Sharpened Claws', 2, 'inv_misc_monsterclaw_04'),
+          t('Furie sauvage', 2, 'ability_druid_ravage'),
+          t('Griffes aiguisées', 2, 'inv_misc_monsterclaw_04'),
         ],
         [
-          t('Predatory Strikes', 3, 'ability_hunter_pet_cat'),
-          t('Lacerate', 1, 'ability_druid_lacerate'),
+          t('Frappes de prédateur', 3, 'ability_hunter_pet_cat'),
+          t('Lacérer', 1, 'ability_druid_lacerate'),
           t('Predatory Discipline', 1, 'spell_druid_savagery'),
-          t('Blood Frenzy', 2, 'ability_ghoulfrenzy'),
+          t('Frénésie sanglante', 2, 'ability_ghoulfrenzy'),
         ],
         [
-          t('Leader of the Pack', 1, 'spell_nature_unyeildingstamina'),
+          t('Chef de la meute', 1, 'spell_nature_unyeildingstamina'),
           t('Natural Instinct', 2, 'ability_druid_predatoryinstincts'),
         ],
         [
           t('Rend and Tear', 5, 'ability_druid_primalagression'),
-          t('Natural Reaction', 5, 'ability_bullrush'),
+          t('Réaction naturelle', 5, 'ability_bullrush'),
         ],
         [
           t('Primal Bite', 1, 'ability_racial_cannibalize'),
@@ -133,43 +133,43 @@ export const guide: GuideClasse = {
     },
     {
       id: 'restauration',
-      name: 'Restoration',
+      name: 'Restauration',
       tiers: [
         [
-          t("Nature's Focus", 5, 'spell_nature_healingwavegreater'),
-          t('Heart of the Wild', 5, 'spell_holy_blessingofagility'),
+          t('Focalisation de la nature', 5, 'spell_nature_healingwavegreater'),
+          t('Cœur de fauve', 5, 'spell_holy_blessingofagility'),
         ],
         [
-          t('Naturalist', 5, 'spell_nature_healingtouch'),
-          t('Reflection', 3, 'spell_frost_windwalkon'),
-          t('Natural Shapeshifter', 3, 'spell_nature_wispsplode'),
+          t('Naturaliste', 5, 'spell_nature_healingtouch'),
+          t('Renvoi', 3, 'spell_frost_windwalkon'),
+          t('Changeforme naturel', 3, 'spell_nature_wispsplode'),
         ],
         [
-          t('Subtlety', 3, 'ability_eyeoftheowl'),
-          t('Gift of Nature', 5, 'spell_nature_protectionformnature'),
-          t('Bloom', 1, 'inv_misc_herb_felblossom'),
+          t('Discrétion', 3, 'ability_eyeoftheowl'),
+          t('Don de la Nature', 5, 'spell_nature_protectionformnature'),
+          t('Floraison', 1, 'inv_misc_herb_felblossom'),
         ],
         [
-          t('Tranquil Spirit', 5, 'spell_holy_elunesgrace'),
-          t('Improved Rejuvenation', 3, 'spell_nature_rejuvenation'),
-          t('Swiftmend', 1, 'inv_relics_idolofrejuvenation'),
+          t("Tranquillité de l'esprit", 5, 'spell_holy_elunesgrace'),
+          t('Récupération améliorée', 3, 'spell_nature_rejuvenation'),
+          t('Prompte guérison', 1, 'inv_relics_idolofrejuvenation'),
         ],
         [
-          t("Nature's Swiftness", 1, 'spell_nature_ravenform'),
+          t('Rapidité de la nature', 1, 'spell_nature_ravenform'),
           t('Living Spirit', 3, 'spell_nature_giftofthewaterspirit'),
-          t('Improved Tranquility', 2, 'spell_nature_tranquility'),
+          t('Tranquillité améliorée', 2, 'spell_nature_tranquility'),
         ],
-        [t('Improved Regrowth', 5, 'spell_nature_resistnature')],
-        [t('Wild Growth', 1, 'ability_druid_flourish')],
+        [t('Rétablissement amélioré', 5, 'spell_nature_resistnature')],
+        [t('Croissance sauvage', 1, 'ability_druid_flourish')],
       ],
     },
   ],
 
   builds: [
     {
-      titre: 'Niveaux 10-60 : Feral leveling (7/34/10)',
+      titre: 'Niveaux 10-60 : Farouche leveling (7/34/10)',
       intro:
-        "Le build de leveling de timesaver.gg : Furor et Feral Swiftness d'abord, puis tout le Feral jusqu'à Shifting Power au 40, enfin Heart of the Wild, Naturalist, Genesis et Nature's Majesty hors Feral.",
+        "Le build de leveling de timesaver.gg : Fureur et Feral Swiftness d'abord, puis tout le Farouche jusqu'à Shifting Power au 40, enfin Heart of the Wild, Naturaliste, Genèse et Nature's Majesty hors Farouche.",
       source: {
         nom: 'timesaver.gg — Druid leveling',
         url: 'https://timesaver.gg/guides/wow-forever/druid/leveling',
@@ -177,24 +177,24 @@ export const guide: GuideClasse = {
       etapes: [
         {
           levels: '10-14',
-          picks: [{ talent: 'Furor', points: 5 }],
+          picks: [{ talent: 'Fureur', points: 5 }],
           note: 'Rage en entrant en ours, Énergie gardée en félin',
         },
         {
           levels: '15-16',
           picks: [{ talent: 'Feral Swiftness', points: 2 }],
-          note: 'Cat Form 30 % plus rapide',
+          note: 'Forme de félin 30 % plus rapide',
         },
-        { levels: '17-19', picks: [{ talent: 'Feral Instinct', points: 3 }] },
-        { levels: '20', picks: [{ talent: 'Feral Charge', points: 1 }] },
-        { levels: '21-22', picks: [{ talent: 'Sharpened Claws', points: 2 }] },
+        { levels: '17-19', picks: [{ talent: 'Instinct farouche', points: 3 }] },
+        { levels: '20', picks: [{ talent: 'Charge farouche', points: 1 }] },
+        { levels: '21-22', picks: [{ talent: 'Griffes aiguisées', points: 2 }] },
         { levels: '23-24', picks: [{ talent: 'Shredding Attacks', points: 2 }] },
         { levels: '25', picks: [{ talent: 'Predatory Discipline', points: 1 }] },
-        { levels: '26-28', picks: [{ talent: 'Predatory Strikes', points: 3 }] },
-        { levels: '29', picks: [{ talent: 'Blood Frenzy', points: 1 }] },
-        { levels: '30', picks: [{ talent: 'Leader of the Pack', points: 1 }] },
+        { levels: '26-28', picks: [{ talent: 'Frappes de prédateur', points: 3 }] },
+        { levels: '29', picks: [{ talent: 'Frénésie sanglante', points: 1 }] },
+        { levels: '30', picks: [{ talent: 'Chef de la meute', points: 1 }] },
         { levels: '31-32', picks: [{ talent: 'Natural Instinct', points: 2 }] },
-        { levels: '33', picks: [{ talent: 'Blood Frenzy', points: 1 }] },
+        { levels: '33', picks: [{ talent: 'Frénésie sanglante', points: 1 }] },
         { levels: '34', picks: [{ talent: 'Shredding Attacks', points: 1 }] },
         { levels: '35-39', picks: [{ talent: 'Rend and Tear', points: 5 }] },
         {
@@ -202,20 +202,20 @@ export const guide: GuideClasse = {
           picks: [{ talent: 'Shifting Power', points: 1 }],
           note: '40 Énergie d’un coup',
         },
-        { levels: '41-45', picks: [{ talent: 'Heart of the Wild', points: 5 }] },
-        { levels: '46-50', picks: [{ talent: 'Naturalist', points: 5 }] },
-        { levels: '51-55', picks: [{ talent: 'Genesis', points: 5 }] },
+        { levels: '41-45', picks: [{ talent: 'Cœur de fauve', points: 5 }] },
+        { levels: '46-50', picks: [{ talent: 'Naturaliste', points: 5 }] },
+        { levels: '51-55', picks: [{ talent: 'Genèse', points: 5 }] },
         { levels: '56-57', picks: [{ talent: "Nature's Majesty", points: 2 }] },
-        { levels: '58-59', picks: [{ talent: 'Savage Fury', points: 2 }] },
-        { levels: '60', picks: [{ talent: 'Ferocity', points: 1 }] },
+        { levels: '58-59', picks: [{ talent: 'Furie sauvage', points: 2 }] },
+        { levels: '60', picks: [{ talent: 'Férocité', points: 1 }] },
       ],
     },
     {
       titre: 'Niveau 60 : Feral DPS raid et donjons (9/32/10)',
       intro:
-        "Respé au 60 : Ferocity passe à 5/5 et Nature's Reach à 2/2, payés par Feral Instinct, 2 points de Furor et 1 de Rend and Tear. Compte le toucher sur le stuff tant que l'effet de Nature's Reach sur les attaques félines n'est pas confirmé.",
+        "Respé au 60 : Férocité passe à 5/5 et Allonge de la Nature à 2/2, payés par Instinct farouche, 2 points de Fureur et 1 de Rend and Tear. Compte le toucher sur le stuff tant que l'effet de Allonge de la Nature sur les attaques félines n'est pas confirmé.",
       source: {
-        nom: 'timesaver.gg — Feral Druid',
+        nom: 'timesaver.gg — Farouche Druid',
         url: 'https://timesaver.gg/guides/wow-forever/druid/feral',
       },
       etapes: [
@@ -223,35 +223,35 @@ export const guide: GuideClasse = {
           levels: '60',
           note: 'respé complète, rangée par rangée',
           picks: [
-            { talent: 'Ferocity', points: 5 },
-            { talent: 'Furor', points: 3 },
+            { talent: 'Férocité', points: 5 },
+            { talent: 'Fureur', points: 3 },
             { talent: 'Feral Swiftness', points: 2 },
             { talent: 'Shredding Attacks', points: 3 },
-            { talent: 'Savage Fury', points: 2 },
-            { talent: 'Feral Charge', points: 1 },
-            { talent: 'Sharpened Claws', points: 2 },
-            { talent: 'Predatory Strikes', points: 3 },
+            { talent: 'Furie sauvage', points: 2 },
+            { talent: 'Charge farouche', points: 1 },
+            { talent: 'Griffes aiguisées', points: 2 },
+            { talent: 'Frappes de prédateur', points: 3 },
             { talent: 'Predatory Discipline', points: 1 },
-            { talent: 'Blood Frenzy', points: 2 },
-            { talent: 'Leader of the Pack', points: 1 },
+            { talent: 'Frénésie sanglante', points: 2 },
+            { talent: 'Chef de la meute', points: 1 },
             { talent: 'Natural Instinct', points: 2 },
             { talent: 'Rend and Tear', points: 4 },
             { talent: 'Shifting Power', points: 1 },
-            { talent: 'Genesis', points: 5 },
+            { talent: 'Genèse', points: 5 },
             { talent: "Nature's Majesty", points: 2 },
-            { talent: "Nature's Reach", points: 2 },
-            { talent: 'Heart of the Wild', points: 5 },
-            { talent: 'Naturalist', points: 5 },
+            { talent: 'Allonge de la Nature', points: 2 },
+            { talent: 'Cœur de fauve', points: 5 },
+            { talent: 'Naturaliste', points: 5 },
           ],
         },
       ],
     },
     {
-      titre: 'Niveau 60 : Feral tank, variante hybride (9/32/10)',
+      titre: 'Niveau 60 : Farouche tank, variante hybride (9/32/10)',
       intro:
-        "La variante tank du build raid : Furor, Shredding Attacks et Blood Frenzy laissent la place à Thick Hide, Feral Instinct, Lacerate et Primal Bite. Quand tu tankes, l'Endurance passe en premier.",
+        "La variante tank du build raid : Fureur, Shredding Attacks et Frénésie sanglante laissent la place à Peau épaisse, Instinct farouche, Lacérer et Primal Bite. Quand tu tankes, l'Endurance passe en premier.",
       source: {
-        nom: 'timesaver.gg — Feral Druid (calculateur, variante tank)',
+        nom: 'timesaver.gg — Farouche Druid (calculateur, variante tank)',
         url: 'https://timesaver.gg/tools/wow-forever/talent-calculator/druid?b=050022-50230302123110124011-055',
       },
       etapes: [
@@ -259,36 +259,36 @@ export const guide: GuideClasse = {
           levels: '60',
           note: 'respé complète, rangée par rangée',
           picks: [
-            { talent: 'Ferocity', points: 5 },
+            { talent: 'Férocité', points: 5 },
             { talent: 'Feral Swiftness', points: 2 },
-            { talent: 'Feral Instinct', points: 3 },
-            { talent: 'Thick Hide', points: 3 },
-            { talent: 'Savage Fury', points: 2 },
-            { talent: 'Feral Charge', points: 1 },
-            { talent: 'Sharpened Claws', points: 2 },
-            { talent: 'Predatory Strikes', points: 3 },
-            { talent: 'Lacerate', points: 1 },
+            { talent: 'Instinct farouche', points: 3 },
+            { talent: 'Peau épaisse', points: 3 },
+            { talent: 'Furie sauvage', points: 2 },
+            { talent: 'Charge farouche', points: 1 },
+            { talent: 'Griffes aiguisées', points: 2 },
+            { talent: 'Frappes de prédateur', points: 3 },
+            { talent: 'Lacérer', points: 1 },
             { talent: 'Predatory Discipline', points: 1 },
-            { talent: 'Leader of the Pack', points: 1 },
+            { talent: 'Chef de la meute', points: 1 },
             { talent: 'Natural Instinct', points: 2 },
             { talent: 'Rend and Tear', points: 4 },
             { talent: 'Primal Bite', points: 1 },
             { talent: 'Shifting Power', points: 1 },
-            { talent: 'Genesis', points: 5 },
+            { talent: 'Genèse', points: 5 },
             { talent: "Nature's Majesty", points: 2 },
-            { talent: "Nature's Reach", points: 2 },
-            { talent: 'Heart of the Wild', points: 5 },
-            { talent: 'Naturalist', points: 5 },
+            { talent: 'Allonge de la Nature', points: 2 },
+            { talent: 'Cœur de fauve', points: 5 },
+            { talent: 'Naturaliste', points: 5 },
           ],
         },
       ],
     },
     {
-      titre: 'Niveau 60 : Restoration raid et donjons (18/0/33)',
+      titre: 'Niveau 60 : Restauration raid et donjons (18/0/33)',
       intro:
-        "Le build de soin de timesaver.gg au 60 : tout Restoration jusqu'à Wild Growth, plus Starlight Wrath, Nature's Reach et Insect Swarm, payés par Tranquil Spirit, Improved Tranquility et 1 point de Moonglow.",
+        "Le build de soin de timesaver.gg au 60 : tout Restauration jusqu'à Croissance sauvage, plus Starlight Wrath, Allonge de la Nature et Essaim d'insectes, payés par Tranquillité de l'esprit, Tranquillité améliorée et 1 point de Lueur de la lune.",
       source: {
-        nom: 'timesaver.gg — Restoration Druid',
+        nom: 'timesaver.gg — Restauration Druid',
         url: 'https://timesaver.gg/guides/wow-forever/druid/restoration',
       },
       etapes: [
@@ -297,33 +297,33 @@ export const guide: GuideClasse = {
           note: 'respé de la spé 2, rangée par rangée',
           picks: [
             { talent: 'Starlight Wrath', points: 5 },
-            { talent: 'Genesis', points: 5 },
-            { talent: 'Moonglow', points: 2 },
+            { talent: 'Genèse', points: 5 },
+            { talent: 'Lueur de la lune', points: 2 },
             { talent: "Nature's Majesty", points: 2 },
-            { talent: "Nature's Reach", points: 2 },
-            { talent: "Nature's Splendor", points: 1 },
-            { talent: 'Insect Swarm', points: 1 },
-            { talent: 'Heart of the Wild', points: 5 },
-            { talent: 'Naturalist', points: 5 },
-            { talent: 'Reflection', points: 3 },
-            { talent: 'Gift of Nature', points: 5 },
-            { talent: 'Bloom', points: 1 },
-            { talent: 'Improved Rejuvenation', points: 3 },
-            { talent: 'Swiftmend', points: 1 },
-            { talent: "Nature's Swiftness", points: 1 },
+            { talent: 'Allonge de la Nature', points: 2 },
+            { talent: 'Splendeur de la nature', points: 1 },
+            { talent: "Essaim d'insectes", points: 1 },
+            { talent: 'Cœur de fauve', points: 5 },
+            { talent: 'Naturaliste', points: 5 },
+            { talent: 'Renvoi', points: 3 },
+            { talent: 'Don de la Nature', points: 5 },
+            { talent: 'Floraison', points: 1 },
+            { talent: 'Récupération améliorée', points: 3 },
+            { talent: 'Prompte guérison', points: 1 },
+            { talent: 'Rapidité de la nature', points: 1 },
             { talent: 'Living Spirit', points: 3 },
-            { talent: 'Improved Regrowth', points: 5 },
-            { talent: 'Wild Growth', points: 1 },
+            { talent: 'Rétablissement amélioré', points: 5 },
+            { talent: 'Croissance sauvage', points: 1 },
           ],
         },
       ],
     },
     {
-      titre: 'Niveau 60 : Balance raid (35/0/16)',
+      titre: 'Niveau 60 : Équilibre raid (35/0/16)',
       intro:
-        "Le cœur Balance de 44 points (31/0/13) plus les 7 derniers points : Dreamstate 4/5 (un Innervate sur un soigneur te rend 80 % de l'effet) et Subtlety 3/3 (30 % de menace en moins sur tes sorts).",
+        "Le cœur Équilibre de 44 points (31/0/13) plus les 7 derniers points : État de rêve 4/5 (un Innervation sur un soigneur te rend 80 % de l'effet) et Discrétion 3/3 (30 % de menace en moins sur tes sorts).",
       source: {
-        nom: 'timesaver.gg — Balance Druid',
+        nom: 'timesaver.gg — Équilibre Druid',
         url: 'https://timesaver.gg/guides/wow-forever/druid/balance',
       },
       etapes: [
@@ -332,22 +332,22 @@ export const guide: GuideClasse = {
           note: 'respé complète, rangée par rangée',
           picks: [
             { talent: 'Starlight Wrath', points: 5 },
-            { talent: 'Genesis', points: 5 },
-            { talent: 'Moonglow', points: 3 },
+            { talent: 'Genèse', points: 5 },
+            { talent: 'Lueur de la lune', points: 3 },
             { talent: 'Moon and Stars', points: 2 },
             { talent: "Nature's Majesty", points: 2 },
-            { talent: "Nature's Reach", points: 2 },
-            { talent: "Nature's Splendor", points: 1 },
-            { talent: 'Insect Swarm', points: 1 },
+            { talent: 'Allonge de la Nature', points: 2 },
+            { talent: 'Splendeur de la nature', points: 1 },
+            { talent: "Essaim d'insectes", points: 1 },
             { talent: 'Vengeance', points: 5 },
-            { talent: "Nature's Grace", points: 1 },
-            { talent: 'Eclipse', points: 3 },
-            { talent: 'Dreamstate', points: 4 },
-            { talent: 'Moonkin Form', points: 1 },
-            { talent: "Nature's Focus", points: 5 },
-            { talent: 'Naturalist', points: 5 },
-            { talent: 'Reflection', points: 3 },
-            { talent: 'Subtlety', points: 3 },
+            { talent: 'Grâce de la nature', points: 1 },
+            { talent: 'Éclipse', points: 3 },
+            { talent: 'État de rêve', points: 4 },
+            { talent: 'Forme de sélénien', points: 1 },
+            { talent: 'Focalisation de la nature', points: 5 },
+            { talent: 'Naturaliste', points: 5 },
+            { talent: 'Renvoi', points: 3 },
+            { talent: 'Discrétion', points: 3 },
           ],
         },
       ],
@@ -358,154 +358,158 @@ export const guide: GuideClasse = {
     {
       niveaux: '1-9',
       sorts:
-        'Wrath, Healing Touch, Mark of the Wild (1) ; Moonfire, Rejuvenation (4) ; Thorns (6) ; Entangling Roots (8)',
+        'Colère, Toucher guérisseur, Mark of the Wild (1) ; Eclat lunaire, Récupération (4) ; Epines (6) ; Sarments (8)',
       utiliser:
-        'Wrath pour ouvrir, Moonfire, finis au corps à corps avec Thorns pour garder ton mana. Rejuvenation entre deux combats.',
+        'Colère pour ouvrir, Eclat lunaire, finis au corps à corps avec Epines pour garder ton mana. Récupération entre deux combats.',
       achats:
-        'Prends tous les nouveaux rangs au maître. Du stuff « puissance des sorts » avant le 20 : il monte tes sorts et Thorns.',
+        'Prends tous les nouveaux rangs au maître. Du stuff « puissance des sorts » avant le 20 : il monte tes sorts et Epines.',
     },
     {
       niveaux: '10-19',
       sorts:
-        "Bear Form (quête), Growl, Maul, Demoralizing Roar, Nature's Grasp, Teleport: Moonglade (10) ; Regrowth, Enrage, Revive (12) ; Bash (14) ; Swipe, Aquatic Form (16) ; Faerie Fire, Hibernate, Maul rang 2 (18)",
+        "Forme d'ours (quête), Grondement, Mutiler, Rugissement démoralisant, Emprise de la nature, Téléportation : Reflet-de-Lune (10) ; Rétablissement, Enrager, Revive (12) ; Sonner (14) ; Balayage, Forme aquatique (16) ; Lucioles, Hibernation, Mutiler rang 2 (18)",
       utiliser:
-        "Bear Form dès qu'un combat tourne mal. Nature's Grasp ou Entangling Roots sur un monstre en trop. Revive : rez hors combat.",
+        "Forme d'ours dès qu'un combat tourne mal. Emprise de la nature ou Sarments sur un monstre en trop. Revive : rez hors combat.",
       achats:
-        'Cure Poison vient d’une quête au 14 (Dendrite Starblaze, Moonglade). Coût des rangs : repère Classic, à confirmer.',
+        'Guérison du poison vient d’une quête au 14 (Dendrite Starblaze, Reflet-de-Lune). Coût des rangs : repère Classic, à confirmer.',
     },
     {
       niveaux: '20-29',
       sorts:
-        'Cat Form (quête), Claw, Prowl, Rip, Shred, Starfire, Omen of Clarity, Rebirth (20) ; Rake, Ferocious Bite, Remove Curse (24) ; Dash, Abolish Poison (26) ; Rip et Claw rang 2, Challenging Roar, Cower (28)',
+        'Forme de félin (quête), Griffe, Rôder, Rip, Lambeau, Feu stellaire, Augure de clarté, Renaissance (20) ; Griffure, Morsure féroce, Délivrance de la malédiction (24) ; Célérité, Abolir le poison (26) ; Rip et Griffe rang 2, Rugissement provocateur, Dérobade (28)',
       utiliser:
-        'Cat Form tout le temps : Rake, Claw, Rip, Ferocious Bite. Omen of Clarity est désormais un sort du maître. Rebirth : rez en combat.',
+        'Forme de félin tout le temps : Griffure, Griffe, Rip, Morsure féroce. Augure de clarté est désormais un sort du maître. Renaissance : rez en combat.',
       achats:
-        'Gros palier au 20 et au 24 : passe au maître. Une arme à meilleur DPS compte vraiment en Cat Form.',
+        'Gros palier au 20 et au 24 : passe au maître. Une arme à meilleur DPS compte vraiment en Forme de félin.',
     },
     {
       niveaux: '30-39',
       sorts:
-        'Travel Form, Tranquility, Insect Swarm rang 2 (30) ; Ravage, Poised, Track Humanoids (32) ; Pounce, Frenzied Regeneration (36)',
+        "Forme de voyage, Tranquillité, Essaim d'insectes rang 2 (30) ; Ravage, Poised, Pistage des humanoïdes (32) ; Traquenard, Régénération frénétique (36)",
       utiliser:
-        'Travel Form (instantanée, utilisable en combat) pour voyager. Ouvre de Prowl avec Ravage (de dos) ou Pounce (étourdissement).',
-      achats: 'Travel Form s’apprend au maître, sans quête.',
+        'Forme de voyage (instantanée, utilisable en combat) pour voyager. Ouvre de Rôder avec Ravage (de dos) ou Traquenard (étourdissement).',
+      achats: 'Forme de voyage s’apprend au maître, sans quête.',
     },
     {
       niveaux: '40-49',
       sorts:
-        'Dire Bear Form, Hurricane, Innervate, Feline Grace, Prowl rang 2 (40) ; Barkskin (44)',
+        "Forme d'ours redoutable, Ouragan, Innervation, Grâce féline, Rôder rang 2 (40) ; Ecorce (44)",
       utiliser:
-        'Dire Bear Form pour tanker. Innervate sur toi ou sur le soigneur. Hurricane (sans temps de recharge dans Forever) en Balance.',
+        "Forme d'ours redoutable pour tanker. Innervation sur toi ou sur le soigneur. Ouragan (sans temps de recharge dans Forever) en Équilibre.",
       achats:
         'Double spé au 40 : 50 po d’après Wowhead (relayé par wowclassicforever.info), chez un maître de classe en capitale.',
     },
     {
       niveaux: '50-60',
       sorts:
-        'Gift of the Wild ; nouveaux rangs de Wild Growth et Primal Bite au 50 si tu as les talents ; derniers rangs jusqu’au 60',
+        'Gift of the Wild ; nouveaux rangs de Croissance sauvage et Primal Bite au 50 si tu as les talents ; derniers rangs jusqu’au 60',
       utiliser: 'Même rotation, rangs plus forts. Au 60, respé selon ton rôle de raid.',
-      achats: 'Wild Growth a de nouveaux rangs au maître au 50 et au 60.',
+      achats: 'Croissance sauvage a de nouveaux rangs au maître au 50 et au 60.',
     },
   ],
 
   quetes: [
     {
       niveau: '10',
-      quete: 'Heeding the Call → Great Bear Spirit → Body and Heart (Bear Form)',
+      quete: "Heeding the Call → Great Bear Spirit → Body and Heart (Forme d'ours)",
       detail:
-        "Chez ton maître (Night Elf : Darnassus), puis Teleport: Moonglade et le Great Bear Spirit au nord-est. Night Elf : tue l'esprit dans une grotte à l'est d'Auberdine (vers 42, 45). Skyborne : Strength and Mercy chez Urs'endris (Zephras Isle), une seule victime dans une grotte voisine, sans passer par Moonglade.",
+        "Chez ton maître (Night Elf : Darnassus), puis Téléportation : Reflet-de-Lune et le Great Bear Spirit au nord-est. Night Elf : tue l'esprit dans une grotte à l'est d'Auberdine (vers 42, 45). Skyborne : Strength and Mercy chez Urs'endris (Zephras Isle), une seule victime dans une grotte voisine, sans passer par Reflet-de-Lune.",
     },
-    { niveau: '14', quete: 'Cure Poison', detail: 'Chez Dendrite Starblaze, à Moonglade.' },
+    {
+      niveau: '14',
+      quete: 'Guérison du poison',
+      detail: 'Chez Dendrite Starblaze, à Reflet-de-Lune.',
+    },
     {
       niveau: '16',
-      quete: 'A Lesson to Learn → Trial of the Sea Lion (Aquatic Form)',
+      quete: 'A Lesson to Learn → Trial of the Sea Lion (Forme aquatique)',
       detail:
-        'Départ chez ton maître à Darnassus. Bauble au fond du lac de Moonglade, à rapporter au Shrine of Remulos. Moitiés de pendentif (Alliance) : nord de Darkshore (49, 11) et au large de la côte ouest de Westfall (18, 33).',
+        "Départ chez ton maître à Darnassus. Bauble au fond du lac de Reflet-de-Lune, à rapporter au Sanctuaire de Remulos. Moitiés de pendentif (Alliance) : nord de Sombrivage (49, 11) et au large de la côte ouest de Marche de l'Ouest (18, 33).",
     },
     {
       niveau: '20',
-      quete: 'The Great Cat Spirit (Cat Form)',
+      quete: 'The Great Cat Spirit (Forme de félin)',
       detail:
-        "Teleport: Moonglade, quête au sud de la zone (44, 73). Trois reliques dans le Stormrage Barrow Den, à l'est. Les monstres ont bien plus de vie que la normale : prends le buff de camouflage à l'entrée et évite les combats.",
+        "Téléportation : Reflet-de-Lune, quête au sud de la zone (44, 73). Trois reliques dans le Stormrage Barrow Den, à l'est. Les monstres ont bien plus de vie que la normale : prends le buff de camouflage à l'entrée et évite les combats.",
     },
-    { niveau: '30', quete: 'Travel Form', detail: 'Au maître, sans quête.' },
-    { niveau: '40', quete: 'Dire Bear Form', detail: 'Au maître, sans quête.' },
+    { niveau: '30', quete: 'Forme de voyage', detail: 'Au maître, sans quête.' },
+    { niveau: '40', quete: "Forme d'ours redoutable", detail: 'Au maître, sans quête.' },
   ],
 
   rotations: [
     {
       titre: 'Solo 1-19 : lanceur de sorts puis ours',
       etapes: [
-        'Ouvre avec Wrath, puis Moonfire.',
-        'Finis les monstres bas en vie au corps à corps et avec Thorns pour garder ton mana.',
-        'Un monstre en trop : Entangling Roots ou Nature’s Grasp, finis le premier.',
-        'Dès le 10, Bear Form si le combat tourne mal.',
-        'Rejuvenation et Regrowth entre deux combats, pas de pause pour manger.',
+        'Ouvre avec Colère, puis Eclat lunaire.',
+        'Finis les monstres bas en vie au corps à corps et avec Epines pour garder ton mana.',
+        'Un monstre en trop : Sarments ou Emprise de la nature, finis le premier.',
+        "Dès le 10, Forme d'ours si le combat tourne mal.",
+        'Récupération et Rétablissement entre deux combats, pas de pause pour manger.',
       ],
-      note: 'Les niveaux 10 à 19 sont lents : tout change au 20 avec Cat Form.',
+      note: 'Les niveaux 10 à 19 sont lents : tout change au 20 avec Forme de félin.',
     },
     {
-      titre: 'Cat Form, cible unique (leveling et 60)',
+      titre: 'Forme de félin, cible unique (leveling et 60)',
       etapes: [
-        'Ouvre de Prowl : Ravage dès le 32, ou Pounce s’il te faut l’étourdissement.',
-        'Rake si la cible vit encore 6 s ou plus.',
+        'Ouvre de Rôder : Ravage dès le 32, ou Traquenard s’il te faut l’étourdissement.',
+        'Griffure si la cible vit encore 6 s ou plus.',
         'Rip à 5 points de combo si la cible vit encore 6 s ou plus.',
-        'Shred de dos (surtout avec Clearcasting), Claw de face (le plus souvent en leveling).',
-        'Ferocious Bite à 3 points de combo ou plus quand la cible va mourir.',
+        'Lambeau de dos (surtout avec Idées claires), Griffe de face (le plus souvent en leveling).',
+        'Morsure féroce à 3 points de combo ou plus quand la cible va mourir.',
         'Shifting Power dès qu’il ne gâche pas d’Énergie.',
       ],
       note: 'Rend and Tear augmente tes dégâts sur une cible qui saigne : les saignements d’abord.',
     },
     {
-      titre: 'Cat Form, plusieurs cibles',
+      titre: 'Forme de félin, plusieurs cibles',
       etapes: [
         'Shifting Power si tu es sous 50 Énergie.',
-        'Rake sur un maximum de cibles, sans le relancer avant qu’il tombe.',
+        'Griffure sur un maximum de cibles, sans le relancer avant qu’il tombe.',
         'Rip à 5 points de combo sur la cible qui vivra le plus longtemps.',
-        'Shred ou Claw quand toutes les cibles ont Rake.',
-        'Gros pack : passe en Bear Form et Swipe.',
+        'Lambeau ou Griffe quand toutes les cibles ont Griffure.',
+        "Gros pack : passe en Forme d'ours et Balayage.",
       ],
     },
     {
-      titre: 'Groupe : tank en Bear Form',
+      titre: "Groupe : tank en Forme d'ours",
       etapes: [
-        'Attire avec Faerie Fire.',
-        'Cible unique (build leveling ou raid) : Maul est ton bouton de menace.',
-        'Variante tank au 60 : garde Lacerate à 5 charges, Primal Bite en plus de Maul.',
-        'Swipe sur les packs (Feral Instinct +30 %).',
+        'Attire avec Lucioles.',
+        'Cible unique (build leveling ou raid) : Mutiler est ton bouton de menace.',
+        'Variante tank au 60 : garde Lacérer à 5 charges, Primal Bite en plus de Mutiler.',
+        'Balayage sur les packs (Instinct farouche +30 %).',
       ],
-      note: 'Multiplicateurs de menace en direct (timesaver.gg) : Lacerate (saignement) 2,3, Primal Bite 2,1, Maul 1,2. En groupe, passe en ours à tout moment si le tank meurt.',
+      note: 'Multiplicateurs de menace en direct (timesaver.gg) : Lacérer (saignement) 2,3, Primal Bite 2,1, Mutiler 1,2. En groupe, passe en ours à tout moment si le tank meurt.',
     },
     {
-      titre: 'Groupe : soin du tank (Restoration)',
+      titre: 'Groupe : soin du tank (Restauration)',
       etapes: [
-        'Thorns et Rejuvenation sur le tank avant l’attaque, Rejuvenation en permanence.',
-        'Regrowth pour les pics que Rejuvenation ne suit pas.',
-        'Swiftmend quand les dégâts deviennent mortels.',
-        'Nature’s Swiftness et Healing Touch rang max si Swiftmend est indisponible.',
-        'Healing Touch de bas rang pour économiser le mana.',
+        'Epines et Récupération sur le tank avant l’attaque, Récupération en permanence.',
+        'Rétablissement pour les pics que Récupération ne suit pas.',
+        'Prompte guérison quand les dégâts deviennent mortels.',
+        'Rapidité de la nature et Toucher guérisseur rang max si Prompte guérison est indisponible.',
+        'Toucher guérisseur de bas rang pour économiser le mana.',
       ],
     },
     {
-      titre: 'Groupe : soin de groupe (Restoration)',
+      titre: 'Groupe : soin de groupe (Restauration)',
       etapes: [
-        'Rejuvenation sur le groupe avant les dégâts.',
-        'Wild Growth dès que trois membres du groupe ou plus sont touchés.',
-        'Regrowth et Swiftmend sur les plus gros pics.',
-        'Dégâts mortels : Nature’s Swiftness et Healing Touch sur le plus bas.',
+        'Récupération sur le groupe avant les dégâts.',
+        'Croissance sauvage dès que trois membres du groupe ou plus sont touchés.',
+        'Rétablissement et Prompte guérison sur les plus gros pics.',
+        'Dégâts mortels : Rapidité de la nature et Toucher guérisseur sur le plus bas.',
       ],
-      note: 'Tranquility est faible et peu pratique dans Forever : dernier recours seulement.',
+      note: 'Tranquillité est faible et peu pratique dans Forever : dernier recours seulement.',
     },
     {
-      titre: 'Groupe : DPS Balance (Moonkin Form)',
+      titre: 'Groupe : DPS Balance (Forme de sélénien)',
       etapes: [
-        'Moonkin Form avant l’attaque.',
-        'Insect Swarm puis Moonfire, à relancer quand ils tombent.',
-        'Un Wrath puis deux Starfire : Wrath charge Eclipse, les deux Starfire le dépensent.',
-        'À court de mana : enchaîne Wrath (50 % moins cher avec Starlight Wrath), laisse tomber Moonfire.',
-        'Jusqu’à 4 ennemis : Insect Swarm et Moonfire sur chacun ; 5 ou plus : Hurricane (dès le 40).',
+        'Forme de sélénien avant l’attaque.',
+        "Essaim d'insectes puis Eclat lunaire, à relancer quand ils tombent.",
+        'Un Colère puis deux Feu stellaire : Colère charge Éclipse, les deux Feu stellaire le dépensent.',
+        'À court de mana : enchaîne Colère (50 % moins cher avec Starlight Wrath), laisse tomber Eclat lunaire.',
+        "Jusqu’à 4 ennemis : Essaim d'insectes et Eclat lunaire sur chacun ; 5 ou plus : Ouragan (dès le 40).",
       ],
-      note: 'Moonkin Form bloque les sorts de soin : sors-en pour soigner.',
+      note: 'Forme de sélénien bloque les sorts de soin : sors-en pour soigner.',
     },
   ],
 
@@ -516,35 +520,35 @@ export const guide: GuideClasse = {
         'Critique > Toucher jusqu’à 8 % > Réduction d’esquive et de parade jusqu’à 6,5 % > Hâte > DPS de l’arme > Agilité et Force > Puissance d’attaque > Intelligence > Endurance',
     },
     {
-      contexte: 'Feral en leveling',
+      contexte: 'Farouche en leveling',
       ordre:
-        'DPS de l’arme > Agilité > Force > Puissance d’attaque (en Cat Form, les dégâts suivent ton arme)',
+        'DPS de l’arme > Agilité > Force > Puissance d’attaque (en Forme de félin, les dégâts suivent ton arme)',
     },
     {
-      contexte: 'Tank Bear Form',
+      contexte: "Tank Forme d'ours",
       ordre:
         'Endurance en premier quand tu tankes (timesaver.gg) ; le reste : repère Classic, à confirmer',
     },
     {
-      contexte: 'Restoration au 60',
+      contexte: 'Restauration au 60',
       ordre:
         'Puissance des soins > Critique (les HoT peuvent critiquer) > Hâte des sorts > Esprit > Intelligence > Mp5 > Endurance',
     },
-    { contexte: 'Restoration en leveling', ordre: 'Esprit et puissance des soins d’abord' },
+    { contexte: 'Restauration en leveling', ordre: 'Esprit et puissance des soins d’abord' },
     {
-      contexte: 'Balance au 60 (provisoire)',
+      contexte: 'Équilibre au 60 (provisoire)',
       ordre:
-        'Toucher jusqu’à 17 % (dont 4 % par Nature’s Reach) > Puissance des sorts > Pénétration des sorts > Critique > Hâte > Intelligence > Esprit > Endurance',
+        'Toucher jusqu’à 17 % (dont 4 % par Allonge de la Nature) > Puissance des sorts > Pénétration des sorts > Critique > Hâte > Intelligence > Esprit > Endurance',
     },
     {
-      contexte: 'Balance en leveling',
+      contexte: 'Équilibre en leveling',
       ordre: 'Esprit et puissance des sorts d’abord : le mana limite tes dégâts',
     },
   ],
 
   stuff: [
     {
-      tranche: 'Feral 10-14',
+      tranche: 'Farouche 10-14',
       pieces: [
         { emplacement: 'Dos', objet: "Forest Oracle's Cloak (quête : Teldrassil (Teldrassil))" },
         { emplacement: 'Torse', objet: "Martyr's Armor (quête : Avenged Tenfold (Zephras Isle))" },
@@ -554,7 +558,7 @@ export const guide: GuideClasse = {
         },
         {
           emplacement: 'Mains',
-          objet: 'Driving Gloves (quête : Operation Recombobulation (Dun Morogh))',
+          objet: 'Gants de pilotage (quête : Operation Recombobulation (Dun Morogh))',
         },
         {
           emplacement: 'Taille',
@@ -575,7 +579,7 @@ export const guide: GuideClasse = {
       ],
     },
     {
-      tranche: 'Feral 15-19',
+      tranche: 'Farouche 15-19',
       pieces: [
         { emplacement: 'Dos', objet: 'Spiritwraith Drape (The Hall of Thanes, Faldrim Anvilmar)' },
         { emplacement: 'Torse', objet: "Martyr's Armor (quête : Avenged Tenfold (Zephras Isle))" },
@@ -590,7 +594,7 @@ export const guide: GuideClasse = {
         },
         {
           emplacement: 'Jambes',
-          objet: "Frontier Britches (quête : In Defense of the King's Lands (Loch Modan))",
+          objet: "Culotte des frontaliers (quête : In Defense of the King's Lands (Loch Modan))",
         },
         {
           emplacement: 'Pieds',
@@ -603,74 +607,109 @@ export const guide: GuideClasse = {
       ],
     },
     {
-      tranche: 'Feral 20-24',
+      tranche: 'Farouche 20-24',
       pieces: [
-        { emplacement: 'Tête', objet: "Brawler's Leather Hood (artisanat : Leatherworking)" },
+        { emplacement: 'Tête', objet: "Brawler's Leather Hood (artisanat : Travail du cuir)" },
         { emplacement: 'Cou', objet: "Erudite's Amulet (quête : Friend of the Library)" },
-        { emplacement: 'Épaules', objet: "Serpent's Shoulders (Wailing Caverns, Lady Anacondra)" },
-        { emplacement: 'Dos', objet: 'Glowing Lizardscale Cloak (Wailing Caverns, Skum)' },
+        {
+          emplacement: 'Épaules',
+          objet: 'Epaulières ophidiennes (Cavernes des Lamentations, Lady Anacondra)',
+        },
+        {
+          emplacement: 'Dos',
+          objet: 'Cape en écailles de lézard luminescentes (Cavernes des Lamentations, Skum)',
+        },
         {
           emplacement: 'Torse',
-          objet: 'Tunic of Westfall (quête : The Defias Brotherhood (The Deadmines))',
+          objet:
+            "Tunique de la marche de l'Ouest (quête : The Defias Brotherhood (Les Mortemines))",
         },
         {
           emplacement: 'Poignets',
-          objet: "Bravo's Armbands (quête : Underground Assault (The Deadmines))",
+          objet: "Bravo's Armbands (quête : Underground Assault (Les Mortemines))",
         },
-        { emplacement: 'Mains', objet: 'Gloves of the Fang (Wailing Caverns, Druid of the Fang)' },
+        {
+          emplacement: 'Mains',
+          objet: 'Gloves of the Fang (Cavernes des Lamentations, Druid of the Fang)',
+        },
         {
           emplacement: 'Taille',
-          objet: 'Blackened Defias Belt (The Deadmines, Captain Greenskin)',
+          objet: 'Ceinture défias noircie (Les Mortemines, Captain Greenskin)',
         },
-        { emplacement: 'Jambes', objet: 'Leggings of the Fang (Wailing Caverns, Lord Cobrahn)' },
-        { emplacement: 'Pieds', objet: 'Footpads of the Fang (Wailing Caverns, Lord Serpentis)' },
-        { emplacement: 'Doigt', objet: 'First Mate Band (The Deadmines, Mr. Smite)' },
-        { emplacement: 'Doigt', objet: 'Lavishly Jeweled Ring (The Deadmines, Gilnid)' },
-        { emplacement: 'Main droite', objet: "Smite's Mighty Hammer (The Deadmines, Mr. Smite)" },
+        {
+          emplacement: 'Jambes',
+          objet: 'Leggings of the Fang (Cavernes des Lamentations, Lord Cobrahn)',
+        },
+        {
+          emplacement: 'Pieds',
+          objet: 'Footpads of the Fang (Cavernes des Lamentations, Lord Serpentis)',
+        },
+        { emplacement: 'Doigt', objet: 'First Mate Band (Les Mortemines, Mr. Châtiment)' },
+        { emplacement: 'Doigt', objet: 'Anneau somptueux (Les Mortemines, Gilnid)' },
+        {
+          emplacement: 'Main droite',
+          objet: 'Puissant marteau de Smite (Les Mortemines, Mr. Châtiment)',
+        },
       ],
     },
     {
-      tranche: 'Feral 25-29',
+      tranche: 'Farouche 25-29',
       pieces: [
-        { emplacement: 'Tête', objet: 'Geomancer Headdress (Razorfen Kraul, Roogug)' },
+        { emplacement: 'Tête', objet: 'Geomancer Headdress (Kraal de Tranchebauge, Roogug)' },
         {
           emplacement: 'Cou',
           objet: 'Replica Crescent Necklace (quête : Gleaming Crescent Necklace (Ashenvale))',
         },
-        { emplacement: 'Épaules', objet: "Serpent's Shoulders (Wailing Caverns, Lady Anacondra)" },
-        { emplacement: 'Dos', objet: 'Glowing Lizardscale Cloak (Wailing Caverns, Skum)' },
+        {
+          emplacement: 'Épaules',
+          objet: 'Epaulières ophidiennes (Cavernes des Lamentations, Lady Anacondra)',
+        },
+        {
+          emplacement: 'Dos',
+          objet: 'Cape en écailles de lézard luminescentes (Cavernes des Lamentations, Skum)',
+        },
         {
           emplacement: 'Torse',
-          objet: 'Tunic of Westfall (quête : The Defias Brotherhood (The Deadmines))',
+          objet:
+            "Tunique de la marche de l'Ouest (quête : The Defias Brotherhood (Les Mortemines))",
         },
         {
           emplacement: 'Poignets',
-          objet: 'Demonhide Bracers (quête : Morganth (Redridge Mountains))',
+          objet: 'Demonhide Bracers (quête : Morganth (Les Carmines))',
         },
-        { emplacement: 'Mains', objet: 'Gloves of the Fang (Wailing Caverns, Druid of the Fang)' },
+        {
+          emplacement: 'Mains',
+          objet: 'Gloves of the Fang (Cavernes des Lamentations, Druid of the Fang)',
+        },
         {
           emplacement: 'Taille',
-          objet: 'Blackened Defias Belt (The Deadmines, Captain Greenskin)',
+          objet: 'Ceinture défias noircie (Les Mortemines, Captain Greenskin)',
         },
-        { emplacement: 'Jambes', objet: 'Worgpelt Leggings (Shadowfang Keep, Wolf Master Nandos)' },
-        { emplacement: 'Pieds', objet: 'Footpads of the Fang (Wailing Caverns, Lord Serpentis)' },
+        {
+          emplacement: 'Jambes',
+          objet: "Worgpelt Leggings (Donjon d'Ombrecroc, Wolf Master Nandos)",
+        },
+        {
+          emplacement: 'Pieds',
+          objet: 'Footpads of the Fang (Cavernes des Lamentations, Lord Serpentis)',
+        },
         {
           emplacement: 'Doigt',
-          objet: "Silverlaine's Family Seal (Shadowfang Keep, Baron Silverlaine)",
+          objet: "Sceau de la famille d'Argelaine (Donjon d'Ombrecroc, Baron Silverlaine)",
         },
-        { emplacement: 'Doigt', objet: 'First Mate Band (The Deadmines, Mr. Smite)' },
+        { emplacement: 'Doigt', objet: 'First Mate Band (Les Mortemines, Mr. Châtiment)' },
         {
           emplacement: 'Main droite',
-          objet: 'Headbasher (quête : The Fury Runs Deep (The Stockade))',
+          objet: 'Brise-crâne (quête : The Fury Runs Deep (La Prison))',
         },
       ],
     },
     {
-      tranche: 'Feral 30-34',
+      tranche: 'Farouche 30-34',
       pieces: [
         {
           emplacement: 'Tête',
-          objet: "Humbert's Helm (butin : Dun Garok Rifleman (Hillsbrad Foothills))",
+          objet: "Casque d'Humbert (butin : Dun Garok Rifleman (Contreforts d'Hillsbrad))",
         },
         {
           emplacement: 'Cou',
@@ -680,39 +719,52 @@ export const guide: GuideClasse = {
           emplacement: 'Épaules',
           objet: 'Unstable Crystalline Shoulderpads (City of Dalaran, Unstable Sentinel)',
         },
-        { emplacement: 'Dos', objet: 'Glowing Lizardscale Cloak (Wailing Caverns, Skum)' },
+        {
+          emplacement: 'Dos',
+          objet: 'Cape en écailles de lézard luminescentes (Cavernes des Lamentations, Skum)',
+        },
         {
           emplacement: 'Torse',
-          objet: 'Tunic of Westfall (quête : The Defias Brotherhood (The Deadmines))',
+          objet:
+            "Tunique de la marche de l'Ouest (quête : The Defias Brotherhood (Les Mortemines))",
         },
         {
           emplacement: 'Poignets',
-          objet: 'Demonhide Bracers (quête : Morganth (Redridge Mountains))',
+          objet: 'Demonhide Bracers (quête : Morganth (Les Carmines))',
         },
-        { emplacement: 'Mains', objet: 'Gloves of the Fang (Wailing Caverns, Druid of the Fang)' },
+        {
+          emplacement: 'Mains',
+          objet: 'Gloves of the Fang (Cavernes des Lamentations, Druid of the Fang)',
+        },
         { emplacement: 'Taille', objet: 'Slitherwrap Girdle (City of Dalaran, Mana Devourer)' },
-        { emplacement: 'Jambes', objet: 'Worgpelt Leggings (Shadowfang Keep, Wolf Master Nandos)' },
-        { emplacement: 'Pieds', objet: 'Footpads of the Fang (Wailing Caverns, Lord Serpentis)' },
         {
-          emplacement: 'Doigt',
-          objet: 'Seal of Wrynn (quête : An Audience with the King (Stormwind City))',
+          emplacement: 'Jambes',
+          objet: "Worgpelt Leggings (Donjon d'Ombrecroc, Wolf Master Nandos)",
+        },
+        {
+          emplacement: 'Pieds',
+          objet: 'Footpads of the Fang (Cavernes des Lamentations, Lord Serpentis)',
         },
         {
           emplacement: 'Doigt',
-          objet: 'Monkey Ring (quête : Willix the Importer (Razorfen Kraul))',
+          objet: 'Sceau de Wrynn (quête : An Audience with the King (Cité de Stormwind))',
+        },
+        {
+          emplacement: 'Doigt',
+          objet: 'Anneau du singe (quête : Willix the Importer (Kraal de Tranchebauge))',
         },
         {
           emplacement: 'Main droite',
-          objet: 'Manual Crowd Pummeler (Gnomeregan, Crowd Pummeler 9-60)',
+          objet: 'Roueur manuel (Gnomeregan, Crowd Pummeler 9-60)',
         },
       ],
     },
     {
-      tranche: 'Feral 35-39',
+      tranche: 'Farouche 35-39',
       pieces: [
         {
           emplacement: 'Tête',
-          objet: "Humbert's Helm (butin : Dun Garok Rifleman (Hillsbrad Foothills))",
+          objet: "Casque d'Humbert (butin : Dun Garok Rifleman (Contreforts d'Hillsbrad))",
         },
         {
           emplacement: 'Cou',
@@ -728,29 +780,36 @@ export const guide: GuideClasse = {
         },
         {
           emplacement: 'Torse',
-          objet: 'Tunic of Westfall (quête : The Defias Brotherhood (The Deadmines))',
+          objet:
+            "Tunique de la marche de l'Ouest (quête : The Defias Brotherhood (Les Mortemines))",
         },
         { emplacement: 'Poignets', objet: "Oathbound Bracers (The Drowned City, Zul'Alai)" },
         {
           emplacement: 'Mains',
-          objet: 'Tiger Hunter Gloves (quête : Tiger Mastery (Stranglethorn Vale))',
+          objet: 'Gants de chasseur de tigres (quête : Tiger Mastery (Vallée de Strangleronce))',
         },
         { emplacement: 'Taille', objet: 'Slitherwrap Girdle (City of Dalaran, Mana Devourer)' },
         {
           emplacement: 'Jambes',
-          objet: 'Triprunner Dungarees (quête : The Grand Betrayal (Gnomeregan))',
+          objet: 'Chausses du coureur (quête : The Grand Betrayal (Gnomeregan))',
         },
-        { emplacement: 'Pieds', objet: 'Footpads of the Fang (Wailing Caverns, Lord Serpentis)' },
-        { emplacement: 'Doigt', objet: 'Ring of Ruin (quête : The Legend of Stalvan (Duskwood))' },
+        {
+          emplacement: 'Pieds',
+          objet: 'Footpads of the Fang (Cavernes des Lamentations, Lord Serpentis)',
+        },
         {
           emplacement: 'Doigt',
-          objet: 'Swamp Ring (quête : Jarl Needs a Blade (Dustwallow Marsh))',
+          objet: 'Ring of Ruin (quête : The Legend of Stalvan (Bois de la Pénombre))',
+        },
+        {
+          emplacement: 'Doigt',
+          objet: "Anneau lacustre (quête : Jarl Needs a Blade (Marécage d'Âprefange))",
         },
         { emplacement: 'Main droite', objet: "Harpoon of Command (The Drowned City, Var'Taka)" },
       ],
     },
     {
-      tranche: 'Feral 40-44',
+      tranche: 'Farouche 40-44',
       pieces: [
         {
           emplacement: 'Tête',
@@ -758,11 +817,11 @@ export const guide: GuideClasse = {
         },
         {
           emplacement: 'Cou',
-          objet: 'Zealous Shadowshard Pendant (quête : Shadowshard Fragments (Maraudon))',
+          objet: 'Pendentif Ombréclat zélé (quête : Shadowshard Fragments (Maraudon))',
         },
         {
           emplacement: 'Épaules',
-          objet: 'Rune-Etched Epaulets (quête : The Web of Magic (Alterac Mountains))',
+          objet: "Rune-Etched Epaulets (quête : The Web of Magic (Montagnes d'Alterac))",
         },
         {
           emplacement: 'Dos',
@@ -770,7 +829,7 @@ export const guide: GuideClasse = {
         },
         {
           emplacement: 'Torse',
-          objet: 'Old Leather Jacket (quête : Ground to Keep (Arathi Highlands))',
+          objet: "Old Leather Jacket (quête : Ground to Keep (Hautes-terres d'Arathi))",
         },
         { emplacement: 'Poignets', objet: "Oathbound Bracers (The Drowned City, Zul'Alai)" },
         {
@@ -780,22 +839,28 @@ export const guide: GuideClasse = {
         { emplacement: 'Taille', objet: 'Slitherwrap Girdle (City of Dalaran, Mana Devourer)' },
         {
           emplacement: 'Jambes',
-          objet: 'Triprunner Dungarees (quête : The Grand Betrayal (Gnomeregan))',
+          objet: 'Chausses du coureur (quête : The Grand Betrayal (Gnomeregan))',
         },
-        { emplacement: 'Pieds', objet: 'Excelsior Boots (quête : Excelsior (Stranglethorn Vale))' },
-        { emplacement: 'Doigt', objet: 'Ring of Ruin (quête : The Legend of Stalvan (Duskwood))' },
+        {
+          emplacement: 'Pieds',
+          objet: "Bottes d'Excelsior (quête : Excelsior (Vallée de Strangleronce))",
+        },
         {
           emplacement: 'Doigt',
-          objet: 'Swamp Ring (quête : Jarl Needs a Blade (Dustwallow Marsh))',
+          objet: 'Ring of Ruin (quête : The Legend of Stalvan (Bois de la Pénombre))',
+        },
+        {
+          emplacement: 'Doigt',
+          objet: "Anneau lacustre (quête : Jarl Needs a Blade (Marécage d'Âprefange))",
         },
         {
           emplacement: 'Main droite',
-          objet: "Mograine's Might (Scarlet Monastery, Scarlet Commander Mograine)",
+          objet: 'Puissance de Mograine (Monastère écarlate, Scarlet Commander Mograine)',
         },
       ],
     },
     {
-      tranche: 'Feral 45-49',
+      tranche: 'Farouche 45-49',
       pieces: [
         {
           emplacement: 'Tête',
@@ -807,7 +872,7 @@ export const guide: GuideClasse = {
         },
         {
           emplacement: 'Épaules',
-          objet: 'Failed Flying Experiment (quête : Rescue OOX-22/FE! (Feralas))',
+          objet: 'Expérience de vol ratée (quête : Rescue OOX-22/FE! (Feralas))',
         },
         {
           emplacement: 'Dos',
@@ -815,7 +880,7 @@ export const guide: GuideClasse = {
         },
         {
           emplacement: 'Torse',
-          objet: 'Old Leather Jacket (quête : Ground to Keep (Arathi Highlands))',
+          objet: "Old Leather Jacket (quête : Ground to Keep (Hautes-terres d'Arathi))",
         },
         { emplacement: 'Poignets', objet: "Oathbound Bracers (The Drowned City, Zul'Alai)" },
         {
@@ -824,26 +889,35 @@ export const guide: GuideClasse = {
         },
         {
           emplacement: 'Taille',
-          objet: 'Sagebrush Girdle (quête : Vyletongue Corruption (Maraudon))',
+          objet: "Ceinturon d'armoise (quête : Vyletongue Corruption (Maraudon))",
         },
         {
           emplacement: 'Jambes',
-          objet: 'Triprunner Dungarees (quête : The Grand Betrayal (Gnomeregan))',
+          objet: 'Chausses du coureur (quête : The Grand Betrayal (Gnomeregan))',
         },
-        { emplacement: 'Pieds', objet: 'Excelsior Boots (quête : Excelsior (Stranglethorn Vale))' },
+        {
+          emplacement: 'Pieds',
+          objet: "Bottes d'Excelsior (quête : Excelsior (Vallée de Strangleronce))",
+        },
         {
           emplacement: 'Doigt',
-          objet: "Masons Fraternity Ring (quête : Divino-matic Rod (Zul'Farrak))",
+          objet: "Anneau de la fraternité des maçons (quête : Bâtonnet divino-matic (Zul'Farrak))",
         },
-        { emplacement: 'Doigt', objet: 'Ring of Ruin (quête : The Legend of Stalvan (Duskwood))' },
+        {
+          emplacement: 'Doigt',
+          objet: 'Ring of Ruin (quête : The Legend of Stalvan (Bois de la Pénombre))',
+        },
         { emplacement: 'Bijou', objet: "Emblem of Slamming (Krol'dok Stronghold, Overlord Mugg)" },
-        { emplacement: 'Main droite', objet: "Eyegouger (Zul'Farrak, Sergeant Bly)" },
+        { emplacement: 'Main droite', objet: "Arrache-yeux (Zul'Farrak, Sergeant Bly)" },
       ],
     },
     {
-      tranche: 'Feral 50-54',
+      tranche: 'Farouche 50-54',
       pieces: [
-        { emplacement: 'Tête', objet: 'Lordrec Helmet (quête : Rise, Obsidion! (Searing Gorge))' },
+        {
+          emplacement: 'Tête',
+          objet: 'Casque de Lordrec (quête : Rise, Obsidion! (Gorge des Vents brûlants))',
+        },
         { emplacement: 'Cou', objet: 'Sentimental Locket (Alcaz Prison, Katerina the Cleaner)' },
         {
           emplacement: 'Épaules',
@@ -851,226 +925,285 @@ export const guide: GuideClasse = {
         },
         {
           emplacement: 'Dos',
-          objet: 'Blackveil Cape (Blackrock Depths, High Interrogator Gerstahn)',
+          objet: 'Cape du voile noir (Profondeurs de Blackrock, High Interrogator Gerstahn)',
         },
-        { emplacement: 'Torse', objet: 'Grizzled Pelt (quête : A Better Ingredient)' },
+        { emplacement: 'Torse', objet: 'Fourrure grisonnante (quête : A Better Ingredient)' },
         { emplacement: 'Poignets', objet: "Oathbound Bracers (The Drowned City, Zul'Alai)" },
         {
           emplacement: 'Mains',
           objet: "Outrider's Gloves (Krol'dok Stronghold, Twilight Outrider)",
         },
-        { emplacement: 'Taille', objet: 'Vinehedge Cinch (quête : Wandering Shay (Feralas))' },
+        {
+          emplacement: 'Taille',
+          objet: 'Cordelière de la charmille (quête : Wandering Shay (Feralas))',
+        },
         { emplacement: 'Jambes', objet: "Defias Enforcer's Legguards (Alcaz Prison, Blazeroar)" },
-        { emplacement: 'Pieds', objet: 'Albino Crocscale Boots (Maraudon, Rotgrip)' },
-        { emplacement: 'Doigt', objet: 'Blackstone Ring (Maraudon, Princess Theradras)' },
+        {
+          emplacement: 'Pieds',
+          objet: 'Bottes en écailles de crocilisque albinos (Maraudon, Rotgrip)',
+        },
+        { emplacement: 'Doigt', objet: 'Anneau de noirepierre (Maraudon, Princess Theradras)' },
         {
           emplacement: 'Doigt',
-          objet: "Masons Fraternity Ring (quête : Divino-matic Rod (Zul'Farrak))",
+          objet: "Anneau de la fraternité des maçons (quête : Bâtonnet divino-matic (Zul'Farrak))",
         },
         {
           emplacement: 'Bijou',
-          objet: 'Cleansed Vilebranch Medallion (quête : Saving Sharpbeak (The Hinterlands))',
+          objet: 'Cleansed Vilebranch Medallion (quête : Saving Sharpbeak (Les Hinterlands))',
         },
         { emplacement: 'Bijou', objet: "Emblem of Slamming (Krol'dok Stronghold, Overlord Mugg)" },
         { emplacement: 'Main droite', objet: 'Alcaz Willcrusher (Alcaz Prison, Overseer Wrex)' },
       ],
     },
     {
-      tranche: 'Feral 55-59',
+      tranche: 'Farouche 55-59',
       pieces: [
         { emplacement: 'Tête', objet: 'Mask of the Unforgiven (Stratholme, The Unforgiven)' },
         { emplacement: 'Cou', objet: 'Sentimental Locket (Alcaz Prison, Katerina the Cleaner)' },
         {
           emplacement: 'Épaules',
-          objet: "Dark Warder's Pauldrons (Blackrock Depths, Warder Stilgiss)",
+          objet: 'Espauliers du Sombre gardien (Profondeurs de Blackrock, Warder Stilgiss)',
         },
         {
           emplacement: 'Dos',
-          objet: 'Blackveil Cape (Blackrock Depths, High Interrogator Gerstahn)',
+          objet: 'Cape du voile noir (Profondeurs de Blackrock, High Interrogator Gerstahn)',
         },
-        { emplacement: 'Torse', objet: 'Grizzled Pelt (quête : A Better Ingredient)' },
+        { emplacement: 'Torse', objet: 'Fourrure grisonnante (quête : A Better Ingredient)' },
         {
           emplacement: 'Poignets',
-          objet: "Warpwood Bracers (quête : Lethtendris's Web (Dire Maul))",
+          objet: 'Warpwood Bracers (quête : Filet de Lethtendris (Hache-tripes))',
         },
         { emplacement: 'Mains', objet: 'Panic Hands (quête : Deadliest Catch (Azshara))' },
-        { emplacement: 'Taille', objet: 'Girdle of Beastial Fury (Blackrock Depths, Eviscerator)' },
+        {
+          emplacement: 'Taille',
+          objet: 'Ceinturon de furie bestiale (Profondeurs de Blackrock, Eviscerator)',
+        },
         { emplacement: 'Jambes', objet: "Defias Enforcer's Legguards (Alcaz Prison, Blazeroar)" },
-        { emplacement: 'Pieds', objet: "Shadefiend Boots (Blackrock Depths, Anub'shiah)" },
-        { emplacement: 'Doigt', objet: 'Blackstone Ring (Maraudon, Princess Theradras)' },
-        { emplacement: 'Doigt', objet: 'Band of Vigor (Dire Maul, Lethtendris)' },
+        {
+          emplacement: 'Pieds',
+          objet: "Bottes ténébreuses (Profondeurs de Blackrock, Anub'shiah)",
+        },
+        { emplacement: 'Doigt', objet: 'Anneau de noirepierre (Maraudon, Princess Theradras)' },
+        { emplacement: 'Doigt', objet: 'Anneau de Vigueur (Hache-tripes, Lethtendris)' },
         {
           emplacement: 'Bijou',
-          objet: 'Cleansed Vilebranch Medallion (quête : Saving Sharpbeak (The Hinterlands))',
+          objet: 'Cleansed Vilebranch Medallion (quête : Saving Sharpbeak (Les Hinterlands))',
         },
         {
           emplacement: 'Bijou',
           objet: 'Lucky Shovelnose Tuft (Blackmaw Hold, Bonesnout the Unbroken)',
         },
-        { emplacement: 'Main droite', objet: 'Peacemaker (Stratholme, Magistrate Barthilas)' },
+        { emplacement: 'Main droite', objet: 'Conciliateur (Stratholme, Magistrate Barthilas)' },
       ],
     },
     {
-      tranche: 'Restoration 30-39',
+      tranche: 'Restauration 30-39',
       pieces: [
-        { emplacement: 'Tête', objet: 'Geomancer Headdress (Razorfen Kraul, Roogug)' },
+        { emplacement: 'Tête', objet: 'Geomancer Headdress (Kraal de Tranchebauge, Roogug)' },
         {
           emplacement: 'Cou',
-          objet: 'Giantstone Medallion (quête : Gleaning Our Future (Wetlands))',
+          objet: 'Giantstone Medallion (quête : Gleaning Our Future (Les Paluns))',
         },
-        { emplacement: 'Épaules', objet: 'Executioner Mantle (The Stockade, Targorr the Dread)' },
-        { emplacement: 'Dos', objet: "Glowing Thresher Cape (Blackfathom Deeps, Old Serra'kis)" },
-        { emplacement: 'Torse', objet: 'Armor of the Fang (Wailing Caverns, Lord Pythas)' },
+        { emplacement: 'Épaules', objet: 'Executioner Mantle (La Prison, Targorr the Dread)' },
+        {
+          emplacement: 'Dos',
+          objet: "Cape luminescente du batteur (Profondeurs de Brassenoire, Old Serra'kis)",
+        },
+        {
+          emplacement: 'Torse',
+          objet: 'Armor of the Fang (Cavernes des Lamentations, Lord Pythas)',
+        },
         {
           emplacement: 'Poignets',
           objet: "Technician's Bracers (quête : A Fine Mess (Gnomeregan))",
         },
-        { emplacement: 'Mains', objet: 'Naga Battle Gloves (Blackfathom Deeps, Lady Sarevess)' },
-        { emplacement: 'Taille', objet: "Moss Cinch (Blackfathom Deeps, Aku'mai)" },
+        {
+          emplacement: 'Mains',
+          objet: 'Gants de bataille nagas (Profondeurs de Brassenoire, Lady Sarevess)',
+        },
+        {
+          emplacement: 'Taille',
+          objet: "Cordelière de mousse (Profondeurs de Brassenoire, Aku'mai)",
+        },
         {
           emplacement: 'Jambes',
-          objet: 'Dark Ritual Leggings (quête : Blackfathom Villainy (Blackfathom Deeps))',
+          objet: 'Dark Ritual Leggings (quête : Blackfathom Villainy (Profondeurs de Brassenoire))',
         },
         {
           emplacement: 'Pieds',
-          objet: 'Gnomebot Operating Boots (Gnomeregan, Crowd Pummeler 9-60)',
+          objet: "Bottes d'opération gnomebot (Gnomeregan, Crowd Pummeler 9-60)",
         },
         { emplacement: 'Doigt', objet: "Runemender's Seal (City of Dalaran, Arcane Anomaly)" },
         {
           emplacement: 'Doigt',
-          objet: 'Electrocutioner Lagnut (Gnomeregan, Electrocutioner 6000)',
+          objet: "Boulon de l'électrocuteur (Gnomeregan, Electrocutioner 6000)",
         },
-        { emplacement: 'Bijou', objet: "Roogug's Severed Head (Razorfen Kraul, Roogug)" },
+        { emplacement: 'Bijou', objet: "Roogug's Severed Head (Kraal de Tranchebauge, Roogug)" },
         {
           emplacement: 'Bijou',
-          objet: 'Worgenbane Talisman (Shadowfang Keep, Commander Springvale)',
+          objet: "Worgenbane Talisman (Donjon d'Ombrecroc, Commander Springvale)",
         },
         {
           emplacement: 'Main droite',
-          objet: 'Death Speaker Scepter (Razorfen Kraul, Death Speaker Jargba)',
+          objet: 'Sceptre de nécrorateur (Kraal de Tranchebauge, Death Speaker Jargba)',
         },
         {
           emplacement: 'Main gauche',
-          objet: 'Eye of Paleth (quête : Cleansing the Eye (Wetlands))',
+          objet: 'Oeil de Paleth (quête : Cleansing the Eye (Les Paluns))',
         },
       ],
     },
     {
-      tranche: 'Restoration 40-49',
+      tranche: 'Restauration 40-49',
       pieces: [
-        { emplacement: 'Tête', objet: 'Geomancer Headdress (Razorfen Kraul, Roogug)' },
+        { emplacement: 'Tête', objet: 'Geomancer Headdress (Kraal de Tranchebauge, Roogug)' },
         {
           emplacement: 'Cou',
-          objet: 'Glowing Eye of Mordresh (Razorfen Downs, Mordresh Fire Eye)',
+          objet: 'Oeil luminescent de Mordresh (Souilles de Tranchebauge, Mordresh Fire Eye)',
         },
-        { emplacement: 'Épaules', objet: 'Executioner Mantle (The Stockade, Targorr the Dread)' },
+        { emplacement: 'Épaules', objet: 'Executioner Mantle (La Prison, Targorr the Dread)' },
         { emplacement: 'Dos', objet: "Priestess Cloak (The Drowned City, Var'Taka)" },
-        { emplacement: 'Torse', objet: 'Armor of the Fang (Wailing Caverns, Lord Pythas)' },
+        {
+          emplacement: 'Torse',
+          objet: 'Armor of the Fang (Cavernes des Lamentations, Lord Pythas)',
+        },
         {
           emplacement: 'Poignets',
           objet: 'Coyote Hide Wraps (quête : Fit for a Princess (Riverglades))',
         },
-        { emplacement: 'Mains', objet: 'Naga Battle Gloves (Blackfathom Deeps, Lady Sarevess)' },
-        { emplacement: 'Taille', objet: "Moss Cinch (Blackfathom Deeps, Aku'mai)" },
+        {
+          emplacement: 'Mains',
+          objet: 'Gants de bataille nagas (Profondeurs de Brassenoire, Lady Sarevess)',
+        },
+        {
+          emplacement: 'Taille',
+          objet: "Cordelière de mousse (Profondeurs de Brassenoire, Aku'mai)",
+        },
         {
           emplacement: 'Jambes',
-          objet: 'Dark Ritual Leggings (quête : Blackfathom Villainy (Blackfathom Deeps))',
+          objet: 'Dark Ritual Leggings (quête : Blackfathom Villainy (Profondeurs de Brassenoire))',
         },
         {
           emplacement: 'Pieds',
           objet: 'Renewing Footpads (quête : Heart of Disruption (City of Dalaran))',
         },
         { emplacement: 'Doigt', objet: "Band of Bossman (Krol'dok Stronghold, Bossman Toof)" },
-        { emplacement: 'Doigt', objet: 'Band of Crimson Light (Scarlet Monastery, Herod)' },
-        { emplacement: 'Bijou', objet: "Roogug's Severed Head (Razorfen Kraul, Roogug)" },
+        { emplacement: 'Doigt', objet: 'Band of Crimson Light (Monastère écarlate, Herod)' },
+        { emplacement: 'Bijou', objet: "Roogug's Severed Head (Kraal de Tranchebauge, Roogug)" },
         {
           emplacement: 'Bijou',
-          objet: 'Worgenbane Talisman (Shadowfang Keep, Commander Springvale)',
+          objet: "Worgenbane Talisman (Donjon d'Ombrecroc, Commander Springvale)",
         },
         {
           emplacement: 'Main droite',
-          objet: 'Hand of Righteousness (Scarlet Monastery, High Inquisitor Whitemane)',
+          objet: 'Main de la droiture (Monastère écarlate, High Inquisitor Whitemane)',
         },
         {
           emplacement: 'Main gauche',
-          objet: 'Orb of Lorica (quête : In the Name of the Light (Scarlet Monastery))',
+          objet: 'Orbe de Lorica (quête : In the Name of the Light (Monastère écarlate))',
         },
       ],
     },
     {
-      tranche: 'Restoration 50-54',
+      tranche: 'Restauration 50-54',
       pieces: [
         {
           emplacement: 'Tête',
-          objet: "Engineer's Guild Headpiece (quête : Divino-matic Rod (Zul'Farrak))",
+          objet:
+            "Couvre-chef de la guilde des ingénieurs (quête : Bâtonnet divino-matic (Zul'Farrak))",
         },
         {
           emplacement: 'Cou',
-          objet: 'Glowing Eye of Mordresh (Razorfen Downs, Mordresh Fire Eye)',
+          objet: 'Oeil luminescent de Mordresh (Souilles de Tranchebauge, Mordresh Fire Eye)',
         },
         {
           emplacement: 'Épaules',
-          objet: 'Rugwood Mantle (quête : The Dunemaul Compound (Tanaris))',
+          objet: "Mantelet en bois d'acacia (quête : The Dunemaul Compound (Tanaris))",
         },
-        { emplacement: 'Dos', objet: 'Spritecaster Cape (Blackrock Depths, Houndmaster Grebmar)' },
-        { emplacement: 'Torse', objet: "Forest's Embrace (quête : A Better Ingredient)" },
+        {
+          emplacement: 'Dos',
+          objet: "Cape de l'esprit follet (Profondeurs de Blackrock, Houndmaster Grebmar)",
+        },
+        { emplacement: 'Torse', objet: 'Etreinte de la forêt (quête : A Better Ingredient)' },
         {
           emplacement: 'Poignets',
           objet: 'Coyote Hide Wraps (quête : Fit for a Princess (Riverglades))',
         },
-        { emplacement: 'Mains', objet: "Ogreseer Fists (Blackrock Depths, Ok'thor the Breaker)" },
+        {
+          emplacement: 'Mains',
+          objet: "Poings de l'ogre prophète (Profondeurs de Blackrock, Ok'thor the Breaker)",
+        },
         { emplacement: 'Taille', objet: 'Elunar Belt (quête : Murloc Thieves (Azshara))' },
-        { emplacement: 'Jambes', objet: "Jinxed Hoodoo Kilt (Zul'Farrak, Shadowpriest Sezz'ziz)" },
+        { emplacement: 'Jambes', objet: "Kilt porte-guigne (Zul'Farrak, Shadowpriest Sezz'ziz)" },
         {
           emplacement: 'Pieds',
           objet: 'Renewing Footpads (quête : Heart of Disruption (City of Dalaran))',
         },
         { emplacement: 'Doigt', objet: "Band of Bossman (Krol'dok Stronghold, Bossman Toof)" },
-        { emplacement: 'Doigt', objet: 'Band of Crimson Light (Scarlet Monastery, Herod)' },
+        { emplacement: 'Doigt', objet: 'Band of Crimson Light (Monastère écarlate, Herod)' },
         {
           emplacement: 'Bijou',
-          objet: 'Cleansed Vilebranch Icon (quête : Saving Sharpbeak (The Hinterlands))',
+          objet: 'Cleansed Vilebranch Icon (quête : Saving Sharpbeak (Les Hinterlands))',
         },
         { emplacement: 'Bijou', objet: "Zarla's Snack Pouch (Alcaz Prison, Blazeroar)" },
-        { emplacement: 'Main droite', objet: 'Charstone Dirk (Maraudon, Princess Theradras)' },
+        {
+          emplacement: 'Main droite',
+          objet: 'Miséricorde de calcinite (Maraudon, Princess Theradras)',
+        },
         {
           emplacement: 'Main gauche',
-          objet: 'Orb of Lorica (quête : In the Name of the Light (Scarlet Monastery))',
+          objet: 'Orbe de Lorica (quête : In the Name of the Light (Monastère écarlate))',
         },
       ],
     },
     {
-      tranche: 'Restoration 55-59',
+      tranche: 'Restauration 55-59',
       pieces: [
         {
           emplacement: 'Tête',
-          objet: "Engineer's Guild Headpiece (quête : Divino-matic Rod (Zul'Farrak))",
+          objet:
+            "Couvre-chef de la guilde des ingénieurs (quête : Bâtonnet divino-matic (Zul'Farrak))",
         },
         {
           emplacement: 'Cou',
-          objet: "Dragon's Eye (The Temple of Atal'Hakkar, Shade of Eranikus)",
+          objet: "Oeil de dragon (Le temple d'Atal'Hakkar, Shade of Eranikus)",
         },
-        { emplacement: 'Épaules', objet: 'Splinthide Shoulders (Blackrock Depths, Eviscerator)' },
-        { emplacement: 'Dos', objet: 'Spritecaster Cape (Blackrock Depths, Houndmaster Grebmar)' },
-        { emplacement: 'Torse', objet: "Forest's Embrace (quête : A Better Ingredient)" },
+        {
+          emplacement: 'Épaules',
+          objet: 'Epaulières de peau éclissée (Profondeurs de Blackrock, Eviscerator)',
+        },
+        {
+          emplacement: 'Dos',
+          objet: "Cape de l'esprit follet (Profondeurs de Blackrock, Houndmaster Grebmar)",
+        },
+        { emplacement: 'Torse', objet: 'Etreinte de la forêt (quête : A Better Ingredient)' },
         {
           emplacement: 'Poignets',
           objet: 'Sacred Bangle (quête : Blackmaw Counter-Offensive (Azshara))',
         },
-        { emplacement: 'Mains', objet: 'Gloves of Restoration (Dire Maul, Alzzin the Wildshaper)' },
+        {
+          emplacement: 'Mains',
+          objet: 'Gants de restauration (Hache-tripes, Alzzin the Wildshaper)',
+        },
         { emplacement: 'Taille', objet: 'Elunar Belt (quête : Murloc Thieves (Azshara))' },
-        { emplacement: 'Jambes', objet: "Jinxed Hoodoo Kilt (Zul'Farrak, Shadowpriest Sezz'ziz)" },
-        { emplacement: 'Pieds', objet: 'Waterspout Boots (Dire Maul, Hydrospawn)' },
+        { emplacement: 'Jambes', objet: "Kilt porte-guigne (Zul'Farrak, Shadowpriest Sezz'ziz)" },
+        { emplacement: 'Pieds', objet: 'Bottes de la gouttière (Hache-tripes, Hydrospawn)' },
         { emplacement: 'Doigt', objet: "Band of Bossman (Krol'dok Stronghold, Bossman Toof)" },
-        { emplacement: 'Doigt', objet: 'Bloodclot Band (Blackrock Depths, Gorosh the Dervish)' },
-        { emplacement: 'Bijou', objet: 'Second Wind (Blackrock Depths, Golem Lord Argelmach)' },
+        {
+          emplacement: 'Doigt',
+          objet: 'Anneau souillé de sang (Profondeurs de Blackrock, Gorosh the Dervish)',
+        },
         {
           emplacement: 'Bijou',
-          objet: 'Cleansed Vilebranch Icon (quête : Saving Sharpbeak (The Hinterlands))',
+          objet: 'Second souffle (Profondeurs de Blackrock, Golem Lord Argelmach)',
+        },
+        {
+          emplacement: 'Bijou',
+          objet: 'Cleansed Vilebranch Icon (quête : Saving Sharpbeak (Les Hinterlands))',
         },
         {
           emplacement: 'Main droite',
-          objet: "Lorespinner (quête : Lethtendris's Web (Dire Maul))",
+          objet: 'Tisse-savoir (quête : Filet de Lethtendris (Hache-tripes))',
         },
         {
           emplacement: 'Main gauche',
@@ -1079,21 +1212,21 @@ export const guide: GuideClasse = {
       ],
     },
     {
-      tranche: 'Balance 30-39',
+      tranche: 'Équilibre 30-39',
       pieces: [
-        { emplacement: 'Tête', objet: 'Geomancer Headdress (Razorfen Kraul, Roogug)' },
+        { emplacement: 'Tête', objet: 'Geomancer Headdress (Kraal de Tranchebauge, Roogug)' },
         {
           emplacement: 'Cou',
-          objet: "Master Sergeant's Insignia (vendeur : Officer Areyn (Stormwind City))",
+          objet: 'Insigne de sergent-chef (vendeur : Officer Areyn (Cité de Stormwind))',
         },
         {
           emplacement: 'Épaules',
-          objet: "Raptorclaw Shoulders (quête : Ormer's Revenge (Wetlands))",
+          objet: "Raptorclaw Shoulders (quête : Ormer's Revenge (Les Paluns))",
         },
-        { emplacement: 'Dos', objet: 'Thornweaver Drape (Razorfen Kraul, Roogug)' },
+        { emplacement: 'Dos', objet: 'Thornweaver Drape (Kraal de Tranchebauge, Roogug)' },
         {
           emplacement: 'Torse',
-          objet: 'Garb of Florid Feathers (Excavation Site, Wetlands: Shadetooth)',
+          objet: 'Garb of Florid Feathers (Excavation Site, Les Paluns: Shadetooth)',
         },
         {
           emplacement: 'Poignets',
@@ -1101,69 +1234,75 @@ export const guide: GuideClasse = {
         },
         {
           emplacement: 'Mains',
-          objet: 'Windfelt Gloves (quête : The Absent Minded Prospector (Darkshore))',
+          objet: 'Gants du vent mordant (quête : The Absent Minded Prospector (Sombrivage))',
         },
-        { emplacement: 'Taille', objet: "Moss Cinch (Blackfathom Deeps, Aku'mai)" },
+        {
+          emplacement: 'Taille',
+          objet: "Cordelière de mousse (Profondeurs de Brassenoire, Aku'mai)",
+        },
         {
           emplacement: 'Jambes',
-          objet: 'Dark Ritual Leggings (quête : Blackfathom Villainy (Blackfathom Deeps))',
+          objet: 'Dark Ritual Leggings (quête : Blackfathom Villainy (Profondeurs de Brassenoire))',
         },
         {
           emplacement: 'Pieds',
-          objet: "Disjointed Shoes (quête : WANTED: Incinerator Gar'im (Redridge Mountains))",
+          objet: "Disjointed Shoes (quête : WANTED: Incinerator Gar'im (Les Carmines))",
         },
         {
           emplacement: 'Doigt',
-          objet: 'Ring of Power Regulation (Excavation Site, Wetlands: Relic Guardian)',
+          objet: 'Ring of Power Regulation (Excavation Site, Les Paluns: Relic Guardian)',
         },
         {
           emplacement: 'Doigt',
-          objet: 'Snake Hoop (quête : Willix the Importer (Razorfen Kraul))',
+          objet: 'Arceau du serpent (quête : Willix the Importer (Kraal de Tranchebauge))',
         },
         {
           emplacement: 'Bijou',
-          objet: 'Worgenbane Talisman (Shadowfang Keep, Commander Springvale)',
+          objet: "Worgenbane Talisman (Donjon d'Ombrecroc, Commander Springvale)",
         },
-        { emplacement: 'Bijou', objet: "Roogug's Severed Head (Razorfen Kraul, Roogug)" },
+        { emplacement: 'Bijou', objet: "Roogug's Severed Head (Kraal de Tranchebauge, Roogug)" },
         {
           emplacement: 'Main droite',
-          objet: 'Swinetusk Shank (Razorfen Kraul, Agathelos the Raging)',
+          objet: 'Croc de swinetusk (Kraal de Tranchebauge, Agathelos the Raging)',
         },
         {
           emplacement: 'Main gauche',
-          objet: "Raptor's Gaze (Excavation Site, Wetlands: Shadetooth)",
+          objet: "Raptor's Gaze (Excavation Site, Les Paluns: Shadetooth)",
         },
       ],
     },
     {
-      tranche: 'Balance 40-49',
+      tranche: 'Équilibre 40-49',
       pieces: [
         {
           emplacement: 'Tête',
-          objet: 'Wild Headdress (quête : WANTED: Marez Cowl (Arathi Highlands))',
+          objet: "Wild Headdress (quête : WANTED: Marez Cowl (Hautes-terres d'Arathi))",
         },
         {
           emplacement: 'Cou',
-          objet: 'Triune Amulet (Scarlet Monastery, High Inquisitor Whitemane)',
+          objet: 'Amulette de Triune (Monastère écarlate, High Inquisitor Whitemane)',
         },
         {
           emplacement: 'Épaules',
-          objet: "Raptorclaw Shoulders (quête : Ormer's Revenge (Wetlands))",
+          objet: "Raptorclaw Shoulders (quête : Ormer's Revenge (Les Paluns))",
         },
         {
           emplacement: 'Dos',
-          objet: 'Brilliant Cloak (quête : Strahnbrad Mystery (Alterac Mountains))',
+          objet: "Brilliant Cloak (quête : Strahnbrad Mystery (Montagnes d'Alterac))",
         },
         { emplacement: 'Torse', objet: 'Garb of Fallen Felbark (City of Dalaran, Fel Ancient)' },
         {
           emplacement: 'Poignets',
           objet: 'Coyote Hide Wraps (quête : Fit for a Princess (Riverglades))',
         },
-        { emplacement: 'Mains', objet: "Prospector Gloves (quête : Agmond's Fate (Uldaman))" },
-        { emplacement: 'Taille', objet: "Moss Cinch (Blackfathom Deeps, Aku'mai)" },
+        { emplacement: 'Mains', objet: "Gants de prospecteur (quête : Agmond's Fate (Uldaman))" },
+        {
+          emplacement: 'Taille',
+          objet: "Cordelière de mousse (Profondeurs de Brassenoire, Aku'mai)",
+        },
         {
           emplacement: 'Jambes',
-          objet: 'Dark Ritual Leggings (quête : Blackfathom Villainy (Blackfathom Deeps))',
+          objet: 'Dark Ritual Leggings (quête : Blackfathom Villainy (Profondeurs de Brassenoire))',
         },
         {
           emplacement: 'Pieds',
@@ -1173,77 +1312,95 @@ export const guide: GuideClasse = {
           emplacement: 'Doigt',
           objet: "Philanthropist's Ring (quête : Greater Friend of the Library)",
         },
-        { emplacement: 'Doigt', objet: 'Purified Ring (quête : Bring the Light (Razorfen Downs))' },
+        {
+          emplacement: 'Doigt',
+          objet: 'Purified Ring (quête : Bring the Light (Souilles de Tranchebauge))',
+        },
         {
           emplacement: 'Bijou',
-          objet: 'Worgenbane Talisman (Shadowfang Keep, Commander Springvale)',
+          objet: "Worgenbane Talisman (Donjon d'Ombrecroc, Commander Springvale)",
         },
-        { emplacement: 'Bijou', objet: "Roogug's Severed Head (Razorfen Kraul, Roogug)" },
+        { emplacement: 'Bijou', objet: "Roogug's Severed Head (Kraal de Tranchebauge, Roogug)" },
         {
           emplacement: 'Main droite',
           objet: "Shadowlight Athame (Krol'dok Stronghold, Twilight Commander Zarmok)",
         },
         {
           emplacement: 'Main gauche',
-          objet: 'Orb of the Forgotten Seer (Scarlet Monastery, Bloodmage Thalnos)',
+          objet: 'Orb of the Forgotten Seer (Monastère écarlate, Bloodmage Thalnos)',
         },
       ],
     },
     {
-      tranche: 'Balance 50-54',
+      tranche: 'Équilibre 50-54',
       pieces: [
-        { emplacement: 'Tête', objet: "Soothsayer's Headdress (Maraudon, Celebras the Cursed)" },
+        { emplacement: 'Tête', objet: 'Coiffure de devin (Maraudon, Celebras the Cursed)' },
         {
           emplacement: 'Cou',
-          objet: "Talvash's Enhancing Necklace (quête : Restoring the Necklace (Uldaman))",
+          objet: "Collier d'amélioration de Talvash (quête : Restoring the Necklace (Uldaman))",
         },
         {
           emplacement: 'Épaules',
-          objet: 'Rugwood Mantle (quête : The Dunemaul Compound (Tanaris))',
+          objet: "Mantelet en bois d'acacia (quête : The Dunemaul Compound (Tanaris))",
         },
-        { emplacement: 'Dos', objet: 'Spritecaster Cape (Blackrock Depths, Houndmaster Grebmar)' },
+        {
+          emplacement: 'Dos',
+          objet: "Cape de l'esprit follet (Profondeurs de Blackrock, Houndmaster Grebmar)",
+        },
         {
           emplacement: 'Torse',
-          objet: 'Flamestrider Robes (Blackrock Depths, Pyromancer Loregrain)',
+          objet: 'Robe de marcheur des flammes (Profondeurs de Blackrock, Pyromancer Loregrain)',
         },
         { emplacement: 'Poignets', objet: "Oathbound Bracers (The Drowned City, Zul'Alai)" },
-        { emplacement: 'Mains', objet: "Ogreseer Fists (Blackrock Depths, Ok'thor the Breaker)" },
+        {
+          emplacement: 'Mains',
+          objet: "Poings de l'ogre prophète (Profondeurs de Blackrock, Ok'thor the Breaker)",
+        },
         { emplacement: 'Taille', objet: 'Elunar Belt (quête : Murloc Thieves (Azshara))' },
-        { emplacement: 'Jambes', objet: 'Brusslehide Leggings (Maraudon, Razorlash)' },
+        { emplacement: 'Jambes', objet: 'Jambières de Brusslehide (Maraudon, Razorlash)' },
         {
           emplacement: 'Pieds',
           objet: 'Renewing Footpads (quête : Heart of Disruption (City of Dalaran))',
         },
-        { emplacement: 'Doigt', objet: "Cyclopean Band (Blackrock Depths, Ok'thor the Breaker)" },
+        {
+          emplacement: 'Doigt',
+          objet: "Anneau des Cyclopes (Profondeurs de Blackrock, Ok'thor the Breaker)",
+        },
         { emplacement: 'Doigt', objet: "Brainlash (Zul'Farrak, Sergeant Bly)" },
         {
           emplacement: 'Bijou',
-          objet: 'Cleansed Vilebranch Icon (quête : Saving Sharpbeak (The Hinterlands))',
+          objet: 'Cleansed Vilebranch Icon (quête : Saving Sharpbeak (Les Hinterlands))',
         },
         { emplacement: 'Bijou', objet: "Zarla's Snack Pouch (Alcaz Prison, Blazeroar)" },
         {
           emplacement: 'Main droite',
-          objet: 'Blade of Eternal Darkness (Maraudon, Princess Theradras)',
+          objet: 'Lame des ténèbres éternelles (Maraudon, Princess Theradras)',
         },
         {
           emplacement: 'Main gauche',
-          objet: "Gryphon Rider's Crop (quête : Saving Sharpbeak (The Hinterlands))",
+          objet: "Gryphon Rider's Crop (quête : Saving Sharpbeak (Les Hinterlands))",
         },
       ],
     },
     {
-      tranche: 'Balance 55-59',
+      tranche: 'Équilibre 55-59',
       pieces: [
-        { emplacement: 'Tête', objet: "Soothsayer's Headdress (Maraudon, Celebras the Cursed)" },
+        { emplacement: 'Tête', objet: 'Coiffure de devin (Maraudon, Celebras the Cursed)' },
         {
           emplacement: 'Cou',
-          objet: "Talvash's Enhancing Necklace (quête : Restoring the Necklace (Uldaman))",
+          objet: "Collier d'amélioration de Talvash (quête : Restoring the Necklace (Uldaman))",
         },
-        { emplacement: 'Épaules', objet: 'Splinthide Shoulders (Blackrock Depths, Eviscerator)' },
-        { emplacement: 'Dos', objet: 'Spritecaster Cape (Blackrock Depths, Houndmaster Grebmar)' },
+        {
+          emplacement: 'Épaules',
+          objet: 'Epaulières de peau éclissée (Profondeurs de Blackrock, Eviscerator)',
+        },
+        {
+          emplacement: 'Dos',
+          objet: "Cape de l'esprit follet (Profondeurs de Blackrock, Houndmaster Grebmar)",
+        },
         {
           emplacement: 'Torse',
-          objet: 'Flamestrider Robes (Blackrock Depths, Pyromancer Loregrain)',
+          objet: 'Robe de marcheur des flammes (Profondeurs de Blackrock, Pyromancer Loregrain)',
         },
         {
           emplacement: 'Poignets',
@@ -1251,226 +1408,274 @@ export const guide: GuideClasse = {
         },
         { emplacement: 'Mains', objet: 'Withering Grips (Blackmaw Hold, Withermaw)' },
         { emplacement: 'Taille', objet: 'Elunar Belt (quête : Murloc Thieves (Azshara))' },
-        { emplacement: 'Jambes', objet: 'Luminary Kilt (Blackrock Depths, Golem Lord Argelmach)' },
-        { emplacement: 'Pieds', objet: 'Waterspout Boots (Dire Maul, Hydrospawn)' },
-        { emplacement: 'Doigt', objet: 'Ring of Demonic Guile (Dire Maul, Alzzin the Wildshaper)' },
-        { emplacement: 'Doigt', objet: "Cyclopean Band (Blackrock Depths, Ok'thor the Breaker)" },
+        {
+          emplacement: 'Jambes',
+          objet: "Kilt d'illumination (Profondeurs de Blackrock, Golem Lord Argelmach)",
+        },
+        { emplacement: 'Pieds', objet: 'Bottes de la gouttière (Hache-tripes, Hydrospawn)' },
+        {
+          emplacement: 'Doigt',
+          objet: 'Anneau de fourberie démoniaque (Hache-tripes, Alzzin the Wildshaper)',
+        },
+        {
+          emplacement: 'Doigt',
+          objet: "Anneau des Cyclopes (Profondeurs de Blackrock, Ok'thor the Breaker)",
+        },
         {
           emplacement: 'Bijou',
-          objet: 'Cleansed Vilebranch Icon (quête : Saving Sharpbeak (The Hinterlands))',
+          objet: 'Cleansed Vilebranch Icon (quête : Saving Sharpbeak (Les Hinterlands))',
         },
         { emplacement: 'Bijou', objet: "Zarla's Snack Pouch (Alcaz Prison, Blazeroar)" },
-        { emplacement: 'Main droite', objet: 'Energetic Rod (Dire Maul, Alzzin the Wildshaper)' },
-        { emplacement: 'Main gauche', objet: 'Obsidian Bauble (Dire Maul, Pusillin)' },
+        {
+          emplacement: 'Main droite',
+          objet: 'Bâtonnet énergétique (Hache-tripes, Alzzin the Wildshaper)',
+        },
+        { emplacement: 'Main gauche', objet: 'Colifichet en obsidienne (Hache-tripes, Pusillin)' },
       ],
     },
   ],
   bis60: [
-    { emplacement: 'Tête (Feral)', objet: "Outlaw's Collar (artisanat : Leatherworking)" },
+    { emplacement: 'Tête (Farouche)', objet: "Outlaw's Collar (artisanat : Travail du cuir)" },
     {
-      emplacement: 'Cou (Feral)',
+      emplacement: 'Cou (Farouche)',
       objet: 'Amulet of the Darkmoon (quête : 1200 Tickets - Amulet of the Darkmoon)',
     },
     {
-      emplacement: 'Épaules (Feral)',
-      objet: 'Truestrike Shoulders (Blackrock Spire, Pyroguard Emberseer)',
-    },
-    { emplacement: 'Dos (Feral)', objet: 'Cape of the Black Baron (Stratholme, Baron Rivendare)' },
-    { emplacement: 'Torse (Feral)', objet: 'Dawn Armor (artisanat : Leatherworking)' },
-    {
-      emplacement: 'Poignets (Feral)',
-      objet: 'Bracers of the Eclipse (Dire Maul, Prince Tortheldrin)',
-    },
-    { emplacement: 'Mains (Feral)', objet: 'Timbermaw Brawlers (artisanat : Leatherworking)' },
-    { emplacement: 'Taille (Feral)', objet: 'Might of the Timbermaw (artisanat : Leatherworking)' },
-    { emplacement: 'Jambes (Feral)', objet: 'Warbear Woolies (artisanat : Leatherworking)' },
-    { emplacement: 'Pieds (Feral)', objet: 'Grovekeeper Sandals (artisanat : Leatherworking)' },
-    { emplacement: 'Doigt (Feral)', objet: 'Blackstone Ring (Maraudon, Princess Theradras)' },
-    {
-      emplacement: 'Doigt (Feral)',
-      objet: "Magni's Will (quête : The Princess's Surprise (Blackrock Depths))",
+      emplacement: 'Épaules (Farouche)',
+      objet: 'Epaulières de précision (Pic Blackrock, Pyroguard Emberseer)',
     },
     {
-      emplacement: 'Bijou (Feral)',
-      objet: 'Cleansed Vilebranch Medallion (quête : Saving Sharpbeak (The Hinterlands))',
+      emplacement: 'Dos (Farouche)',
+      objet: 'Cape of the Black Baron (Stratholme, Baron Rivendare)',
+    },
+    { emplacement: 'Torse (Farouche)', objet: 'Dawn Armor (artisanat : Travail du cuir)' },
+    {
+      emplacement: 'Poignets (Farouche)',
+      objet: 'Bracers of the Éclipse (Hache-tripes, Prince Tortheldrin)',
     },
     {
-      emplacement: 'Bijou (Feral)',
-      objet: "Eye of the Beast (quête : General Drakkisath's Demise (Blackrock Spire))",
-    },
-    { emplacement: 'Main droite (Feral)', objet: 'Blackfury (artisanat : Blacksmithing)' },
-    { emplacement: 'Tête (Restoration)', objet: 'Living Crown (artisanat : Leatherworking)' },
-    {
-      emplacement: 'Cou (Restoration)',
-      objet: 'Animated Chain Necklace (Stratholme, Ramstein the Gorger)',
+      emplacement: 'Mains (Farouche)',
+      objet: 'Batailleurs grumegueules (artisanat : Travail du cuir)',
     },
     {
-      emplacement: 'Épaules (Restoration)',
-      objet: 'Grovekeeper Pauldrons (artisanat : Leatherworking)',
-    },
-    { emplacement: 'Dos (Restoration)', objet: 'Hide of the Wild (artisanat : Leatherworking)' },
-    { emplacement: 'Torse (Restoration)', objet: "Forest's Embrace (quête : A Better Ingredient)" },
-    {
-      emplacement: 'Poignets (Restoration)',
-      objet: 'Bracers of Prosperity (Dire Maul, King Gordok)',
+      emplacement: 'Taille (Farouche)',
+      objet: 'Might of the Timbermaw (artisanat : Travail du cuir)',
     },
     {
-      emplacement: 'Mains (Restoration)',
-      objet: "Mender's Leather Gauntlets (artisanat : Leatherworking)",
+      emplacement: 'Jambes (Farouche)',
+      objet: "Jambières de l'ours de guerre (artisanat : Travail du cuir)",
+    },
+    { emplacement: 'Pieds (Farouche)', objet: 'Grovekeeper Sandals (artisanat : Travail du cuir)' },
+    {
+      emplacement: 'Doigt (Farouche)',
+      objet: 'Anneau de noirepierre (Maraudon, Princess Theradras)',
     },
     {
-      emplacement: 'Taille (Restoration)',
-      objet: 'Elderwild Waistcord (artisanat : Leatherworking)',
-    },
-    { emplacement: 'Jambes (Restoration)', objet: 'Elderwild Pants (artisanat : Leatherworking)' },
-    { emplacement: 'Pieds (Restoration)', objet: 'Grovekeeper Boots (artisanat : Leatherworking)' },
-    {
-      emplacement: 'Doigt (Restoration)',
-      objet: "Fordring's Seal (quête : In Dreams (Western Plaguelands))",
+      emplacement: 'Doigt (Farouche)',
+      objet: "Volonté de Magni (quête : The Princess's Surprise (Profondeurs de Blackrock))",
     },
     {
-      emplacement: 'Doigt (Restoration)',
+      emplacement: 'Bijou (Farouche)',
+      objet: 'Cleansed Vilebranch Medallion (quête : Saving Sharpbeak (Les Hinterlands))',
+    },
+    {
+      emplacement: 'Bijou (Farouche)',
+      objet: "Eye of the Beast (quête : General Drakkisath's Demise (Pic Blackrock))",
+    },
+    { emplacement: 'Main droite (Farouche)', objet: 'Fureur noire (artisanat : Forge)' },
+    { emplacement: 'Tête (Restauration)', objet: 'Living Crown (artisanat : Travail du cuir)' },
+    {
+      emplacement: 'Cou (Restauration)',
+      objet: 'Chaîne de cou animée (Stratholme, Ramstein the Gorger)',
+    },
+    {
+      emplacement: 'Épaules (Restauration)',
+      objet: 'Grovekeeper Pauldrons (artisanat : Travail du cuir)',
+    },
+    { emplacement: 'Dos (Restauration)', objet: 'Hide of the Wild (artisanat : Travail du cuir)' },
+    {
+      emplacement: 'Torse (Restauration)',
+      objet: 'Etreinte de la forêt (quête : A Better Ingredient)',
+    },
+    {
+      emplacement: 'Poignets (Restauration)',
+      objet: 'Brassards de prospérité (Hache-tripes, King Gordok)',
+    },
+    {
+      emplacement: 'Mains (Restauration)',
+      objet: "Mender's Leather Gauntlets (artisanat : Travail du cuir)",
+    },
+    {
+      emplacement: 'Taille (Restauration)',
+      objet: 'Elderwild Waistcord (artisanat : Travail du cuir)',
+    },
+    {
+      emplacement: 'Jambes (Restauration)',
+      objet: 'Elderwild Pants (artisanat : Travail du cuir)',
+    },
+    {
+      emplacement: 'Pieds (Restauration)',
+      objet: 'Grovekeeper Boots (artisanat : Travail du cuir)',
+    },
+    {
+      emplacement: 'Doigt (Restauration)',
+      objet: "Sceau de Fordring (quête : In Dreams (Maleterres de l'ouest))",
+    },
+    {
+      emplacement: 'Doigt (Restauration)',
       objet: "Ring of Nature's Cycles (quête : Work Well Done (Mount Hyjal))",
     },
     {
-      emplacement: 'Bijou (Restoration)',
-      objet: "Royal Seal of Eldre'Thalas (quête : The Emerald Dream... (Dire Maul))",
+      emplacement: 'Bijou (Restauration)',
+      objet: "Sceau royal d'Eldre'Thalas (quête : Le Rêve d'Emeraude... (Hache-tripes))",
     },
     {
-      emplacement: 'Bijou (Restoration)',
-      objet: 'Second Wind (Blackrock Depths, Golem Lord Argelmach)',
+      emplacement: 'Bijou (Restauration)',
+      objet: 'Second souffle (Profondeurs de Blackrock, Golem Lord Argelmach)',
     },
     {
-      emplacement: 'Main droite (Restoration)',
+      emplacement: 'Main droite (Restauration)',
       objet: 'Masterwork Crimson Hammer (Stratholme, Crimson Hammersmith)',
     },
     {
-      emplacement: 'Main gauche (Restoration)',
-      objet: "Penelope's Rose (quête : Kirtonos the Herald (Scholomance))",
+      emplacement: 'Main gauche (Restauration)',
+      objet: 'Rose de Pénélope (quête : Kirtonos the Herald (Scholomance))',
     },
-    { emplacement: 'Tête (Balance)', objet: 'Mask of the Unforgiven (Stratholme, The Unforgiven)' },
     {
-      emplacement: 'Cou (Balance)',
+      emplacement: 'Tête (Équilibre)',
+      objet: 'Mask of the Unforgiven (Stratholme, The Unforgiven)',
+    },
+    {
+      emplacement: 'Cou (Équilibre)',
       objet: 'Orb of the Darkmoon (quête : 1200 Tickets - Orb of the Darkmoon)',
     },
     {
-      emplacement: 'Épaules (Balance)',
-      objet: 'Ironfeather Shoulders (artisanat : Leatherworking)',
+      emplacement: 'Épaules (Équilibre)',
+      objet: 'Epaulières en plumacier (artisanat : Travail du cuir)',
     },
-    { emplacement: 'Dos (Balance)', objet: 'Cloak of Earth and Sky (artisanat : Tailoring)' },
+    { emplacement: 'Dos (Équilibre)', objet: 'Cloak of Earth and Sky (artisanat : Couture)' },
     {
-      emplacement: 'Torse (Balance)',
-      objet: 'Chestplate of Tranquility (Dire Maul, Prince Tortheldrin)',
-    },
-    {
-      emplacement: 'Poignets (Balance)',
-      objet: "Skycaller's Leather Bracers (artisanat : Leatherworking)",
-    },
-    { emplacement: 'Mains (Balance)', objet: 'Grovekeeper Grips (artisanat : Leatherworking)' },
-    { emplacement: 'Taille (Balance)', objet: 'Girdle of Insight (artisanat : Leatherworking)' },
-    { emplacement: 'Jambes (Balance)', objet: 'Ironfeather Leggings (artisanat : Leatherworking)' },
-    { emplacement: 'Pieds (Balance)', objet: 'Grovekeeper Stompers (artisanat : Leatherworking)' },
-    {
-      emplacement: 'Doigt (Balance)',
-      objet: 'Rune Band of Wizardry (Blackrock Spire, Lord Valthalak)',
+      emplacement: 'Torse (Équilibre)',
+      objet: 'Pansière de tranquillité (Hache-tripes, Prince Tortheldrin)',
     },
     {
-      emplacement: 'Doigt (Balance)',
-      objet: "Don Mauricio's Band of Domination (Scholomance, Darkmaster Gandling)",
+      emplacement: 'Poignets (Équilibre)',
+      objet: "Skycaller's Leather Bracers (artisanat : Travail du cuir)",
+    },
+    { emplacement: 'Mains (Équilibre)', objet: 'Grovekeeper Grips (artisanat : Travail du cuir)' },
+    {
+      emplacement: 'Taille (Équilibre)',
+      objet: 'Ceinturon de clairvoyance (artisanat : Travail du cuir)',
     },
     {
-      emplacement: 'Bijou (Balance)',
-      objet: 'Cleansed Vilebranch Icon (quête : Saving Sharpbeak (The Hinterlands))',
+      emplacement: 'Jambes (Équilibre)',
+      objet: 'Ironfeather Leggings (artisanat : Travail du cuir)',
     },
     {
-      emplacement: 'Bijou (Balance)',
-      objet: "Smolderweb's Eye (Blackrock Spire, Mother Smolderweb)",
+      emplacement: 'Pieds (Équilibre)',
+      objet: 'Grovekeeper Stompers (artisanat : Travail du cuir)',
     },
     {
-      emplacement: 'Main droite (Balance)',
-      objet: "Mastersmith's Hammer (Blackrock Spire, Goraluk Anvilcrack)",
+      emplacement: 'Doigt (Équilibre)',
+      objet: 'Anneau runique de sorcellerie (Pic Blackrock, Lord Valthalak)',
     },
     {
-      emplacement: 'Main gauche (Balance)',
-      objet: 'Tome of the Lost (Blackrock Spire, General Drakkisath)',
+      emplacement: 'Doigt (Équilibre)',
+      objet: 'Anneau de domination de Don Mauricio (Scholomance, Darkmaster Gandling)',
+    },
+    {
+      emplacement: 'Bijou (Équilibre)',
+      objet: 'Cleansed Vilebranch Icon (quête : Saving Sharpbeak (Les Hinterlands))',
+    },
+    {
+      emplacement: 'Bijou (Équilibre)',
+      objet: 'Oeil de Couveuse (Pic Blackrock, Mother Smolderweb)',
+    },
+    {
+      emplacement: 'Main droite (Équilibre)',
+      objet: 'Marteau du maître-forgeron (Pic Blackrock, Goraluk Anvilcrack)',
+    },
+    {
+      emplacement: 'Main gauche (Équilibre)',
+      objet: 'Tome of the Lost (Pic Blackrock, General Drakkisath)',
     },
   ],
 
   raid: [
-    'Un raid veut un druide Balance ou Feral : Moonkin Form et Leader of the Pack donnent chacun +3 % de critique au groupe à 45 m.',
-    'Restoration est le choix de timesaver.gg en raid : HoT efficaces, gros soins mono-cible, Wild Growth pour le groupe.',
-    'Pose tes HoT avant les dégâts : Rejuvenation sur le tank en permanence, sur le groupe avant une attaque de zone.',
-    'Innervate sur un soigneur à court de mana. En Balance, Dreamstate 4/5 te rend 80 % de l’effet.',
-    'Rebirth relève un mort en combat : annonce-le au raid.',
-    'Remove Curse (qui retire aussi les Banes) et Abolish Poison : tu es un dissipateur de malédictions et de poisons.',
-    'Balance : vise 17 % de toucher contre les boss (13 % sur le stuff). Un Wrath raté ne charge pas Eclipse.',
-    'Balance : Subtlety réduit de 30 % la menace de Hurricane, qui risque sinon d’arracher les monstres au tank.',
-    'Feral DPS : toucher jusqu’à 8 %, réduction d’esquive et de parade jusqu’à 6,5 %. Reste dans le dos pour Shred.',
-    'Feral tank : variante hybride (Lacerate à 5 charges, Primal Bite), Endurance en premier.',
-    'Consommables Restoration : Flask of Distilled Wisdom, Greater Cleric’s Elixir, Major Mana Potion.',
-    'Consommables Balance : Flask of Supreme Power, Greater Arcane Elixir, Major Mana Potion.',
+    'Un raid veut un druide Équilibre ou Farouche : Forme de sélénien et Leader of the Pack donnent chacun +3 % de critique au groupe à 45 m.',
+    'Restauration est le choix de timesaver.gg en raid : HoT efficaces, gros soins mono-cible, Croissance sauvage pour le groupe.',
+    'Pose tes HoT avant les dégâts : Récupération sur le tank en permanence, sur le groupe avant une attaque de zone.',
+    'Innervation sur un soigneur à court de mana. En Équilibre, État de rêve 4/5 te rend 80 % de l’effet.',
+    'Renaissance relève un mort en combat : annonce-le au raid.',
+    'Délivrance de la malédiction (qui retire aussi les Banes) et Abolir le poison : tu es un dissipateur de malédictions et de poisons.',
+    'Équilibre : vise 17 % de toucher contre les boss (13 % sur le stuff). Un Colère raté ne charge pas Éclipse.',
+    'Équilibre : Discrétion réduit de 30 % la menace de Ouragan, qui risque sinon d’arracher les monstres au tank.',
+    'Feral DPS : toucher jusqu’à 8 %, réduction d’esquive et de parade jusqu’à 6,5 %. Reste dans le dos pour Lambeau.',
+    'Farouche tank : variante hybride (Lacérer à 5 charges, Primal Bite), Endurance en premier.',
+    'Consommables Restauration : Flacon de sagesse distillée, Greater Cleric’s Elixir, Potion de mana majeure.',
+    'Consommables Équilibre : Flacon de pouvoir suprême, Elixir des arcanes supérieur, Potion de mana majeure.',
     'Nouvelles épiques 60 (Barrow Deeps, Hyjal Summit) : timesaver.gg les classe par stats, mais leur boss n’est pas encore confirmé. À confirmer en jeu.',
   ],
 
   macros: [
     {
-      titre: 'Prowl',
-      code: '#showtooltip Prowl\n/cast [noform:3] Cat Form; !Prowl',
-      note: '1er appui : Cat Form ; 2e : Prowl. Le « ! » évite de sortir du camouflage en spammant.',
+      titre: 'Rôder',
+      code: '#showtooltip Rôder\n/cast [noform:3] Forme de félin; !Rôder',
+      note: '1er appui : Forme de félin ; 2e : Rôder. Le « ! » évite de sortir du camouflage en spammant.',
     },
     {
-      titre: 'Ouverture Pounce ou Ravage',
-      code: '#showtooltip\n/cast [stealth,mod:shift] Ravage; [stealth] Pounce; Shred',
-      note: 'En camouflage : Pounce, ou Ravage avec Maj. Hors camouflage : Shred (remplace par Claw si tu combats de face).',
+      titre: 'Ouverture Traquenard ou Ravage',
+      code: '#showtooltip\n/cast [stealth,mod:shift] Ravage; [stealth] Traquenard; Lambeau',
+      note: 'En camouflage : Traquenard, ou Ravage avec Maj. Hors camouflage : Lambeau (remplace par Griffe si tu combats de face).',
     },
     {
       titre: 'Shifting Power',
-      code: '#showtooltip Shifting Power\n/cast [noform:3] Cat Form; Shifting Power',
+      code: '#showtooltip Shifting Power\n/cast [noform:3] Forme de félin; Shifting Power',
       note: '40 Énergie d’un coup ; appuie quand ça ne déborde pas.',
     },
     {
       titre: 'Cat ou Bear sur un bouton',
-      code: '#showtooltip\n/cast [form:3] Dire Bear Form; Cat Form',
-      note: 'Avant le 40, écris Bear Form. Numéros de forme : Bear 1, Aquatic 2, Cat 3, Travel 4, Moonkin 5 (décalés si tu n’as pas Aquatic Form).',
+      code: "#showtooltip\n/cast [form:3] Forme d'ours redoutable; Forme de félin",
+      note: "Avant le 40, écris Forme d'ours. Numéros de forme : Bear 1, Aquatic 2, Cat 3, Travel 4, Moonkin 5 (décalés si tu n’as pas Forme aquatique).",
     },
     {
-      titre: 'Lacerate et Maul (tank)',
-      code: '#showtooltip Lacerate\n/startattack\n/cast [mod:shift] Maul\n/cast Lacerate',
-      note: 'Maj pour mettre aussi Maul en file. Avec Primal Bite, remplace Lacerate.',
+      titre: 'Lacérer et Mutiler (tank)',
+      code: '#showtooltip Lacérer\n/startattack\n/cast [mod:shift] Mutiler\n/cast Lacérer',
+      note: 'Maj pour mettre aussi Mutiler en file. Avec Primal Bite, remplace Lacérer.',
     },
     {
-      titre: 'Healing Touch instantané',
-      code: "#showtooltip Healing Touch\n/cancelform\n/cast Nature's Swiftness\n/cast [@mouseover,help,nodead][] Healing Touch",
-      note: 'Sort de forme, Nature’s Swiftness, Healing Touch sur la survolée ou ta cible.',
+      titre: 'Toucher guérisseur instantané',
+      code: '#showtooltip Toucher guérisseur\n/cancelform\n/cast Rapidité de la nature\n/cast [@mouseover,help,nodead][] Toucher guérisseur',
+      note: 'Sort de forme, Rapidité de la nature, Toucher guérisseur sur la survolée ou ta cible.',
     },
     {
-      titre: 'Rejuvenation ou Regrowth',
-      code: '#showtooltip\n/cancelform\n/cast [mod:shift,@mouseover,help,nodead][mod:shift] Regrowth; [@mouseover,help,nodead][] Rejuvenation',
-      note: 'Rejuvenation simple, Regrowth avec Maj, sur la survolée.',
+      titre: 'Récupération ou Rétablissement',
+      code: '#showtooltip\n/cancelform\n/cast [mod:shift,@mouseover,help,nodead][mod:shift] Rétablissement; [@mouseover,help,nodead][] Récupération',
+      note: 'Récupération simple, Rétablissement avec Maj, sur la survolée.',
     },
     {
-      titre: 'Innervate sur focus',
-      code: '#showtooltip Innervate\n/cancelform [noform:5]\n/cast [@focus,help,nodead][@mouseover,help,nodead][@player] Innervate',
+      titre: 'Innervation sur focus',
+      code: '#showtooltip Innervation\n/cancelform [noform:5]\n/cast [@focus,help,nodead][@mouseover,help,nodead][@player] Innervation',
       note: 'Adaptée de la macro timesaver.gg (survol puis toi) : ajoute le focus en premier. Mets ton soigneur en focus (/focus).',
     },
     {
-      titre: 'Rebirth',
-      code: '#showtooltip Rebirth\n/cancelform\n/cast [@mouseover,help,dead][] Rebirth',
+      titre: 'Renaissance',
+      code: '#showtooltip Renaissance\n/cancelform\n/cast [@mouseover,help,dead][] Renaissance',
       note: 'Rez en combat sur le mort survolé, sinon ta cible.',
     },
     {
-      titre: 'Moonkin Form et Starfire',
-      code: '#showtooltip Starfire\n/cast [noform:5] Moonkin Form; Starfire',
-      note: 'Remplace Starfire par Wrath, Moonfire ou Insect Swarm au besoin.',
+      titre: 'Forme de sélénien et Feu stellaire',
+      code: '#showtooltip Feu stellaire\n/cast [noform:5] Forme de sélénien; Feu stellaire',
+      note: "Remplace Feu stellaire par Colère, Eclat lunaire ou Essaim d'insectes au besoin.",
     },
     {
-      titre: 'Entangling Roots sur focus',
-      code: '#showtooltip Entangling Roots\n/cancelform [noform:5]\n/cast [@focus,harm,nodead] Entangling Roots; Entangling Roots',
+      titre: 'Sarments sur focus',
+      code: '#showtooltip Sarments\n/cancelform [noform:5]\n/cast [@focus,harm,nodead] Sarments; Sarments',
       note: 'Racine ton focus, ou ta cible sans focus. Un Moonkin reste en forme.',
     },
     {
-      titre: 'Bash sur focus',
-      code: '#showtooltip Bash\n/cast [noform:1] Dire Bear Form; [@focus,harm,nodead] Bash; Bash',
+      titre: 'Sonner sur focus',
+      code: "#showtooltip Sonner\n/cast [noform:1] Forme d'ours redoutable; [@focus,harm,nodead] Sonner; Sonner",
       note: 'Hors ours, le 1er appui te transforme.',
     },
   ],
@@ -1489,7 +1694,7 @@ export const guide: GuideClasse = {
     {
       addon: 'Grid2',
       pourquoi:
-        'Cadres de groupe et de raid pour suivre tes HoT en Restoration ; version Forever officielle.',
+        'Cadres de groupe et de raid pour suivre tes HoT en Restauration ; version Forever officielle.',
     },
     { addon: 'Clique', pourquoi: 'Soin au clic sur les cadres ; statut Forever à revérifier.' },
     {
@@ -1499,7 +1704,7 @@ export const guide: GuideClasse = {
     {
       addon: 'ForeverAuras ou Musca Auras',
       pourquoi:
-        'Suivi de Rake, Rip, Clearcasting et Eclipse ; WeakAuras n’a pas de version Forever officielle.',
+        'Suivi de Griffure, Rip, Idées claires et Éclipse ; WeakAuras n’a pas de version Forever officielle.',
     },
     {
       addon: 'Auctionator',
@@ -1509,7 +1714,7 @@ export const guide: GuideClasse = {
   ],
 
   metiers:
-    "Leatherworking est le meilleur choix pour toutes les spés : il fabrique 6 emplacements Feral, 6 Balance et 7 Restoration des listes pré-raid de timesaver.gg, dont les pièces Grovekeeper réservées au druide. Deux pièces sont liées quand ramassées : Skycaller's Leather Bracers (Balance) et Mender's Leather Gauntlets (Restoration), à fabriquer toi-même. En leveling : Skinning + Leatherworking (Camp Tent pour l'expérience reposée, Camp Chair pour la critique). Au 60 en raid : Leatherworking + Alchemy (flacons et élixirs). Herbalism pour l'or ou pour fournir ton Alchemy (Incense Candle : Intelligence au camp ; Mana Well en Alchemy). Engineering seulement pour le JcJ.",
+    "Travail du cuir est le meilleur choix pour toutes les spés : il fabrique 6 emplacements Farouche, 6 Équilibre et 7 Restauration des listes pré-raid de timesaver.gg, dont les pièces Grovekeeper réservées au druide. Deux pièces sont liées quand ramassées : Skycaller's Leather Bracers (Équilibre) et Mender's Leather Gauntlets (Restauration), à fabriquer toi-même. En leveling : Dépeçage + Travail du cuir (Camp Tent pour l'expérience reposée, Camp Chair pour la critique). Au 60 en raid : Travail du cuir + Alchimie (flacons et élixirs). Herboristerie pour l'or ou pour fournir ton Alchimie (Incense Candle : Intelligence au camp ; Mana Well en Alchimie). Ingénieur seulement pour le JcJ.",
 
   sources: [
     {
@@ -1537,15 +1742,15 @@ export const guide: GuideClasse = {
       url: 'https://timesaver.gg/guides/wow-forever/druid/leveling',
     },
     {
-      nom: 'timesaver.gg — Feral Druid',
+      nom: 'timesaver.gg — Farouche Druid',
       url: 'https://timesaver.gg/guides/wow-forever/druid/feral',
     },
     {
-      nom: 'timesaver.gg — Restoration Druid',
+      nom: 'timesaver.gg — Restauration Druid',
       url: 'https://timesaver.gg/guides/wow-forever/druid/restoration',
     },
     {
-      nom: 'timesaver.gg — Balance Druid',
+      nom: 'timesaver.gg — Équilibre Druid',
       url: 'https://timesaver.gg/guides/wow-forever/druid/balance',
     },
     {
@@ -1565,15 +1770,15 @@ export const guide: GuideClasse = {
       url: 'https://timesaver.gg/guides/wow-forever/druid/professions',
     },
     {
-      nom: 'timesaver.gg — Feral leveling gear',
+      nom: 'timesaver.gg — Farouche leveling gear',
       url: 'https://timesaver.gg/tools/wow-forever/leveling-gear/druid/feral',
     },
     {
-      nom: 'timesaver.gg — Restoration leveling gear',
+      nom: 'timesaver.gg — Restauration leveling gear',
       url: 'https://timesaver.gg/tools/wow-forever/leveling-gear/druid/restoration',
     },
     {
-      nom: 'timesaver.gg — Balance leveling gear',
+      nom: 'timesaver.gg — Équilibre leveling gear',
       url: 'https://timesaver.gg/tools/wow-forever/leveling-gear/druid/balance',
     },
   ],
