@@ -5,7 +5,7 @@ export const site = {
   title: 'Guides de classe pour WoW Forever (Alliance)',
   description:
     'Guides de classe pour WoW Forever côté Alliance : leveling avec RestedXP, donjons, talents, rotation, stuff, raids et addons, du niveau 1 au 60.',
-  asOf: '11 décembre 2026',
+  asOf: '16 décembre 2026',
 };
 
 export type Lien = { href: string; label: string };
