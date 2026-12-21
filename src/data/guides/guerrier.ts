@@ -135,7 +135,7 @@ export const guide: GuideClasse = {
         [
           t('Rage sanguinaire améliorée', 2, 'ability_racial_bloodrage'),
           t('Spécialisation Bouclier', 5, 'inv_shield_06'),
-          t('Volonté de fer', 5, 'spell_magic_magearmor'),
+          t('Volonté de fer', 3, 'spell_magic_magearmor'),
         ],
         [
           t('Anticipation', 5, 'spell_nature_mirrorimage'),
@@ -945,6 +945,10 @@ export const guide: GuideClasse = {
     "Minage + Forge (Forge) est le choix de timesaver pour presque tous les guerriers, du 1 au 60 : pierres à aiguiser et pierres de lest en leveling, puis Heaume Cœur-de-lion, Jambières titanesques, Greaves of Glory et la meilleure arme de chaque spé (Persuader, Ironwood Blade, Greenhammer, Evergreen Shield, Forest Defender's Axe). Seul un mineur 300 fond le Heavy Thorium Bar des nouvelles pièces Glory. Pour le raid, Forge + Alchimie (Flask of the Titans, Potion de rage puissante, transmutations Arcanite et Legionite). Pour l'or en leveling : Minage + Dépeçage (Camp Chair : 2 % de crit). Ingénierie pour le PvP. Achète Dawn Armor et Cape changeante (cuir, liés quand équipés) au lieu de lâcher la Forge. Prends aussi Secourisme, Cuisine (+5 % d'expérience avec Bien nourri) et Pêche.",
 
   sources: [
+    {
+      nom: 'Blizzard — WoW: Forever Hotfixes (15 décembre 2026)',
+      url: 'https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-15-2026',
+    },
     {
       nom: 'wowclassicforever.info : talents du guerrier',
       url: 'https://wowclassicforever.info/talent/warrior/',

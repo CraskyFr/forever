@@ -437,7 +437,7 @@ export const guide: GuideClasse = {
       titre: 'Soin de groupe (Restauration)',
       etapes: [
         'Remous gardé sur le tank.',
-        'Salve de guérison dès que deux joueurs ou plus sont blessés, lancé sur la cible de Remous (+25 %).',
+        'Salve de guérison dès que deux joueurs ou plus sont blessés, lancé sur la cible de Remous (+50 % depuis le hotfix du 15 décembre 2026, 25 % avant).',
         'Rangs plus bas de Salve de guérison sur les longs combats.',
         "Vague de soins d'un rang plus bas sur un joueur trop loin pour Salve de guérison.",
         'Totem de Vague de mana vers 80 % de mana.',
@@ -771,7 +771,7 @@ export const guide: GuideClasse = {
 
   raid: [
     'Restauration est la spé la mieux classée pour les raids (tier S chez les soigneurs selon Timesaver). Respec en 0/17/34.',
-    'Garde Remous sur ton tank : Salve de guérison lancé sur lui soigne 25 % de plus.',
+    'Garde Remous sur ton tank : Salve de guérison lancé sur lui soigne 50 % de plus (hotfix du 15 décembre 2026 ; Remous : recharge 8 s et un premier tick dès la pose).',
     'Totem de Vague de mana vers 80 % de mana, pour ne pas le gaspiller.',
     "Rapidité de la nature + Vague de soins en macro : ton soin d'urgence instantané.",
     'Totemic Call déplace tes totems actifs vers toi quand le raid bouge : pas besoin de les reposer.',
@@ -857,6 +857,10 @@ export const guide: GuideClasse = {
     "En leveling : Dépeçage + Travail du cuir. Le Travail du cuir fabrique douze pièces de la liste pré-raid du chaman (Living Crown, Dawn Armor, Spiritcaller Mantle…). Au 60 : Travail du cuir + Alchimie pour la Restauration (Flacon de sagesse distillée), ou + Enchantement pour l’Élémentaire et l’Amélioration (Frozen Heart of the Mountain). Ingénieur pour le JcJ. N’apprends pas Forge ni Couture : achète Forest Defender's Axe, Evergreen Shield et Cloak of Earth and Sky.",
 
   sources: [
+    {
+      nom: 'Blizzard — WoW: Forever Hotfixes (15 décembre 2026)',
+      url: 'https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-15-2026',
+    },
     {
       nom: 'WoW Classic Forever Info — talents du chaman',
       url: 'https://wowclassicforever.info/talent/shaman/',

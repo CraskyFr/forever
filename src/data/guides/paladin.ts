@@ -407,9 +407,9 @@ export const guide: GuideClasse = {
     {
       titre: 'Soin (Sacré)',
       etapes: [
-        'Avant le pull : Oath of Light sur le tank, Bénédiction de sagesse et Sceau de sagesse sur toi.',
+        'Avant le pull : Oath of Light sur le tank (sans coût en mana depuis le 15 décembre 2026), Bénédiction de sagesse et Sceau de sagesse sur toi.',
         "Eclair lumineux tant qu'il suit : le soin le plus rentable.",
-        "Lumière sacrée après un proc d'Infusion of Light ou avec Faveur divine.",
+        "Lumière sacrée pendant Infusion of Light (depuis le hotfix du 15 décembre 2026 : plus de charges, −1 s d'incantation pendant les 15 s entières) ou avec Faveur divine.",
         "Horion sacré si le tank meurt avant la fin d'un cast.",
         "Groupe : Light's Vigil sur un joueur blessé, puis Horion sacré sur lui (sans recharge, soigne tout son groupe).",
         'Imposition des mains en dernier recours.',
@@ -765,6 +765,10 @@ export const guide: GuideClasse = {
     "Forge pour les trois spés : elle fabrique la plupart des pièces pré-raid (Heaume Cœur-de-lion, pièces Justice, Evergreen Shield, Forest Defender's Axe). En leveling : Minage + Forge (ou Herboristerie + Minage pour l'or). Au 60 : Forge + Minage (seul un mineur 300 fond le Heavy Thorium Bar), ou Forge + Alchimie pour tes flacons. JcJ : Ingénierie + Minage. Les 15 pièces de forge de la liste sont liées quand équipées : sans Forge, achète-les. Les plans Justice se vendent chez Aisarra Nightmeadow (Mount Hyjal). Travail du cuir : sa Camp Tent donne de l'expérience reposée.",
 
   sources: [
+    {
+      nom: 'Blizzard — WoW: Forever Hotfixes (15 décembre 2026)',
+      url: 'https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-15-2026',
+    },
     { nom: 'timesaver.gg : Paladin guide', url: 'https://timesaver.gg/guides/wow-forever/paladin' },
     {
       nom: 'timesaver.gg : Paladin leveling',
