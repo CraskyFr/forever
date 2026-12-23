@@ -396,7 +396,7 @@ export const guide: GuideClasse = {
       niveau: '40',
       quete: 'Palefroi corrompu',
       detail:
-        "Ton maître de classe en capitale. Le 8 décembre, Blizzard a corrigé des démonistes qui n'apprenaient pas la monte Apprentice avec cette monture : monte dessus pour la recevoir.",
+        "Ton maître de classe en capitale. Le 8 décembre, Blizzard a corrigé des démonistes qui n'apprenaient pas la monte Apprentice avec cette monture : monte dessus pour la recevoir. Depuis le 18 décembre, s'il te manque toujours la monte Apprentice après la quête, Ursula Deline (taverne de l'Agneau assommé, Hurlevent) te l'apprend gratuitement, hotfix du 18 décembre 2026.",
     },
     { niveau: '50', quete: 'Inferno', detail: 'Niby the Almighty, Gangrebois (Gangrebois).' },
     {
@@ -1213,6 +1213,10 @@ export const guide: GuideClasse = {
     "Couture + Enchantement pour monter et pour le raid. La Couture fait la plupart de ton pré-raid (Robe of the Void, Belt of the Archmage, pièces Demonheart, Fel Cape, Gants en gangrétoffe) ; Robe of the Void et Netherpearl Cuffs sont liées quand ramassées, donc à fabriquer toi-même. L'Enchantement fait tes baguettes à chaque palier, Torch of Light (meilleure baguette), Frozen Heart of the Mountain (bijou lié) et Huile de sorcier brillante. Au 60, Alchimie à la place de l'Enchantement pour tes Flacon de pouvoir suprême et élixirs. Ingénierie + Couture si tu fais du PvP. Herboristerie + Minage si tu veux juste de l'or. Achète Lame feuille-de-saule plutôt que monter la Forge. Prends Secourisme, Cuisine et Pêche : elles ne prennent pas de place.",
 
   sources: [
+    {
+      nom: 'Blizzard — WoW: Forever Hotfixes (18 décembre 2026)',
+      url: 'https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-18-2026',
+    },
     {
       nom: 'wowclassicforever.info, talents du démoniste',
       url: 'https://wowclassicforever.info/talent/warlock/',

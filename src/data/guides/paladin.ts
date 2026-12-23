@@ -360,7 +360,8 @@ export const guide: GuideClasse = {
     {
       niveau: '40',
       quete: 'The Tome of Nobility',
-      detail: "Duthorian Rall. Récompense : Invocation d'un cheval de guerre.",
+      detail:
+        "Duthorian Rall. Récompense : Invocation d'un cheval de guerre. Depuis le 18 décembre, s'il te manque la monte Apprentice après la quête, Lord Grayson Shadowbreaker (cathédrale de Hurlevent) te l'apprend gratuitement, hotfix du 18 décembre 2026.",
     },
     {
       niveau: '60',
@@ -765,6 +766,10 @@ export const guide: GuideClasse = {
     "Forge pour les trois spés : elle fabrique la plupart des pièces pré-raid (Heaume Cœur-de-lion, pièces Justice, Evergreen Shield, Forest Defender's Axe). En leveling : Minage + Forge (ou Herboristerie + Minage pour l'or). Au 60 : Forge + Minage (seul un mineur 300 fond le Heavy Thorium Bar), ou Forge + Alchimie pour tes flacons. JcJ : Ingénierie + Minage. Les 15 pièces de forge de la liste sont liées quand équipées : sans Forge, achète-les. Les plans Justice se vendent chez Aisarra Nightmeadow (Mount Hyjal). Travail du cuir : sa Camp Tent donne de l'expérience reposée.",
 
   sources: [
+    {
+      nom: 'Blizzard — WoW: Forever Hotfixes (18 décembre 2026)',
+      url: 'https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-18-2026',
+    },
     {
       nom: 'Blizzard — WoW: Forever Hotfixes (15 décembre 2026)',
       url: 'https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-15-2026',
